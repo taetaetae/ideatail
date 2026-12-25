@@ -159,14 +159,14 @@ dialog button.primary{border-color:var(--strong);background:var(--strong);color:
   <select id="lang" tabindex="-1" aria-label="Language"><option value="../ko/" selected>한국어</option><option value="../en/">English</option><option value="../es/">Español</option><option value="../pt/">Português</option><option value="../ja/">日本語</option><option value="../zh/">中文</option><option value="../fr/">Français</option><option value="../de/">Deutsch</option><option value="../id/">Bahasa Indonesia</option><option value="../vi/">Tiếng Việt</option></select>
   <button id="themeToggle" tabindex="-1" title="밝은 화면과 어두운 화면을 바꿉니다"></button>
 </div>
-<div id="help">Tab 하위 · Enter 형제 · F2/Space 편집 · Delete 삭제 · 방향키 이동 · Ctrl/⌘+Z 실행 취소 · 휠 확대·축소 · 휠 버튼(또는 빈 곳) 드래그로 화면 이동 · 노드 드래그로 위치 이동 · 노드를 꾹 눌러 다른 노드에 붙이기 · 목록을 복사해 붙여 넣으면 가지로</div>
+<div id="help">Tab 아래 가지 · Enter 옆 가지 · F2/Space 편집 · Delete 삭제 · 방향키 이동 · Ctrl/⌘+Z 실행 취소 · 휠 확대·축소 · 휠 버튼(또는 빈 곳) 드래그로 화면 이동 · 노드 드래그로 위치 이동 · 노드를 꾹 눌러 다른 노드에 붙이기 · 목록을 복사해 붙여 넣으면 가지로</div>
 <div id="tools" hidden>
   <div class="row">
-    <button tabindex="-1" data-act="child">＋하위</button>
-    <button tabindex="-1" data-act="sibling">＋형제</button>
+    <button tabindex="-1" data-act="child">＋아래 가지</button>
+    <button tabindex="-1" data-act="sibling">＋옆 가지</button>
     <button tabindex="-1" data-act="dup">복제</button>
     <button tabindex="-1" data-act="remove">삭제</button>
-    <button tabindex="-1" data-act="fold" title="하위 가지 접기/펼치기 (Ctrl/⌘+/)">접기</button>
+    <button tabindex="-1" data-act="fold" title="아래 가지 접기/펼치기 (Ctrl/⌘+/)">접기</button>
     <span class="sep"></span>
     <button tabindex="-1" data-act="bg">배경</button>
     <button tabindex="-1" data-act="fg">글자색</button>
@@ -238,9 +238,9 @@ const DEFAULT_TITLE = document.title;
 const STORE_KEY = 'mindmap.v1', THEME_KEY = 'mindmap.theme', TOUR_KEY = 'mindmap.toured', MINIMAP_KEY = 'mindmap.minimap', SIDE_KEY = 'mindmap.sideClosed';
 const TOUR_STEPS = [
   ['주제부터 적기', '가운데 노드가 맵의 중심입니다. 주제를 적고 Enter를 누르세요.\n노드를 클릭한 뒤 한 번 더 클릭하면 언제든 다시 고칠 수 있어요.'],
-  ['가지 뻗기', '노드를 고른 채 Tab을 누르면 하위 노드, Enter를 누르면 형제 노드가 생기고 바로 글자를 적을 수 있어요.\n휴대폰에서는 노드를 누르면 뜨는 도구 막대의 ＋하위·＋형제를 쓰세요.'],
+  ['가지 뻗기', '노드를 고른 채 Tab을 누르면 아래 가지, Enter를 누르면 옆 가지가 생기고 바로 글자를 적을 수 있어요.\n휴대폰에서는 노드를 누르면 뜨는 도구 막대의 ＋아래 가지·＋옆 가지를 쓰세요.'],
   ['꾸미기', '노드를 클릭하면 위에 도구 막대가 뜹니다. 배경·글자·선 색, 모양, 글자 크기를 바꾸고 메모와 링크를 달 수 있어요.'],
-  ['옮기고 다시 붙이기', '노드를 끌면 위치가 바뀝니다. 꾹 눌러 들어 올린 뒤 다른 노드 위에 놓으면 그 노드의 하위로 붙어요.\n휠로 확대·축소하고, 빈 곳을 끌어 화면을 옮깁니다.'],
+  ['옮기고 다시 붙이기', '노드를 끌면 위치가 바뀝니다. 꾹 눌러 들어 올린 뒤 다른 노드 위에 놓으면 그 노드의 아래 가지로 붙어요.\n휠로 확대·축소하고, 빈 곳을 끌어 화면을 옮깁니다.'],
   ['저장하고 공유하기', '고친 내용은 이 브라우저에 자동으로 저장됩니다. 저장으로 제목을 붙이고, 불러오기에서 다시 엽니다.\n공유는 링크를 만들고(비밀번호 선택), 내보내기는 이미지·PDF·JSON·마크다운 파일을 만듭니다.'],
   ['왼쪽 아래 도구', '확대·축소, 화면 맞춤, 미니맵, 노드 찾기, 전체 화면이 모여 있어요.\n이 안내는 ? 버튼으로 언제든 다시 볼 수 있습니다.'],
 ];
