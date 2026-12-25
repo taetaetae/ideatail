@@ -1,0 +1,37 @@
+{
+ "nav_home": "Inicio",
+ "nav_examples": "Ejemplos",
+ "nav_guide": "Guía",
+ "privacy": "Política de privacidad",
+ "contact": "Contacto",
+ "privacy_title": "Política de privacidad | Ideatail",
+ "privacy_description": "Ideatail es una herramienta de mapas mentales sin cuentas ni almacenamiento en servidor. Esta página explica qué se guarda, dónde y qué se transmite.",
+ "privacy_updated": "Fecha de entrada en vigor: 26 de diciembre de 2026",
+ "privacy_lead": "Ideatail no tiene registro y no envía a ningún servidor los mapas mentales que creas. Esta página explica qué información queda y dónde.",
+ "sections": [
+  [
+   "Datos personales que recopilamos",
+   "Ideatail no recopila datos personales como tu nombre, correo electrónico o teléfono. No hay cuentas, así que tampoco hay datos de inicio de sesión."
+  ],
+  [
+   "Dónde se guardan tus mapas",
+   "Los mapas y los ajustes de pantalla (modo oscuro, estado del menú, etc.) se guardan solo en el almacenamiento del navegador que estás usando (localStorage). El operador no puede verlos. Se eliminan cuando borras los datos del navegador."
+  ],
+  [
+   "Enlaces para compartir",
+   "Un enlace para compartir lleva el contenido del mapa después del # de la dirección. Los navegadores no envían esa parte al servidor. Quien reciba el enlace puede ver el contenido, así que envíalo solo a quien lo necesite y protege el contenido sensible con una contraseña."
+  ],
+  [
+   "Alojamiento y registros de acceso",
+   "Este sitio se sirve con GitHub Pages. Al cargar una página, GitHub puede procesar registros de acceso como tu dirección IP, conforme a su propia declaración de privacidad."
+  ],
+  [
+   "Anuncios y cookies",
+   "Actualmente este sitio no tiene anuncios ni herramientas de analítica, y no usa cookies. Si en el futuro se añaden anuncios de Google AdSense o analítica, proveedores externos, incluido Google, podrán usar cookies para mostrar anuncios basados en tus visitas anteriores. En ese caso esta página se actualizará antes de introducirlos, con instrucciones para desactivar los anuncios personalizados."
+  ],
+  [
+   "Contacto y cambios",
+   "Para consultas, usa el enlace Contacto de abajo (incidencias del repositorio de GitHub). Si esta política cambia, la nueva versión se publicará en esta página con su fecha de entrada en vigor."
+  ]
+ ]
+}

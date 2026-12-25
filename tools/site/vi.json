@@ -1,0 +1,37 @@
+{
+ "nav_home": "Trang chủ",
+ "nav_examples": "Ví dụ",
+ "nav_guide": "Hướng dẫn",
+ "privacy": "Chính sách quyền riêng tư",
+ "contact": "Liên hệ",
+ "privacy_title": "Chính sách quyền riêng tư | Ideatail",
+ "privacy_description": "Ideatail là công cụ sơ đồ tư duy không cần tài khoản và không lưu dữ liệu trên máy chủ. Trang này giải thích thông tin nào được lưu ở đâu và những gì được truyền đi.",
+ "privacy_updated": "Ngày có hiệu lực: 26 tháng 12 năm 2026",
+ "privacy_lead": "Ideatail không yêu cầu đăng ký và không gửi các sơ đồ tư duy bạn tạo lên máy chủ. Trang này giải thích thông tin nào được lưu lại ở đâu.",
+ "sections": [
+  [
+   "Thông tin cá nhân chúng tôi thu thập",
+   "Ideatail không thu thập thông tin cá nhân như họ tên, địa chỉ email hay số điện thoại. Không có tài khoản nên cũng không có thông tin đăng nhập."
+  ],
+  [
+   "Nơi lưu sơ đồ tư duy",
+   "Sơ đồ và các thiết lập hiển thị (chế độ tối, trạng thái menu, v.v.) chỉ được lưu trong bộ nhớ của trình duyệt bạn đang dùng (localStorage). Người vận hành không thể xem các nội dung này. Chúng sẽ bị xóa khi bạn xóa dữ liệu trình duyệt."
+  ],
+  [
+   "Liên kết chia sẻ",
+   "Liên kết chia sẻ chứa nội dung sơ đồ ở phần sau dấu # của địa chỉ. Trình duyệt không gửi phần này lên máy chủ. Ai nhận được liên kết đều xem được nội dung, vì vậy hãy chỉ gửi cho người cần và đặt mật khẩu cho nội dung nhạy cảm."
+  ],
+  [
+   "Lưu trữ trang và nhật ký truy cập",
+   "Trang web này được cung cấp qua GitHub Pages. Khi tải trang, GitHub có thể xử lý nhật ký truy cập như địa chỉ IP của bạn theo tuyên bố về quyền riêng tư của chính GitHub."
+  ],
+  [
+   "Quảng cáo và cookie",
+   "Hiện tại trang web này không có quảng cáo hay công cụ thống kê truy cập, và không dùng cookie. Nếu sau này có thêm quảng cáo Google AdSense hoặc thống kê truy cập, các nhà cung cấp bên thứ ba, bao gồm Google, có thể dùng cookie để hiển thị quảng cáo dựa trên những lần truy cập trước của bạn. Khi đó trang này sẽ được cập nhật trước khi áp dụng, kèm hướng dẫn tắt quảng cáo được cá nhân hóa."
+  ],
+  [
+   "Liên hệ và thay đổi",
+   "Nếu có thắc mắc, hãy dùng liên kết Liên hệ bên dưới (mục issue của kho GitHub). Nếu chính sách này thay đổi, phiên bản mới sẽ được đăng trên trang này cùng ngày có hiệu lực."
+  ]
+ ]
+}

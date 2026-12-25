@@ -32,6 +32,27 @@ HEADER_LANG_LINK = re.compile(r'<a href="[^"]*" hreflang="[a-z]+" lang="[a-z]+" 
 GUIDE_NAV = re.compile(r'(<p class="more">.*?</p>\n)?<nav class="langs">.*?</nav>\n', re.S)
 ICON = re.compile(r'<link rel="icon" href="[^"]*">')
 BRAND_SVG = re.compile(r'<svg viewBox="0 0 47 32".*?</svg>', re.S)
+CONTACT_URL = 'https://github.com/taetaetae/ideatail/issues'
+GUIDE_HEADER = re.compile(r'<header>.*?</header>\n\n?', re.S)
+GUIDE_FOOTER = re.compile(r'<footer>.*?</footer>\n', re.S)
+SITE_STYLE_BLOCK = re.compile(r'(<style id="site">.*?</style>\n)?</head>', re.S)
+GNB_BLOCK = re.compile(r'<body>\n(<div class="gnb">.*?</div>\n)?', re.S)
+SITE_STYLE = '''<style id="site">
+.gnb{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;height:52px;padding:0 16px;border-bottom:1px solid var(--line);background:var(--bg)}
+.gnb .brand{display:flex;align-items:center;gap:8px;margin-right:auto;color:inherit;font-weight:800;text-decoration:none}
+.gnb svg{width:44px;height:30px}
+.gnb nav{display:flex;gap:2px}
+.gnb nav a{padding:5px 10px;border-radius:9px;color:inherit;font-size:14px;text-decoration:none}
+.gnb nav a:hover,.gnb nav a[aria-current]{background:var(--panel)}
+.gnb .cta{padding:6px 14px;font-size:14px}
+footer p{margin-bottom:10px}
+footer a{color:inherit}
+footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer .links a{text-decoration:none}
+footer .links a:hover{text-decoration:underline}
+@media (max-width:600px){.gnb{padding:0 10px}.gnb .brand span,.gnb .cta{display:none}}
+</style>
+'''
 EXAMPLE_STYLE = '''
 :root{color-scheme:light dark;--bg:#fff;--ink:#212529;--soft:#495057;--line:#dee2e6;--panel:#f8f9fa;--strong:#212529;--strong-ink:#fff}
 @media (prefers-color-scheme:dark){:root{--bg:#16181c;--ink:#e9ecef;--soft:#adb5bd;--line:#3a3f45;--panel:#23262b;--strong:#e9ecef;--strong-ink:#16181c}}
@@ -67,6 +88,31 @@ li{margin-bottom:4px}
 .others{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
 footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
 .langs{margin-top:12px;font-size:14px;color:var(--soft)}
+'''
+
+
+def load_site(code):
+    return json.loads((ROOT / 'tools' / 'site' / f'{code}.json').read_text())
+
+
+def site_gnb(code, app, current, brand_svg):
+    escape = html.escape
+    site, strings = load_site(code), load_examples(code)
+    links = ''.join(
+        f'<a href="{app}{path}"{" aria-current=\"page\"" if key == current else ""}>{escape(site[label])}</a>'
+        for key, path, label in [('home', '', 'nav_home'), ('examples', 'examples/', 'nav_examples'), ('guide', 'guide/', 'nav_guide')])
+    return (f'<div class="gnb"><a class="brand" href="{app}">{brand_svg}<span>{escape(strings["brand"])}</span></a>'
+            f'<nav>{links}</nav><a class="cta" href="{app}">{escape(strings["start"])}</a></div>\n')
+
+
+def site_footer(code, app, langs):
+    escape = html.escape
+    site, strings = load_site(code), load_examples(code)
+    return f'''<footer>
+  <p>{escape(strings['footer'])}</p>
+  <nav class="links"><a href="{app}examples/">{escape(strings['examples'])}</a><a href="{app}guide/">{escape(strings['guide'])}</a><a href="{app}privacy/">{escape(site['privacy'])}</a><a href="{CONTACT_URL}" rel="noopener noreferrer">{escape(site['contact'])}</a></nav>
+  <nav class="langs">{langs}</nav>
+</footer>
 '''
 
 
@@ -157,13 +203,16 @@ def build_guides(codes):
         text = OG_URL.sub(f'<meta property="og:url" content="{url}">', text, count=1)
         text = ALTERNATES.sub(alternates(built, 'guide/'), text, count=1)
         text = HEADER_LANG_LINK.sub('', text)
+        brand_svg = BRAND_SVG.search(text).group(0)
+        text = GUIDE_HEADER.sub('', text, count=1)
+        text = GUIDE_FOOTER.sub('', text, count=1)
         text = GUIDE_NAV.sub('', text)
         links = ' · '.join(
             f'<a href="../../{LANGS[other]["path"]}guide/" hreflang="{other}" lang="{other}">{LANGS[other]["name"]}</a>'
             for other in built)
-        examples = html.escape(load_examples(code)['examples'])
-        text = text.replace(
-            '</main>', f'<p class="more"><a href="../examples/">{examples}</a></p>\n<nav class="langs">{links}</nav>\n</main>', 1)
+        text = SITE_STYLE_BLOCK.sub(lambda match: SITE_STYLE + '</head>', text, count=1)
+        text = GNB_BLOCK.sub(lambda match: '<body>\n' + site_gnb(code, '../', 'guide', brand_svg), text, count=1)
+        text = text.replace('</main>', site_footer(code, '../', links) + '</main>', 1)
         if code != 'ko':
             check_no_korean(text, f'{code}/guide/index.html')
         path.write_text(text)
@@ -186,7 +235,7 @@ def tree_list(nodes, css=''):
     return f'<ul{css}>{items}</ul>' if items else ''
 
 
-def example_page(codes, code, strings, suffix, title, description, body, icon, brand_svg):
+def site_page(codes, code, strings, suffix, title, description, body, icon, brand_svg, current=None):
     escape = html.escape
     depth = suffix.count('/') + 1
     home = '../' * depth
@@ -212,19 +261,11 @@ def example_page(codes, code, strings, suffix, title, description, body, icon, b
 <meta name="twitter:card" content="summary_large_image">
 {icon}
 <style>{EXAMPLE_STYLE}</style>
-</head>
+{SITE_STYLE}</head>
 <body>
-<main>
-<header>
-  <a class="brand" href="{app}">{brand_svg}{escape(strings['brand'])}</a>
-  <a class="cta" href="{app}">{escape(strings['start'])}</a>
-</header>
+{site_gnb(code, app, current, brand_svg)}<main>
 {body}
-<footer>
-  <p>{escape(strings['footer'])} <a href="{app}guide/">{escape(strings['guide'])}</a></p>
-  <nav class="langs">{langs}</nav>
-</footer>
-</main>
+{site_footer(code, app, langs)}</main>
 </body>
 </html>
 '''
@@ -248,10 +289,10 @@ def build_examples(codes):
   <div class="actions"><a class="cta" href="../#x{item['slug']}">{escape(strings['open'])}</a><a class="ghost" href="{item['slug']}/">{escape(strings['more'])}</a></div>
 </article>
 ''' for item in strings['items'])
-        pages = {'examples/': example_page(
+        pages = {'examples/': site_page(
             codes, code, strings, 'examples/', strings['index_title'], strings['index_description'],
             f'<h1>{escape(strings["index_h1"])}</h1>\n<p class="lead">{escape(strings["index_lead"])}</p>\n<div class="cards">\n{cards}</div>',
-            icon, brand_svg)}
+            icon, brand_svg, 'examples')}
         for item in strings['items']:
             others = ''.join(
                 f'<li><a class="ghost" href="../{other["slug"]}/">{escape(other["title"])}</a></li>'
@@ -267,8 +308,8 @@ def build_examples(codes):
 <h2>{escape(strings['others'])}</h2>
 <ul class="others">{others}</ul>'''
             suffix = f'examples/{item["slug"]}/'
-            pages[suffix] = example_page(
-                codes, code, strings, suffix, strings['detail_title'].replace('{title}', item['title']), item['summary'], body, icon, brand_svg)
+            pages[suffix] = site_page(
+                codes, code, strings, suffix, strings['detail_title'].replace('{title}', item['title']), item['summary'], body, icon, brand_svg, 'examples')
         data = json.dumps({item['slug']: example_snapshot(item) for item in strings['items']}, ensure_ascii=False)
         if code != 'ko':
             check_no_korean(data, f'{code}/examples/data.json')
@@ -282,6 +323,24 @@ def build_examples(codes):
             target.write_text(text)
         print(f'{LANGS[code]["path"]}examples/ ({len(pages)}개 페이지)')
     return suffixes
+
+
+def build_privacy(codes):
+    escape = html.escape
+    guide = (ROOT / LANGS['ko']['path'] / 'guide' / 'index.html').read_text()
+    icon, brand_svg = ICON.search(guide).group(0), BRAND_SVG.search(guide).group(0)
+    for code in codes:
+        site = load_site(code)
+        sections = ''.join(f'<h2>{escape(heading)}</h2>\n<p>{escape(paragraph)}</p>\n' for heading, paragraph in site['sections'])
+        body = f'<h1>{escape(site["privacy"])}</h1>\n<p class="crumb">{escape(site["privacy_updated"])}</p>\n<p class="lead">{escape(site["privacy_lead"])}</p>\n{sections}'
+        text = site_page(codes, code, load_examples(code), 'privacy/', site['privacy_title'], site['privacy_description'], body, icon, brand_svg)
+        if code != 'ko':
+            check_no_korean(text, f'{code}/privacy/')
+        target = ROOT / LANGS[code]['path'] / 'privacy' / 'index.html'
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(text)
+    print(f'개인정보처리방침 {len(codes)}개 페이지')
+    return 'privacy/'
 
 
 def build_redirects(suffixes):
@@ -317,5 +376,6 @@ def build_sitemap(codes, guides, examples):
 codes = available()
 build_app(codes)
 guides, examples = build_guides(codes), build_examples(codes)
+privacy = build_privacy(codes)
 build_redirects(['', 'guide/'] + examples)
-build_sitemap(codes, guides, examples)
+build_sitemap(codes, guides, examples + [privacy])

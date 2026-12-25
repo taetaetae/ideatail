@@ -1,0 +1,37 @@
+{
+ "nav_home": "Start",
+ "nav_examples": "Beispiele",
+ "nav_guide": "Anleitung",
+ "privacy": "Datenschutz",
+ "contact": "Kontakt",
+ "privacy_title": "Datenschutzerklärung | Ideatail",
+ "privacy_description": "Ideatail ist ein Mindmap-Werkzeug ohne Konten und ohne Speicherung auf einem Server. Diese Seite erklärt, was wo gespeichert und was übertragen wird.",
+ "privacy_updated": "Gültig ab: 26. Dezember 2026",
+ "privacy_lead": "Ideatail kommt ohne Anmeldung aus und sendet deine Mindmaps nicht an einen Server. Diese Seite erklärt, welche Informationen wo verbleiben.",
+ "sections": [
+  [
+   "Erhobene personenbezogene Daten",
+   "Ideatail erhebt keine personenbezogenen Daten wie Name, E-Mail-Adresse oder Telefonnummer. Es gibt keine Konten und daher auch keine Anmeldedaten."
+  ],
+  [
+   "Wo deine Mindmaps gespeichert werden",
+   "Maps und Anzeigeeinstellungen (Dunkelmodus, Menüzustand usw.) werden ausschließlich im Speicher des Browsers abgelegt, den du gerade verwendest (localStorage). Der Betreiber kann sie nicht einsehen. Sie werden gelöscht, wenn du die Browserdaten löschst."
+  ],
+  [
+   "Freigabelinks",
+   "Ein Freigabelink enthält den Inhalt der Map hinter dem # in der Adresse. Browser senden diesen Teil nicht an den Server. Wer den Link erhält, kann den Inhalt sehen – gib ihn daher nur an Personen weiter, die ihn brauchen, und schütze sensible Inhalte mit einem Passwort."
+  ],
+  [
+   "Hosting und Zugriffsprotokolle",
+   "Diese Website wird über GitHub Pages bereitgestellt. Beim Laden einer Seite kann GitHub Zugriffsdaten wie deine IP-Adresse verarbeiten; dafür gilt die Datenschutzerklärung von GitHub."
+  ],
+  [
+   "Werbung und Cookies",
+   "Derzeit gibt es auf dieser Website weder Werbung noch Analysewerkzeuge, und es werden keine Cookies verwendet. Sollten künftig Google-AdSense-Anzeigen oder eine Besuchsstatistik eingeführt werden, können Drittanbieter einschließlich Google Cookies verwenden, um Anzeigen auf Grundlage früherer Besuche zu schalten. In diesem Fall wird diese Seite vor der Einführung aktualisiert, einschließlich einer Anleitung zum Deaktivieren personalisierter Werbung."
+  ],
+  [
+   "Kontakt und Änderungen",
+   "Für Fragen nutze bitte den Kontakt-Link unten (Issues im GitHub-Repository). Ändert sich diese Erklärung, wird die neue Fassung mit ihrem Gültigkeitsdatum auf dieser Seite veröffentlicht."
+  ]
+ ]
+}

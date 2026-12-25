@@ -1,0 +1,37 @@
+{
+ "nav_home": "Beranda",
+ "nav_examples": "Contoh",
+ "nav_guide": "Panduan",
+ "privacy": "Kebijakan Privasi",
+ "contact": "Kontak",
+ "privacy_title": "Kebijakan Privasi | Ideatail",
+ "privacy_description": "Ideatail adalah alat peta pikiran tanpa akun dan tanpa penyimpanan di server. Halaman ini menjelaskan apa yang disimpan, di mana, dan apa yang dikirim.",
+ "privacy_updated": "Tanggal berlaku: 26 Desember 2026",
+ "privacy_lead": "Ideatail tidak memerlukan pendaftaran dan tidak mengirim peta pikiran yang Anda buat ke server. Halaman ini menjelaskan informasi apa yang tersimpan dan di mana.",
+ "sections": [
+  [
+   "Data pribadi yang kami kumpulkan",
+   "Ideatail tidak mengumpulkan data pribadi seperti nama, alamat email, atau nomor telepon. Tidak ada akun, sehingga tidak ada data login juga."
+  ],
+  [
+   "Tempat peta pikiran disimpan",
+   "Peta dan pengaturan tampilan (mode gelap, keadaan menu, dan sebagainya) hanya disimpan di penyimpanan browser yang sedang Anda gunakan (localStorage). Pengelola tidak dapat melihatnya. Semuanya terhapus saat Anda menghapus data browser."
+  ],
+  [
+   "Tautan berbagi",
+   "Tautan berbagi memuat isi peta setelah tanda # pada alamat. Browser tidak mengirim bagian itu ke server. Siapa pun yang menerima tautan dapat melihat isinya, jadi kirimkan hanya kepada orang yang membutuhkan dan lindungi isi yang sensitif dengan kata sandi."
+  ],
+  [
+   "Hosting dan catatan akses",
+   "Situs ini disajikan melalui GitHub Pages. Saat halaman dimuat, GitHub dapat memproses catatan akses seperti alamat IP Anda, sesuai pernyataan privasi GitHub sendiri."
+  ],
+  [
+   "Iklan dan cookie",
+   "Saat ini situs ini tidak memiliki iklan maupun alat statistik kunjungan, dan tidak menggunakan cookie. Jika kelak iklan Google AdSense atau statistik kunjungan ditambahkan, vendor pihak ketiga termasuk Google dapat menggunakan cookie untuk menayangkan iklan berdasarkan kunjungan Anda sebelumnya. Dalam hal itu halaman ini akan diperbarui sebelum diterapkan, beserta cara menonaktifkan iklan yang dipersonalisasi."
+  ],
+  [
+   "Kontak dan perubahan",
+   "Untuk pertanyaan, gunakan tautan Kontak di bawah (issue di repositori GitHub). Jika kebijakan ini berubah, versi barunya akan dimuat di halaman ini beserta tanggal berlakunya."
+  ]
+ ]
+}

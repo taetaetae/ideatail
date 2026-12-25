@@ -1,0 +1,37 @@
+{
+ "nav_home": "Accueil",
+ "nav_examples": "Exemples",
+ "nav_guide": "Guide",
+ "privacy": "Politique de confidentialité",
+ "contact": "Contact",
+ "privacy_title": "Politique de confidentialité | Ideatail",
+ "privacy_description": "Ideatail est un outil de cartes mentales sans compte ni stockage sur serveur. Cette page explique ce qui est enregistré, où, et ce qui est transmis.",
+ "privacy_updated": "Date d’entrée en vigueur : 26 décembre 2026",
+ "privacy_lead": "Ideatail ne demande aucune inscription et n’envoie pas vos cartes mentales à un serveur. Cette page explique quelles informations sont conservées et où.",
+ "sections": [
+  [
+   "Données personnelles collectées",
+   "Ideatail ne collecte aucune donnée personnelle telle que votre nom, votre adresse e-mail ou votre numéro de téléphone. Il n’y a pas de compte, donc pas d’identifiants de connexion non plus."
+  ],
+  [
+   "Où vos cartes sont enregistrées",
+   "Les cartes et les réglages d’affichage (mode sombre, état du menu, etc.) sont enregistrés uniquement dans le stockage du navigateur que vous utilisez (localStorage). L’exploitant ne peut pas les voir. Ils sont supprimés lorsque vous effacez les données du navigateur."
+  ],
+  [
+   "Liens de partage",
+   "Un lien de partage contient le contenu de la carte après le # de l’adresse. Les navigateurs n’envoient pas cette partie au serveur. Toute personne qui reçoit le lien peut voir le contenu : envoyez-le uniquement à ceux qui en ont besoin et protégez les contenus sensibles par un mot de passe."
+  ],
+  [
+   "Hébergement et journaux d’accès",
+   "Ce site est servi par GitHub Pages. Lors du chargement d’une page, GitHub peut traiter des journaux d’accès tels que votre adresse IP, conformément à sa propre déclaration de confidentialité."
+  ],
+  [
+   "Publicités et cookies",
+   "Ce site ne contient actuellement ni publicité ni outil de mesure d’audience, et n’utilise pas de cookies. Si des publicités Google AdSense ou une mesure d’audience sont ajoutées à l’avenir, des fournisseurs tiers, dont Google, pourront utiliser des cookies pour afficher des annonces en fonction de vos visites précédentes. Dans ce cas, cette page sera mise à jour avant leur mise en place, avec la marche à suivre pour désactiver les annonces personnalisées."
+  ],
+  [
+   "Contact et modifications",
+   "Pour toute question, utilisez le lien Contact ci-dessous (tickets du dépôt GitHub). Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date d’entrée en vigueur."
+  ]
+ ]
+}

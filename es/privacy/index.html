@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de privacidad | Ideatail</title>
+<meta name="description" content="Ideatail es una herramienta de mapas mentales sin cuentas ni almacenamiento en servidor. Esta página explica qué se guarda, dónde y qué se transmite.">
+<link rel="canonical" href="https://taetaetae.github.io/ideatail/es/privacy/">
+<link rel="alternate" hreflang="ko" href="https://taetaetae.github.io/ideatail/ko/privacy/">
+<link rel="alternate" hreflang="en" href="https://taetaetae.github.io/ideatail/en/privacy/">
+<link rel="alternate" hreflang="es" href="https://taetaetae.github.io/ideatail/es/privacy/">
+<link rel="alternate" hreflang="pt" href="https://taetaetae.github.io/ideatail/pt/privacy/">
+<link rel="alternate" hreflang="ja" href="https://taetaetae.github.io/ideatail/ja/privacy/">
+<link rel="alternate" hreflang="zh" href="https://taetaetae.github.io/ideatail/zh/privacy/">
+<link rel="alternate" hreflang="fr" href="https://taetaetae.github.io/ideatail/fr/privacy/">
+<link rel="alternate" hreflang="de" href="https://taetaetae.github.io/ideatail/de/privacy/">
+<link rel="alternate" hreflang="id" href="https://taetaetae.github.io/ideatail/id/privacy/">
+<link rel="alternate" hreflang="vi" href="https://taetaetae.github.io/ideatail/vi/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://taetaetae.github.io/ideatail/ko/privacy/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ideatail">
+<meta property="og:title" content="Política de privacidad | Ideatail">
+<meta property="og:description" content="Ideatail es una herramienta de mapas mentales sin cuentas ni almacenamiento en servidor. Esta página explica qué se guarda, dónde y qué se transmite.">
+<meta property="og:url" content="https://taetaetae.github.io/ideatail/es/privacy/">
+<meta property="og:image" content="https://taetaetae.github.io/ideatail/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23fff'/%3E%3Cg fill='none' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M16 16C20 15 21 9 26 7' stroke='%23e8590c'/%3E%3Cpath d='M16 16C21 17 22 21 27 22' stroke='%231c7ed6'/%3E%3Cpath d='M16 16C11 16 10 19 5 21' stroke='%232f9e44'/%3E%3C/g%3E%3Ccircle cx='26' cy='7' r='2.6' fill='%23e8590c'/%3E%3Ccircle cx='27' cy='22' r='2.6' fill='%231c7ed6'/%3E%3Ccircle cx='5' cy='21' r='2.6' fill='%232f9e44'/%3E%3Ccircle cx='16' cy='16' r='5.2' fill='%23212529'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#212529;--soft:#495057;--line:#dee2e6;--panel:#f8f9fa;--strong:#212529;--strong-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#16181c;--ink:#e9ecef;--soft:#adb5bd;--line:#3a3f45;--panel:#23262b;--strong:#e9ecef;--strong-ink:#16181c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.75}
+html[lang="ko"] body{word-break:keep-all}
+main{max-width:860px;margin:0 auto;padding:32px 20px 80px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:40px}
+header a.brand{display:flex;align-items:center;gap:8px;color:inherit;font-weight:800;text-decoration:none}
+header svg{width:44px;height:30px}
+a{color:inherit}
+a.cta{display:inline-block;padding:10px 18px;border-radius:12px;background:var(--strong);color:var(--strong-ink);font-weight:700;text-decoration:none}
+a.ghost{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none}
+h1{margin:0 0 16px;font-size:32px;line-height:1.3;letter-spacing:-.02em}
+h2{margin:48px 0 12px;font-size:22px;letter-spacing:-.01em}
+p{margin:0 0 14px;color:var(--soft)}
+.lead{font-size:18px}
+.crumb{margin-bottom:12px;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:28px}
+.card{display:flex;flex-direction:column;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.card h2{margin:0 0 6px;font-size:19px}
+.card h2 a{text-decoration:none}
+.card p{font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0;list-style:none}
+.chips li{padding:2px 10px;border:1px solid var(--line);border-radius:999px;background:var(--bg);font-size:13px;color:var(--soft)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.tree,.tree ul{margin:0;padding-left:22px;color:var(--soft)}
+.tree{padding:18px 18px 18px 40px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.tree>li{margin-top:8px;color:var(--ink);font-weight:600}
+.tree ul{font-weight:400;color:var(--soft)}
+ol{margin:0 0 14px;padding-left:22px;color:var(--soft)}
+li{margin-bottom:4px}
+.others{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+.langs{margin-top:12px;font-size:14px;color:var(--soft)}
+</style>
+<style id="site">
+.gnb{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;height:52px;padding:0 16px;border-bottom:1px solid var(--line);background:var(--bg)}
+.gnb .brand{display:flex;align-items:center;gap:8px;margin-right:auto;color:inherit;font-weight:800;text-decoration:none}
+.gnb svg{width:44px;height:30px}
+.gnb nav{display:flex;gap:2px}
+.gnb nav a{padding:5px 10px;border-radius:9px;color:inherit;font-size:14px;text-decoration:none}
+.gnb nav a:hover,.gnb nav a[aria-current]{background:var(--panel)}
+.gnb .cta{padding:6px 14px;font-size:14px}
+footer p{margin-bottom:10px}
+footer a{color:inherit}
+footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer .links a{text-decoration:none}
+footer .links a:hover{text-decoration:underline}
+@media (max-width:600px){.gnb{padding:0 10px}.gnb .brand span,.gnb .cta{display:none}}
+</style>
+</head>
+<body>
+<div class="gnb"><a class="brand" href="../../es/"><svg viewBox="0 0 47 32" aria-hidden="true"><g fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M23.5 16C31 16 29 6 36 6" stroke="#e8590c"/><path d="M23.5 16C31 16 29 26 36 26" stroke="#1c7ed6"/><path d="M23.5 16C16 16 18 8 11 8" stroke="#2f9e44"/><path d="M23.5 16C16 16 18 24 11 24" stroke="#ae3ec9"/></g><rect x="36" y="2.5" width="10" height="7" rx="3.5" fill="#e8590c"/><rect x="36" y="22.5" width="10" height="7" rx="3.5" fill="#1c7ed6"/><rect x="1" y="4.5" width="10" height="7" rx="3.5" fill="#2f9e44"/><rect x="1" y="20.5" width="10" height="7" rx="3.5" fill="#ae3ec9"/><rect x="14.5" y="10" width="18" height="12" rx="6" fill="currentColor"/></svg><span>Ideatail</span></a><nav><a href="../../es/">Inicio</a><a href="../../es/examples/">Ejemplos</a><a href="../../es/guide/">Guía</a></nav><a class="cta" href="../../es/">Empezar con un mapa en blanco</a></div>
+<main>
+<h1>Política de privacidad</h1>
+<p class="crumb">Fecha de entrada en vigor: 26 de diciembre de 2026</p>
+<p class="lead">Ideatail no tiene registro y no envía a ningún servidor los mapas mentales que creas. Esta página explica qué información queda y dónde.</p>
+<h2>Datos personales que recopilamos</h2>
+<p>Ideatail no recopila datos personales como tu nombre, correo electrónico o teléfono. No hay cuentas, así que tampoco hay datos de inicio de sesión.</p>
+<h2>Dónde se guardan tus mapas</h2>
+<p>Los mapas y los ajustes de pantalla (modo oscuro, estado del menú, etc.) se guardan solo en el almacenamiento del navegador que estás usando (localStorage). El operador no puede verlos. Se eliminan cuando borras los datos del navegador.</p>
+<h2>Enlaces para compartir</h2>
+<p>Un enlace para compartir lleva el contenido del mapa después del # de la dirección. Los navegadores no envían esa parte al servidor. Quien reciba el enlace puede ver el contenido, así que envíalo solo a quien lo necesite y protege el contenido sensible con una contraseña.</p>
+<h2>Alojamiento y registros de acceso</h2>
+<p>Este sitio se sirve con GitHub Pages. Al cargar una página, GitHub puede procesar registros de acceso como tu dirección IP, conforme a su propia declaración de privacidad.</p>
+<h2>Anuncios y cookies</h2>
+<p>Actualmente este sitio no tiene anuncios ni herramientas de analítica, y no usa cookies. Si en el futuro se añaden anuncios de Google AdSense o analítica, proveedores externos, incluido Google, podrán usar cookies para mostrar anuncios basados en tus visitas anteriores. En ese caso esta página se actualizará antes de introducirlos, con instrucciones para desactivar los anuncios personalizados.</p>
+<h2>Contacto y cambios</h2>
+<p>Para consultas, usa el enlace Contacto de abajo (incidencias del repositorio de GitHub). Si esta política cambia, la nueva versión se publicará en esta página con su fecha de entrada en vigor.</p>
+
+<footer>
+  <p>Ideatail es una herramienta online gratuita para hacer mapas mentales sin registrarse. Tus mapas se guardan solo en tu navegador.</p>
+  <nav class="links"><a href="../../es/examples/">Ejemplos</a><a href="../../es/guide/">Qué es y cómo se usa</a><a href="../../es/privacy/">Política de privacidad</a><a href="https://github.com/taetaetae/ideatail/issues" rel="noopener noreferrer">Contacto</a></nav>
+  <nav class="langs"><a href="../../ko/privacy/" hreflang="ko" lang="ko">한국어</a> · <a href="../../en/privacy/" hreflang="en" lang="en">English</a> · <a href="../../es/privacy/" hreflang="es" lang="es">Español</a> · <a href="../../pt/privacy/" hreflang="pt" lang="pt">Português</a> · <a href="../../ja/privacy/" hreflang="ja" lang="ja">日本語</a> · <a href="../../zh/privacy/" hreflang="zh" lang="zh">中文</a> · <a href="../../fr/privacy/" hreflang="fr" lang="fr">Français</a> · <a href="../../de/privacy/" hreflang="de" lang="de">Deutsch</a> · <a href="../../id/privacy/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../vi/privacy/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+</footer>
+</main>
+</body>
+</html>

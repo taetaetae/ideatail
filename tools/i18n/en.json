@@ -2,7 +2,6 @@
  "마인드맵 — 로그인 없이 바로 그리고 링크 하나로 공유하는 무료 온라인 마인드맵 | Ideatail": "Mind Map — Free Online Mind Map Maker, No Sign-up, Share with One Link | Ideatail",
  "백지 한가운데 주제에서 Tab 한 번으로 가지를 뻗는 무료 온라인 마인드맵. 로그인 없이 바로 쓰고, 링크 하나로 공유하며 비밀번호로 잠글 수 있습니다. 이미지·PDF·마크다운 내보내기와 다크 모드를 지원합니다.": "A free online mind map maker that starts from one topic on a blank canvas. Press Tab to grow branches, share with a single link and lock it with a password. No sign-up. Export to PNG, PDF and Markdown, with dark mode.",
  "<h1>Ideatail 마인드맵</h1>": "<h1>Ideatail — Mind Map</h1>",
- "Ideatail 소개와 사용법": "About Ideatail and how to use it",
  "소개와 사용법": "About and guide",
  "제목 없는 맵": "Untitled map",
  "맵 제목": "Map title",
@@ -122,7 +121,6 @@
  "공유받은 맵의 사본을 열었어요. 마음껏 고쳐도 원본은 바뀌지 않습니다.": "You opened a copy of a shared map. Edit freely — the original will not change.",
  "새 맵 만들기": "Create a new map",
  "예시에서 시작": "Start from an example",
- "예시 맵 모음": "Example maps",
  "메뉴 접기/펼치기": "Collapse/expand menu",
  "원형으로 펼치기": "Spread in a circle",
  "다음은 마인드맵입니다. 들여쓰기가 깊을수록 하위 항목이고, > 로 시작하는 줄은 바로 위 항목의 메모입니다.": "This is a mind map. Deeper indentation means a sub-item, and lines starting with > are notes for the item above.",
@@ -148,5 +146,11 @@
  "'전체 백업'": "'Back up all'",
  "맵 ${count}개를 백업 파일에서 불러왔어요": "Imported ${count} maps from the backup file",
  "백업 파일에 새로 불러올 맵이 없어요": "No new maps to import from the backup file",
- "맵이 여러 개 쌓였어요. 불러오기의 전체 백업으로 파일도 받아 두세요.": "You have several maps now. Use Back up all in My maps to keep a file copy too."
+ "맵이 여러 개 쌓였어요. 불러오기의 전체 백업으로 파일도 받아 두세요.": "You have several maps now. Use Back up all in My maps to keep a file copy too.",
+ ">홈<": ">Home<",
+ ">예시<": ">Examples<",
+ ">가이드<": ">Guide<",
+ "aria-label=\"메뉴\"": "aria-label=\"Menu\"",
+ "'개인정보처리방침'": "'Privacy Policy'",
+ "'문의'": "'Contact'"
 }

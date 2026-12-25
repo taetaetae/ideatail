@@ -1,0 +1,37 @@
+{
+ "nav_home": "Home",
+ "nav_examples": "Examples",
+ "nav_guide": "Guide",
+ "privacy": "Privacy Policy",
+ "contact": "Contact",
+ "privacy_title": "Privacy Policy | Ideatail",
+ "privacy_description": "Ideatail is a mind map tool with no accounts and no server-side storage. This page explains what is stored where and what is transmitted.",
+ "privacy_updated": "Effective date: December 26, 2026",
+ "privacy_lead": "Ideatail has no sign-up and does not send the mind maps you make to a server. This page explains what information ends up where.",
+ "sections": [
+  [
+   "Personal information we collect",
+   "Ideatail does not collect personal information such as your name, email address or phone number. There are no accounts, so there is no login information either."
+  ],
+  [
+   "Where your mind maps are stored",
+   "Maps and display settings (dark mode, menu state and so on) are stored only in the storage of the browser you are using (localStorage). The operator cannot see them. They are deleted when you clear your browser data."
+  ],
+  [
+   "Share links",
+   "A share link carries the map content after the # in the address. Browsers do not send that part to a server. Anyone who receives the link can see the content, so send it only to people who need it and protect sensitive content with a password."
+  ],
+  [
+   "Hosting and access logs",
+   "This site is served by GitHub Pages. When a page loads, GitHub may process access logs such as your IP address, under GitHub’s own privacy statement."
+  ],
+  [
+   "Ads and cookies",
+   "This site currently has no ads and no analytics tools, and it does not use cookies. If Google AdSense ads or analytics are added in the future, third-party vendors including Google may use cookies to show ads based on your earlier visits. In that case this page will be updated before they are introduced, with instructions for turning off personalized ads."
+  ],
+  [
+   "Contact and changes",
+   "For questions, use the Contact link below (issues in the GitHub repository). If this policy changes, the new version will be posted on this page with its effective date."
+  ]
+ ]
+}
