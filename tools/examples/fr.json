@@ -1,0 +1,131 @@
+{
+  "brand": "Carte Mentale",
+  "start": "Partir d’une carte vierge",
+  "guide": "Présentation et mode d’emploi",
+  "examples": "Exemples",
+  "index_title": "Exemples de carte mentale : 8 modèles gratuits à ouvrir et modifier",
+  "index_description": "Notes de lecture, compte rendu de réunion, plan de projet, révisions d’examen, voyage, brainstorming, analyse SWOT, tâches de la semaine : des exemples et modèles de carte mentale gratuits, à ouvrir et personnaliser sans inscription.",
+  "index_h1": "Exemples de carte mentale à ouvrir et personnaliser",
+  "index_lead": "Difficile de démarrer devant une page blanche ? Partez d’un exemple. En ouvrant celui qui vous plaît, vous en créez une copie dans votre navigateur et vous pouvez l’adapter à votre contenu immédiatement, sans connexion.",
+  "open": "Ouvrir et modifier",
+  "more": "Voir toute la structure",
+  "detail_title": "Exemple de carte mentale : {title} (modèle gratuit à modifier)",
+  "detail_h1": "Exemple de carte mentale : {title}",
+  "structure": "Structure de cette carte",
+  "how": "Comment l’utiliser",
+  "how_steps": [
+    "Cliquez sur « Ouvrir et modifier » pour ouvrir une copie de cet exemple dans votre navigateur. Aucune inscription ni connexion n’est nécessaire.",
+    "Cliquez sur un nœud pour y saisir votre contenu, puis appuyez sur Tab pour ajouter une sous-branche et sur Enter pour ajouter une branche de même niveau.",
+    "Une fois la carte terminée, partagez-la avec un simple lien ou exportez-la en image, en PDF ou en Markdown."
+  ],
+  "others": "Autres exemples",
+  "footer": "Carte Mentale est un outil gratuit de carte mentale en ligne, sans inscription. Vos cartes sont enregistrées uniquement dans votre navigateur.",
+  "items": [
+    {
+      "slug": "reading-notes",
+      "title": "Fiche de lecture",
+      "summary": "Rassemblez sur une seule page les idées clés d’un livre, les citations marquantes, vos réflexions et les actions à mener.",
+      "description": "Si vous ne notez que le résumé après avoir lu un livre, vous l’oubliez vite. Cette carte mentale de fiche de lecture s’organise en cinq parties : informations sur le livre, idées clés, citations marquantes, réflexions personnelles et actions à mener. Même longtemps après, vous retrouvez d’un coup d’œil l’essentiel du livre et ce que vous en avez retiré. Elle peut aussi servir de plan avant de rédiger un compte rendu de lecture ou une critique.",
+      "tree": ["Fiche de lecture",
+        ["Le livre", "Titre", "Auteur", "Dates de lecture"],
+        ["Idées clés", "Idée 1", "Idée 2", "Idée 3"],
+        ["Citations marquantes", "Citation et page", "Pourquoi ce passage"],
+        ["Mes réflexions", "Points d’accord", "Points de désaccord", "À approfondir"],
+        ["Actions", "À essayer cette semaine", "Habitude à prendre"]
+      ]
+    },
+    {
+      "slug": "meeting-notes",
+      "title": "Compte rendu de réunion",
+      "summary": "Une structure pour noter en direct l’ordre du jour, les échanges, les décisions et les actions.",
+      "description": "Après une réunion, on ne sait souvent plus très bien ce qui a été décidé ni qui doit faire quoi. Cette carte mentale de compte rendu de réunion comporte des branches pour les informations générales, l’ordre du jour, les échanges, les décisions et les actions, afin de tout noter en direct. Partagez le lien à la fin : votre compte rendu est prêt.",
+      "tree": ["Compte rendu de réunion",
+        ["Informations", "Date et heure", "Participants", "Objectif"],
+        ["Ordre du jour", "Point 1", "Point 2", "Point 3"],
+        ["Échanges", "Avis exprimés", "Points de débat", "À vérifier"],
+        ["Décisions", "Décision 1", "Décision 2"],
+        ["Actions", "Responsable et échéance", "Prochaine réunion"]
+      ]
+    },
+    {
+      "slug": "project-plan",
+      "title": "Plan de projet",
+      "summary": "Objectifs, périmètre, planning, rôles et risques sur une seule page pour une vue d’ensemble du projet.",
+      "description": "Au lancement d’un projet, quand les objectifs, le périmètre et le planning sont dispersés dans plusieurs documents, la vue d’ensemble manque. Cette carte mentale de plan de projet réunit sur une seule page les objectifs, le périmètre, le planning, les rôles, les risques et la communication, pour vérifier que rien n’a été oublié. Utilisez-la pour une réunion de lancement ou comme ébauche de cahier des charges.",
+      "tree": ["Plan de projet",
+        ["Objectifs", "Problème à résoudre", "Critères de réussite"],
+        ["Périmètre", "Inclus", "Exclu"],
+        ["Planning", ["Phase 1 : préparation", "Recueil des besoins"], ["Phase 2 : réalisation", "Point d’étape"], ["Phase 3 : clôture", "Bilan"]],
+        ["Rôles", "Chef de projet", "Équipe opérationnelle", "Relecteur"],
+        ["Risques", "Retard", "Manque d’effectifs", "Parades"],
+        ["Communication", "Réunions régulières", "Suivi d’avancement"]
+      ]
+    },
+    {
+      "slug": "study-plan",
+      "title": "Planning de révision",
+      "summary": "Organisez vos révisions d’examen : programme par matière, points faibles et planning semaine par semaine.",
+      "description": "Plus le programme d’un examen est vaste, plus il est difficile de savoir par où commencer. Cette carte mentale de planning de révision présente d’un coup d’œil les informations sur l’examen, le programme par matière, les points faibles, le planning par semaine et les méthodes de travail. Ajoutez les chapitres sur les branches des matières et changez la couleur de ceux que vous avez terminés.",
+      "tree": ["Planning de révision",
+        ["L’examen", "Date", "Programme", "Note visée"],
+        ["Programme par matière", ["Matière 1", "Chapitre 1", "Chapitre 2"], ["Matière 2", "Chapitre 1", "Chapitre 2"], ["Matière 3", "Chapitre 1", "Chapitre 2"]],
+        ["Points faibles", "Erreurs fréquentes", "Notions confuses"],
+        ["Planning par semaine", "J-3 semaines : cours", "J-2 semaines : exercices", "J-1 semaine : erreurs", "Veille : relire les fiches"],
+        ["Méthodes", "Faire des fiches", "Refaire les annales", "Expliquer à voix haute"]
+      ]
+    },
+    {
+      "slug": "travel-plan",
+      "title": "Organisation de voyage",
+      "summary": "Itinéraire, transports, hébergement, visites, bagages et budget : préparez votre voyage branche par branche.",
+      "description": "Préparer un voyage, c’est penser à une foule de choses : billets, hébergement, programme, valise. Cette carte mentale d’organisation de voyage se divise en informations générales, transports, hébergement, lieux à visiter, affaires à emporter et budget, pour ne rien oublier. Envoyez le lien à vos compagnons de route pour la compléter ensemble.",
+      "tree": ["Organisation de voyage",
+        ["Infos générales", "Destination", "Dates", "Voyageurs"],
+        ["Transports", "Aller", "Retour", "Sur place"],
+        ["Hébergement", "Adresse", "Arrivée et départ", "Numéro de réservation"],
+        ["À visiter", ["Jour 1", "Matin", "Après-midi"], ["Jour 2", "Matin", "Après-midi"], "En cas de pluie"],
+        ["À emporter", "Passeport ou carte d’identité", "Chargeur", "Trousse à pharmacie", "Vêtements"],
+        ["Budget", "Transports", "Hébergement", "Repas", "Imprévus"]
+      ]
+    },
+    {
+      "slug": "brainstorming",
+      "title": "Brainstorming",
+      "summary": "Placez le sujet au centre et développez vos idées : problème, public, propositions, évaluation et prochaines étapes.",
+      "description": "Lors d’un remue-méninges, les idées notées au fil de l’eau s’éparpillent facilement. Cette carte mentale de brainstorming commence par le problème à résoudre et le public visé, laisse ensuite les idées s’accumuler librement, puis les trie selon des critères jusqu’aux prochaines étapes. Les touches Tab et Enter suffisent pour multiplier rapidement les branches d’idées.",
+      "tree": ["Brainstorming",
+        ["Problème à résoudre", "Gêne actuelle", "Pourquoi c’est important"],
+        ["Public visé", "Pour qui ?", "Ses attentes"],
+        ["Idées", "Idée 1", "Idée 2", "Idée 3", "Idée farfelue"],
+        ["Critères d’évaluation", "Impact", "Effort requis", "Originalité"],
+        ["Prochaines étapes", "Choisir la meilleure idée", "Tester à petite échelle", "Recueillir des avis"]
+      ]
+    },
+    {
+      "slug": "swot-analysis",
+      "title": "Analyse SWOT",
+      "summary": "Un cadre d’analyse qui distingue forces, faiblesses, opportunités et menaces, puis les relie à une stratégie.",
+      "description": "L’analyse SWOT permet de faire le point sur une situation à travers ses forces, faiblesses, opportunités et menaces. Cette carte mentale SWOT propose déjà des pistes de réflexion pour chacun des quatre volets, ainsi qu’une branche pour traduire l’analyse en stratégie. Elle convient à un business plan, à un exposé ou à une réflexion sur son orientation professionnelle.",
+      "tree": ["Analyse SWOT",
+        ["Forces", "Nos points forts", "Difficile à imiter"],
+        ["Faiblesses", "Ressources manquantes", "À améliorer"],
+        ["Opportunités", "Évolution du marché", "Nouveaux besoins"],
+        ["Menaces", "Concurrents", "Réglementation et contexte"],
+        ["Stratégie", "Saisir les opportunités", "Corriger les faiblesses", "Anticiper les menaces"]
+      ]
+    },
+    {
+      "slug": "weekly-todo",
+      "title": "To-do list de la semaine",
+      "summary": "Objectifs de la semaine, travail, vie personnelle, tâches en attente et bilan réunis sur une seule page.",
+      "description": "Quand la liste des tâches s’allonge, on ne voit plus ce qui compte. Cette carte mentale de to-do list hebdomadaire commence par les objectifs de la semaine, se divise en travail, vie personnelle et tâches en attente, puis se termine par une branche bilan pour le week-end. Supprimez les tâches terminées ou changez leur couleur, et dupliquez la carte chaque semaine pour repartir à zéro.",
+      "tree": ["To-do de la semaine",
+        ["Objectifs de la semaine", "La priorité absolue", "Si possible"],
+        ["Travail", "Échéances", "Réunions", "Réponses à envoyer"],
+        ["Personnel", "Sport", "Rendez-vous", "Ménage"],
+        ["En attente", "Une tâche qui traîne", "À reporter"],
+        ["Bilan", "Réussites", "Regrets", "À changer"]
+      ]
+    }
+  ]
+}

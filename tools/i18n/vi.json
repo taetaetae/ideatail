@@ -115,5 +115,16 @@
  "기본으로": "Mặc định",
  "직접 고르기": "Màu tùy chọn",
  "저장": "Lưu",
- "열기": "Mở"
+ "열기": "Mở",
+ "하위 가지 접기/펼치기 (Ctrl/⌘+/)": "Thu gọn/mở rộng nhánh (Ctrl/⌘+/)",
+ ">접기<": ">Thu gọn<",
+ "'접기'": "'Thu gọn'",
+ "'펼치기'": "'Mở rộng'",
+ "눌러서 펼치기": "Nhấp để mở rộng",
+ " · 목록을 복사해 붙여 넣으면 가지로": " · dán danh sách đã sao chép để tạo thành nhánh",
+ "노드 ${count}개를 붙여 넣었어요": "Đã dán ${count} nút",
+ "공유받은 맵의 사본을 열었어요. 마음껏 고쳐도 원본은 바뀌지 않습니다.": "Bạn đã mở bản sao của một sơ đồ được chia sẻ. Cứ thoải mái chỉnh sửa, bản gốc không thay đổi.",
+ "새 맵 만들기": "Tạo sơ đồ mới",
+ "예시에서 시작": "Bắt đầu từ mẫu",
+ "예시 맵 모음": "Sơ đồ mẫu"
 }

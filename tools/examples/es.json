@@ -1,0 +1,131 @@
+{
+  "brand": "Mapa Mental",
+  "start": "Empezar con un mapa en blanco",
+  "guide": "Qué es y cómo se usa",
+  "examples": "Ejemplos",
+  "index_title": "Ejemplos de mapas mentales: 8 plantillas gratis para editar",
+  "index_description": "Notas de lectura, acta de reunión, plan de proyecto, estudio para exámenes, viajes, lluvia de ideas, análisis FODA y tareas semanales. Ejemplos de mapas mentales y plantillas de mapa mental gratis que puedes abrir y adaptar sin registrarte.",
+  "index_h1": "Ejemplos de mapas mentales listos para editar",
+  "index_lead": "Si no sabes por dónde empezar ante una pantalla en blanco, parte de un ejemplo. Al abrir el que te guste se crea una copia en tu navegador, y puedes adaptarla a tu contenido al instante, sin iniciar sesión.",
+  "open": "Abrir y editar",
+  "more": "Ver la estructura completa",
+  "detail_title": "Ejemplo de mapa mental: {title} — plantilla gratis para editar",
+  "detail_h1": "Ejemplo de mapa mental: {title}",
+  "structure": "Estructura de este mapa",
+  "how": "Cómo usarlo",
+  "how_steps": [
+    "Haz clic en Abrir y editar y este ejemplo se abrirá como una copia en tu navegador. No hace falta registrarse ni iniciar sesión.",
+    "Haz clic en un nodo para escribir tu contenido; con Tab añades una subrama y con Enter, una rama del mismo nivel.",
+    "Cuando termines, comparte el mapa con un enlace o expórtalo como imagen, PDF o Markdown."
+  ],
+  "others": "Otros ejemplos",
+  "footer": "Mapa Mental es una herramienta online gratuita para hacer mapas mentales sin registrarse. Tus mapas se guardan solo en tu navegador.",
+  "items": [
+    {
+      "slug": "reading-notes",
+      "title": "Resumen de un libro",
+      "summary": "Reúne en una sola página las ideas clave de un libro, las frases que te marcaron, tus reflexiones y lo que vas a poner en práctica.",
+      "description": "Si después de leer un libro solo anotas el argumento, pronto lo olvidarás. Este mapa mental de un libro lo organiza en cinco partes: datos del libro, ideas principales, frases destacadas, mis reflexiones y acciones. Así, cuando vuelvas a verlo, captarás de un vistazo lo esencial y lo que te aportó. También sirve como esquema antes de escribir una reseña o un informe de lectura.",
+      "tree": ["Resumen de un libro",
+        ["Datos del libro", "Título", "Autor", "Fechas de lectura"],
+        ["Ideas principales", "Idea 1", "Idea 2", "Idea 3"],
+        ["Frases destacadas", "Cita y página", "Por qué la subrayé"],
+        ["Mis reflexiones", "Con qué coincido", "Con qué discrepo", "Para investigar más"],
+        ["Acciones", "Probar esta semana", "Convertir en hábito"]
+      ]
+    },
+    {
+      "slug": "meeting-notes",
+      "title": "Acta de reunión",
+      "summary": "Una estructura para anotar sobre la marcha el orden del día, lo que se discute, las decisiones y las tareas.",
+      "description": "Muchas veces termina una reunión y no queda claro qué se decidió ni quién se encarga de qué. Este mapa mental de acta de reunión se divide en datos de la reunión, orden del día, debate, decisiones y tareas, para que puedas tomar notas en el momento. Al terminar, compártelo con un enlace y ya tienes el acta.",
+      "tree": ["Acta de reunión",
+        ["Datos de la reunión", "Fecha y hora", "Asistentes", "Objetivo"],
+        ["Orden del día", "Punto 1", "Punto 2", "Punto 3"],
+        ["Debate", "Opiniones", "Puntos en discusión", "Por confirmar"],
+        ["Decisiones", "Decisión 1", "Decisión 2"],
+        ["Tareas", "Responsable y plazo", "Próxima reunión"]
+      ]
+    },
+    {
+      "slug": "project-plan",
+      "title": "Plan de proyecto",
+      "summary": "Despliega en una sola página objetivos, alcance, cronograma, roles y riesgos para ver el proyecto completo.",
+      "description": "Al iniciar un proyecto, si los objetivos, el alcance y el cronograma están repartidos en varios documentos, no se ve el panorama general. Este mapa mental de plan de proyecto reúne objetivos, alcance, cronograma, roles, riesgos y comunicación en una sola página, ideal para comprobar que no falta nada. Úsalo en la reunión de arranque o como borrador de la propuesta.",
+      "tree": ["Plan de proyecto",
+        ["Objetivos", "Problema a resolver", "Criterios de éxito"],
+        ["Alcance", "Qué incluye", "Qué no incluye"],
+        ["Cronograma", ["Fase 1: preparación", "Definir requisitos"], ["Fase 2: ejecución", "Revisión intermedia"], ["Fase 3: cierre", "Retrospectiva"]],
+        ["Roles", "Responsable", "Equipo ejecutor", "Revisor"],
+        ["Riesgos", "Retrasos", "Falta de personal", "Plan de respuesta"],
+        ["Comunicación", "Reuniones periódicas", "Informes de avance"]
+      ]
+    },
+    {
+      "slug": "study-plan",
+      "title": "Plan de estudio",
+      "summary": "Organiza toda la preparación del examen: temario por asignatura, puntos débiles y plan semanal.",
+      "description": "Cuanto más amplio es el temario, más difícil resulta decidir por dónde empezar. Este mapa mental de plan de estudio muestra de un vistazo toda la preparación: datos del examen, temario por asignatura, puntos débiles, plan semanal y métodos de estudio. Añade temas a cada asignatura y cambia el color de los que vayas terminando.",
+      "tree": ["Plan de estudio",
+        ["Datos del examen", "Fecha", "Temario", "Nota objetivo"],
+        ["Temario por asignatura", ["Asignatura 1", "Tema 1", "Tema 2"], ["Asignatura 2", "Tema 1", "Tema 2"], ["Asignatura 3", "Tema 1", "Tema 2"]],
+        ["Puntos débiles", "Errores frecuentes", "Conceptos confusos"],
+        ["Plan semanal", "3 semanas antes: conceptos", "2 semanas antes: ejercicios", "1 semana antes: errores", "Día anterior: repasar resúmenes"],
+        ["Métodos de estudio", "Hacer resúmenes", "Exámenes anteriores", "Explicar en voz alta"]
+      ]
+    },
+    {
+      "slug": "travel-plan",
+      "title": "Plan de viaje",
+      "summary": "Ordena la preparación del viaje en ramas: itinerario, transporte, alojamiento, lugares, equipaje y presupuesto.",
+      "description": "Preparar un viaje abre muchos frentes: vuelos, alojamiento, itinerario y maletas. Este mapa mental de plan de viaje se divide en datos básicos, transporte, alojamiento, lugares que visitar, equipaje y presupuesto, para que no se te olvide nada. También puedes enviar el enlace a quienes viajan contigo para completarlo entre todos.",
+      "tree": ["Plan de viaje",
+        ["Datos básicos", "Destino", "Fechas", "Acompañantes"],
+        ["Transporte", "Ida", "Vuelta", "Traslados locales"],
+        ["Alojamiento", "Ubicación", "Entrada y salida", "Número de reserva"],
+        ["Qué visitar", ["Día 1", "Mañana", "Tarde"], ["Día 2", "Mañana", "Tarde"], "Plan si llueve"],
+        ["Equipaje", "Pasaporte o identificación", "Cargador", "Botiquín", "Ropa"],
+        ["Presupuesto", "Transporte", "Alojamiento", "Comida", "Imprevistos"]
+      ]
+    },
+    {
+      "slug": "brainstorming",
+      "title": "Lluvia de ideas",
+      "summary": "Pon el tema en el centro y amplía tus ideas: problema, público, ideas, evaluación y próximos pasos.",
+      "description": "En una sesión de ideas, si se anota todo según va saliendo, es fácil que quede disperso. Este mapa mental de lluvia de ideas parte del problema y del público, sigue con una lista libre de ideas, las filtra con criterios de evaluación y llega hasta los próximos pasos. La rama de ideas crece muy rápido solo con Tab y Enter.",
+      "tree": ["Lluvia de ideas",
+        ["Problema a resolver", "Molestias actuales", "Por qué importa"],
+        ["Público", "Para quién es", "Qué necesita"],
+        ["Ideas", "Idea 1", "Idea 2", "Idea 3", "Idea descabellada"],
+        ["Criterios de evaluación", "Impacto", "Esfuerzo", "Originalidad"],
+        ["Próximos pasos", "Elegir la mejor idea", "Probar a pequeña escala", "Pedir opiniones"]
+      ]
+    },
+    {
+      "slug": "swot-analysis",
+      "title": "Análisis FODA",
+      "summary": "Una plantilla para separar fortalezas, debilidades, oportunidades y amenazas y convertirlas en estrategias.",
+      "description": "El análisis FODA (también llamado DAFO) es un método para ordenar la situación actual en fortalezas, oportunidades, debilidades y amenazas. Este mapa mental de análisis FODA incluye preguntas orientativas en cada área y una rama para convertir los resultados en estrategias. Sirve para un plan de negocio, una exposición de clase o una decisión sobre tu carrera.",
+      "tree": ["Análisis FODA",
+        ["Fortalezas", "Lo que hacemos bien", "Difícil de imitar"],
+        ["Debilidades", "Recursos escasos", "Aspectos a mejorar"],
+        ["Oportunidades", "Cambios del mercado", "Nueva demanda"],
+        ["Amenazas", "Competidores", "Cambios normativos o del entorno"],
+        ["Estrategias", "Aprovechar oportunidades", "Corregir debilidades", "Prepararse ante amenazas"]
+      ]
+    },
+    {
+      "slug": "weekly-todo",
+      "title": "Tareas semanales",
+      "summary": "Reúne en una página los objetivos de la semana, el trabajo, lo personal, lo pendiente y el balance final.",
+      "description": "Cuando la lista de tareas se alarga, deja de verse qué es importante. Este mapa mental de tareas semanales empieza por los objetivos de la semana, se divide en trabajo, personal y pendientes, y termina con una rama de balance para el fin de semana. Borra o cambia de color lo que termines y duplica el mapa cada semana para empezar de nuevo.",
+      "tree": ["Tareas semanales",
+        ["Objetivos de la semana", "Lo más importante", "Deseable terminar"],
+        ["Trabajo", "Con fecha límite", "Reuniones", "Por responder"],
+        ["Personal", "Ejercicio", "Citas", "Tareas del hogar"],
+        ["Pendientes", "Algo muy aplazado", "Pasa a la próxima"],
+        ["Balance", "Lo que salió bien", "Lo mejorable", "Qué cambiaré"]
+      ]
+    }
+  ]
+}

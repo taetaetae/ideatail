@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+import base64
+import html
 import json
 import pathlib
 import re
@@ -26,7 +28,45 @@ SELECT = re.compile(r'<select id="lang"([^>]*)>.*?</select>', re.S)
 CANONICAL = re.compile(r'<link rel="canonical" href="[^"]*">')
 OG_URL = re.compile(r'<meta property="og:url" content="[^"]*">')
 HEADER_LANG_LINK = re.compile(r'<a href="[^"]*" hreflang="[a-z]+" lang="[a-z]+" style="[^"]*">[^<]*</a>')
-GUIDE_NAV = re.compile(r'<nav class="langs">.*?</nav>\n', re.S)
+GUIDE_NAV = re.compile(r'(<p class="more">.*?</p>\n)?<nav class="langs">.*?</nav>\n', re.S)
+ICON = re.compile(r'<link rel="icon" href="[^"]*">')
+BRAND_SVG = re.compile(r'<svg viewBox="0 0 32 32".*?</svg>', re.S)
+EXAMPLE_STYLE = '''
+:root{color-scheme:light dark;--bg:#fff;--ink:#212529;--soft:#495057;--line:#dee2e6;--panel:#f8f9fa;--strong:#212529;--strong-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#16181c;--ink:#e9ecef;--soft:#adb5bd;--line:#3a3f45;--panel:#23262b;--strong:#e9ecef;--strong-ink:#16181c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.75}
+html[lang="ko"] body{word-break:keep-all}
+main{max-width:860px;margin:0 auto;padding:32px 20px 80px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:40px}
+header a.brand{display:flex;align-items:center;gap:8px;color:inherit;font-weight:800;text-decoration:none}
+header svg{width:30px;height:30px}
+a{color:inherit}
+a.cta{display:inline-block;padding:10px 18px;border-radius:12px;background:var(--strong);color:var(--strong-ink);font-weight:700;text-decoration:none}
+a.ghost{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none}
+h1{margin:0 0 16px;font-size:32px;line-height:1.3;letter-spacing:-.02em}
+h2{margin:48px 0 12px;font-size:22px;letter-spacing:-.01em}
+p{margin:0 0 14px;color:var(--soft)}
+.lead{font-size:18px}
+.crumb{margin-bottom:12px;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:28px}
+.card{display:flex;flex-direction:column;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.card h2{margin:0 0 6px;font-size:19px}
+.card h2 a{text-decoration:none}
+.card p{font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0;list-style:none}
+.chips li{padding:2px 10px;border:1px solid var(--line);border-radius:999px;background:var(--bg);font-size:13px;color:var(--soft)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.tree,.tree ul{margin:0;padding-left:22px;color:var(--soft)}
+.tree{padding:18px 18px 18px 40px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.tree>li{margin-top:8px;color:var(--ink);font-weight:600}
+.tree ul{font-weight:400;color:var(--soft)}
+ol{margin:0 0 14px;padding-left:22px;color:var(--soft)}
+li{margin-bottom:4px}
+.others{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+.langs{margin-top:12px;font-size:14px;color:var(--soft)}
+'''
 
 
 def available():
@@ -120,7 +160,9 @@ def build_guides(codes):
         links = ' · '.join(
             f'<a href="{up}{LANGS[other]["path"]}guide/" hreflang="{other}" lang="{other}">{LANGS[other]["name"]}</a>'
             for other in built)
-        text = text.replace('</main>', f'<nav class="langs">{links}</nav>\n</main>', 1)
+        examples = html.escape(load_examples(code)['examples'])
+        text = text.replace(
+            '</main>', f'<p class="more"><a href="../examples/">{examples}</a></p>\n<nav class="langs">{links}</nav>\n</main>', 1)
         if code != 'ko':
             check_no_korean(text, f'{code}/guide/index.html')
         path.write_text(text)
@@ -128,8 +170,118 @@ def build_guides(codes):
     return built
 
 
-def build_sitemap(codes, guides):
+def load_examples(code):
+    return json.loads((ROOT / 'tools' / 'examples' / f'{code}.json').read_text())
+
+
+def share_hash(item):
+    snapshot = json.dumps([1, 1, item['tree'], 0, item['title']], ensure_ascii=False, separators=(',', ':'))
+    return 'u' + base64.urlsafe_b64encode(snapshot.encode()).decode().rstrip('=')
+
+
+def tree_list(nodes, css=''):
+    items = ''.join(
+        f'<li>{html.escape(node if isinstance(node, str) else node[0])}{"" if isinstance(node, str) else tree_list(node[1:])}</li>'
+        for node in nodes)
+    return f'<ul{css}>{items}</ul>' if items else ''
+
+
+def example_page(codes, code, strings, suffix, title, description, body, icon, brand_svg):
+    escape = html.escape
+    depth = suffix.count('/') + (1 if LANGS[code]['path'] else 0)
+    home = '../' * depth
+    app = home + LANGS[code]['path']
+    url = f'{BASE}{LANGS[code]["path"]}{suffix}'
+    langs = ' · '.join(
+        f'<a href="{home}{LANGS[other]["path"]}{suffix}" hreflang="{other}" lang="{other}">{LANGS[other]["name"]}</a>'
+        for other in codes)
+    return f'''<!doctype html>
+<html lang="{code}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{escape(title)}</title>
+<meta name="description" content="{escape(description)}">
+<link rel="canonical" href="{url}">
+{alternates(codes, suffix)}<meta property="og:type" content="article">
+<meta property="og:site_name" content="{escape(strings['brand'])}">
+<meta property="og:title" content="{escape(title)}">
+<meta property="og:description" content="{escape(description)}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{BASE}og.png">
+<meta name="twitter:card" content="summary_large_image">
+{icon}
+<style>{EXAMPLE_STYLE}</style>
+</head>
+<body>
+<main>
+<header>
+  <a class="brand" href="{app}">{brand_svg}{escape(strings['brand'])}</a>
+  <a class="cta" href="{app}">{escape(strings['start'])}</a>
+</header>
+{body}
+<footer>
+  <p>{escape(strings['footer'])} <a href="{app}guide/">{escape(strings['guide'])}</a></p>
+  <nav class="langs">{langs}</nav>
+</footer>
+</main>
+</body>
+</html>
+'''
+
+
+def build_examples(codes):
+    escape = html.escape
+    guide = (ROOT / 'guide' / 'index.html').read_text()
+    icon, brand_svg = ICON.search(guide).group(0), BRAND_SVG.search(guide).group(0)
+    reference = load_examples('ko')
+    suffixes = ['examples/'] + [f'examples/{item["slug"]}/' for item in reference['items']]
+    for code in codes:
+        strings = load_examples(code)
+        if [item['slug'] for item in strings['items']] != [item['slug'] for item in reference['items']]:
+            sys.exit(f'examples/{code}.json: 예시 목록이 ko.json 과 다릅니다')
+        base = ROOT / LANGS[code]['path'] / 'examples'
+        cards = ''.join(f'''<article class="card">
+  <h2><a href="{item['slug']}/">{escape(item['title'])}</a></h2>
+  <p>{escape(item['summary'])}</p>
+  <ul class="chips">{''.join(f'<li>{escape(branch if isinstance(branch, str) else branch[0])}</li>' for branch in item['tree'][1:])}</ul>
+  <div class="actions"><a class="cta" href="../#{share_hash(item)}">{escape(strings['open'])}</a><a class="ghost" href="{item['slug']}/">{escape(strings['more'])}</a></div>
+</article>
+''' for item in strings['items'])
+        pages = {'examples/': example_page(
+            codes, code, strings, 'examples/', strings['index_title'], strings['index_description'],
+            f'<h1>{escape(strings["index_h1"])}</h1>\n<p class="lead">{escape(strings["index_lead"])}</p>\n<div class="cards">\n{cards}</div>',
+            icon, brand_svg)}
+        for item in strings['items']:
+            others = ''.join(
+                f'<li><a class="ghost" href="../{other["slug"]}/">{escape(other["title"])}</a></li>'
+                for other in strings['items'] if other is not item)
+            body = f'''<p class="crumb"><a href="../">{escape(strings['examples'])}</a></p>
+<h1>{escape(strings['detail_h1'].replace('{title}', item['title']))}</h1>
+<p class="lead">{escape(item['description'])}</p>
+<p><a class="cta" href="../../#{share_hash(item)}">{escape(strings['open'])}</a></p>
+<h2>{escape(strings['structure'])}</h2>
+<ul class="tree"><li>{escape(item['tree'][0])}{tree_list(item['tree'][1:])}</li></ul>
+<h2>{escape(strings['how'])}</h2>
+<ol>{''.join(f'<li>{escape(step)}</li>' for step in strings['how_steps'])}</ol>
+<h2>{escape(strings['others'])}</h2>
+<ul class="others">{others}</ul>'''
+            suffix = f'examples/{item["slug"]}/'
+            pages[suffix] = example_page(
+                codes, code, strings, suffix, strings['detail_title'].replace('{title}', item['title']), item['summary'], body, icon, brand_svg)
+        for suffix, text in pages.items():
+            if code != 'ko':
+                check_no_korean(text, f'{code}/{suffix}')
+            target = ROOT / LANGS[code]['path'] / suffix / 'index.html'
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(text)
+        print(f'{LANGS[code]["path"]}examples/ ({len(pages)}개 페이지)')
+    return suffixes
+
+
+def build_sitemap(codes, guides, examples):
     urls = [f'{BASE}{LANGS[code]["path"]}' for code in codes] + [f'{BASE}{LANGS[code]["path"]}guide/' for code in guides]
+    urls += [f'{BASE}{LANGS[code]["path"]}{suffix}' for suffix in examples for code in codes]
     body = ''.join(f'  <url><loc>{url}</loc></url>\n' for url in urls)
     (ROOT / 'sitemap.xml').write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '</urlset>\n')
@@ -138,4 +290,4 @@ def build_sitemap(codes, guides):
 
 codes = available()
 build_app(codes)
-build_sitemap(codes, build_guides(codes))
+build_sitemap(codes, build_guides(codes), build_examples(codes))

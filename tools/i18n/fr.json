@@ -115,5 +115,16 @@
  "기본으로": "Par défaut",
  "직접 고르기": "Couleur perso",
  "저장": "Enregistrer",
- "열기": "Ouvrir"
+ "열기": "Ouvrir",
+ "하위 가지 접기/펼치기 (Ctrl/⌘+/)": "Replier/déplier les branches (Ctrl/⌘+/)",
+ ">접기<": ">Replier<",
+ "'접기'": "'Replier'",
+ "'펼치기'": "'Déplier'",
+ "눌러서 펼치기": "Cliquez pour déplier",
+ " · 목록을 복사해 붙여 넣으면 가지로": " · collez une liste copiée pour en faire des branches",
+ "노드 ${count}개를 붙여 넣었어요": "${count} nœuds collés",
+ "공유받은 맵의 사본을 열었어요. 마음껏 고쳐도 원본은 바뀌지 않습니다.": "Vous avez ouvert une copie d’une carte partagée. Modifiez-la librement : l’original ne change pas.",
+ "새 맵 만들기": "Créer une nouvelle carte",
+ "예시에서 시작": "Partir d’un exemple",
+ "예시 맵 모음": "Exemples de cartes"
 }

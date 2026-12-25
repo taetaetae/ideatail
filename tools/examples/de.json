@@ -1,0 +1,131 @@
+{
+  "brand": "Mindmap",
+  "start": "Mit leerer Mindmap starten",
+  "guide": "Über das Tool und Anleitung",
+  "examples": "Beispiele",
+  "index_title": "Mindmap Beispiele – 8 kostenlose Vorlagen zum direkten Bearbeiten",
+  "index_description": "Lesenotizen, Protokoll, Projektplan, Lernplan, Reiseplanung, Brainstorming, SWOT-Analyse und Wochenplan: kostenlose Mindmap Beispiele und Mindmap Vorlagen, die du ohne Anmeldung direkt öffnen und an deine Inhalte anpassen kannst.",
+  "index_h1": "Mindmap Beispiele zum direkten Bearbeiten",
+  "index_lead": "Wenn dir der Start auf der leeren Fläche schwerfällt, beginne mit einem Beispiel. Sobald du eines öffnest, wird eine Kopie in deinem Browser angelegt, die du ohne Anmeldung sofort mit deinen eigenen Inhalten füllen kannst.",
+  "open": "Öffnen und bearbeiten",
+  "more": "Ganze Struktur ansehen",
+  "detail_title": "Mindmap Beispiel: {title} – kostenlose Vorlage zum Bearbeiten",
+  "detail_h1": "Mindmap-Beispiel: {title}",
+  "structure": "Aufbau dieser Mindmap",
+  "how": "So funktioniert’s",
+  "how_steps": [
+    "Klicke auf „Öffnen und bearbeiten“, um dieses Beispiel als Kopie in deinem Browser zu öffnen. Du brauchst weder eine Registrierung noch ein Login.",
+    "Klicke auf einen Knoten und trage deine Inhalte ein. Mit Tab fügst du einen Unterzweig hinzu, mit Enter einen Zweig auf derselben Ebene.",
+    "Deine fertige Mindmap kannst du per Link teilen oder als Bild, PDF oder Markdown exportieren."
+  ],
+  "others": "Weitere Beispiele",
+  "footer": "Mindmap ist ein kostenloses Online-Tool zum Erstellen von Mindmaps ohne Anmeldung. Deine Mindmaps werden nur in deinem Browser gespeichert.",
+  "items": [
+    {
+      "slug": "reading-notes",
+      "title": "Lesenotizen",
+      "summary": "Kernaussagen, starke Zitate, eigene Gedanken und Vorsätze zu einem Buch auf einer Seite.",
+      "description": "Wenn du nach dem Lesen nur die Handlung notierst, ist sie schnell vergessen. Diese Mindmap für Lesenotizen gliedert sich in fünf Bereiche: Angaben zum Buch, Kernaussagen, starke Zitate, eigene Gedanken und Vorsätze. So erkennst du auch später auf einen Blick, worum es ging und was du mitgenommen hast. Sie eignet sich auch als Gliederung für eine Buchvorstellung oder Rezension.",
+      "tree": ["Lesenotizen",
+        ["Zum Buch", "Titel", "Autor", "Lesezeitraum"],
+        ["Kernaussagen", "These 1", "These 2", "These 3"],
+        ["Starke Zitate", "Zitat mit Seitenzahl", "Warum markiert"],
+        ["Meine Gedanken", "Da stimme ich zu", "Das sehe ich anders", "Noch nachlesen"],
+        ["Vorsätze", "Diese Woche ausprobieren", "Zur Gewohnheit machen"]
+      ]
+    },
+    {
+      "slug": "meeting-notes",
+      "title": "Protokoll",
+      "summary": "Tagesordnung, Diskussion, Beschlüsse und Aufgaben direkt während des Meetings mitschreiben.",
+      "description": "Nach einem Meeting ist oft unklar, was beschlossen wurde und wer was übernimmt. Diese Protokoll-Mindmap hat Zweige für Eckdaten, Tagesordnung, Diskussion, Beschlüsse und Aufgaben, sodass du direkt während der Besprechung mitschreiben kannst. Teile sie danach per Link, und das Meetingprotokoll ist fertig.",
+      "tree": ["Protokoll",
+        ["Eckdaten", "Datum und Uhrzeit", "Teilnehmende", "Ziel"],
+        ["Tagesordnung", "TOP 1", "TOP 2", "TOP 3"],
+        ["Diskussion", "Meinungen", "Streitpunkte", "Noch zu klären"],
+        ["Beschlüsse", "Beschluss 1", "Beschluss 2"],
+        ["Aufgaben", "Verantwortlich und Frist", "Nächster Termin"]
+      ]
+    },
+    {
+      "slug": "project-plan",
+      "title": "Projektplan",
+      "summary": "Ziele, Umfang, Zeitplan, Rollen und Risiken auf einer Seite, damit du das ganze Projekt im Blick hast.",
+      "description": "Liegen Ziele, Umfang und Zeitplan zum Projektstart in verschiedenen Dokumenten, fehlt das Gesamtbild. Diese Projektplan-Mindmap zeigt Ziele, Umfang, Zeitplan, Rollen, Risiken und Kommunikation auf einer Seite, sodass du leicht prüfen kannst, ob etwas fehlt. Nutze sie für das Kick-off-Meeting oder als ersten Entwurf deines Konzepts.",
+      "tree": ["Projektplan",
+        ["Ziele", "Zu lösendes Problem", "Erfolgskriterien"],
+        ["Umfang", "Im Umfang", "Nicht im Umfang"],
+        ["Zeitplan", ["Phase 1: Vorbereitung", "Anforderungen klären"], ["Phase 2: Umsetzung", "Zwischenstand prüfen"], ["Phase 3: Abschluss", "Retrospektive"]],
+        ["Rollen", "Projektleitung", "Umsetzung", "Review"],
+        ["Risiken", "Verzögerungen", "Personalmangel", "Gegenmaßnahmen"],
+        ["Kommunikation", "Regelmeetings", "Status teilen"]
+      ]
+    },
+    {
+      "slug": "study-plan",
+      "title": "Lernplan",
+      "summary": "Stoff pro Fach, Schwachstellen und Wochenplan für die gesamte Prüfungsvorbereitung.",
+      "description": "Je mehr Prüfungsstoff, desto schwerer die Entscheidung, womit du anfangen sollst. Diese Lernplan-Mindmap zeigt deine Prüfungsvorbereitung auf einen Blick: Eckdaten der Prüfung, Stoff pro Fach, Schwachstellen, Wochenplan und Lernmethoden. Ergänze die Kapitel bei den Fächern und gib erledigten Kapiteln eine andere Farbe.",
+      "tree": ["Lernplan",
+        ["Prüfung", "Termin", "Prüfungsstoff", "Wunschnote"],
+        ["Stoff pro Fach", ["Fach 1", "Kapitel 1", "Kapitel 2"], ["Fach 2", "Kapitel 1", "Kapitel 2"], ["Fach 3", "Kapitel 1", "Kapitel 2"]],
+        ["Schwachstellen", "Häufige Fehlerarten", "Verwechselte Begriffe"],
+        ["Wochenplan", "3 Wochen vorher: Grundlagen", "2 Wochen vorher: Übungsaufgaben", "1 Woche vorher: Fehler wiederholen", "Am Vortag: Notizen überfliegen"],
+        ["Lernmethoden", "Zusammenfassungen schreiben", "Altklausuren lösen", "Laut erklären"]
+      ]
+    },
+    {
+      "slug": "travel-plan",
+      "title": "Reiseplanung",
+      "summary": "Route, Anreise, Unterkunft, Ausflugsziele, Packliste und Budget übersichtlich in Zweigen planen.",
+      "description": "Bei der Reiseplanung gibt es viele Baustellen: Flüge, Unterkunft, Tagesprogramm und Gepäck. Diese Reiseplanung-Mindmap hat Zweige für Eckdaten, Verkehr, Unterkunft, Ausflugsziele, Packliste und Budget, damit du nichts vergisst. Schick sie per Link an deine Mitreisenden und füllt sie gemeinsam aus.",
+      "tree": ["Reiseplanung",
+        ["Eckdaten", "Reiseziel", "Reisedaten", "Mitreisende"],
+        ["Verkehr", "Hinreise", "Rückreise", "Vor Ort"],
+        ["Unterkunft", "Lage", "Check-in und Check-out", "Buchungsnummer"],
+        ["Ausflugsziele", ["Tag 1", "Vormittag", "Nachmittag"], ["Tag 2", "Vormittag", "Nachmittag"], "Plan B bei Regen"],
+        ["Packliste", "Reisepass oder Ausweis", "Ladegerät", "Reiseapotheke", "Kleidung"],
+        ["Budget", "Fahrtkosten", "Übernachtung", "Essen", "Reserve"]
+      ]
+    },
+    {
+      "slug": "brainstorming",
+      "title": "Brainstorming",
+      "summary": "Das Thema in die Mitte setzen und über Problem, Zielgruppe, Ideen, Bewertung und nächste Schritte weiterdenken.",
+      "description": "Beim Brainstorming gehen Ideen leicht durcheinander, wenn alles einfach notiert wird. In dieser Brainstorming-Mindmap hältst du zuerst Problem und Zielgruppe fest, sammelst dann frei Ideen, filterst sie nach Bewertungskriterien und leitest die nächsten Schritte ab. Neue Ideenzweige legst du allein mit Tab und Enter blitzschnell an.",
+      "tree": ["Brainstorming",
+        ["Das Problem", "Was stört aktuell", "Warum ist es wichtig"],
+        ["Zielgruppe", "Für wen", "Was sie will"],
+        ["Ideen", "Idee 1", "Idee 2", "Idee 3", "Verrückte Idee"],
+        ["Bewertungskriterien", "Wirkung", "Aufwand", "Neuheit"],
+        ["Nächste Schritte", "Beste Idee wählen", "Klein testen", "Feedback einholen"]
+      ]
+    },
+    {
+      "slug": "swot-analysis",
+      "title": "SWOT-Analyse",
+      "summary": "Stärken, Schwächen, Chancen und Risiken erfassen und daraus eine Strategie ableiten.",
+      "description": "Mit der SWOT-Analyse ordnest du deine aktuelle Lage nach Stärken, Schwächen, Chancen und Risiken. Diese SWOT-Analyse-Mindmap enthält für jedes der vier Felder passende Leitfragen und einen Zweig, der die Ergebnisse in eine Strategie überführt. Sie passt zum Businessplan, zur Präsentation im Studium oder zur Berufsorientierung.",
+      "tree": ["SWOT-Analyse",
+        ["Stärken", "Was wir gut können", "Schwer nachzuahmen"],
+        ["Schwächen", "Fehlende Ressourcen", "Verbesserungsbedarf"],
+        ["Chancen", "Marktveränderungen", "Neue Nachfrage"],
+        ["Risiken", "Wettbewerber", "Neue Vorschriften oder Rahmenbedingungen"],
+        ["Strategie", "Mit Stärken Chancen nutzen", "Schwächen ausgleichen", "Gegen Risiken wappnen"]
+      ]
+    },
+    {
+      "slug": "weekly-todo",
+      "title": "Wochenplan",
+      "summary": "Wochenziele, Arbeit, Privates, Aufgeschobenes und Rückblick auf einer Seite.",
+      "description": "Wird die To-do-Liste lang, siehst du nicht mehr, was wichtig ist. In diesem Wochenplan als Mindmap notierst du zuerst deine Wochenziele, verteilst die Aufgaben auf Arbeit, Privates und Aufgeschobenes und blickst am Wochenende zurück. Lösche Erledigtes oder färbe es um, und dupliziere die Mindmap jede Woche für einen neuen Start.",
+      "tree": ["Wochenplan",
+        ["Wochenziele", "Das Wichtigste", "Wäre schön"],
+        ["Arbeit", "Aufgaben mit Deadline", "Meetings", "Antworten"],
+        ["Privates", "Sport", "Verabredungen", "Haushalt"],
+        ["Aufgeschobenes", "Ein Dauerbrenner", "Auf nächste Woche"],
+        ["Rückblick", "Gut gelaufen", "Nicht so gut", "Nächste Woche ändern"]
+      ]
+    }
+  ]
+}

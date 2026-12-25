@@ -115,5 +115,16 @@
  "기본으로": "Padrão",
  "직접 고르기": "Outra cor",
  "저장": "Salvar",
- "열기": "Abrir"
+ "열기": "Abrir",
+ "하위 가지 접기/펼치기 (Ctrl/⌘+/)": "Recolher/expandir ramos (Ctrl/⌘+/)",
+ ">접기<": ">Recolher<",
+ "'접기'": "'Recolher'",
+ "'펼치기'": "'Expandir'",
+ "눌러서 펼치기": "Clique para expandir",
+ " · 목록을 복사해 붙여 넣으면 가지로": " · cole uma lista copiada para transformá-la em ramos",
+ "노드 ${count}개를 붙여 넣었어요": "${count} nós colados",
+ "공유받은 맵의 사본을 열었어요. 마음껏 고쳐도 원본은 바뀌지 않습니다.": "Você abriu uma cópia de um mapa compartilhado. Edite à vontade: o original não muda.",
+ "새 맵 만들기": "Criar um mapa novo",
+ "예시에서 시작": "Começar por um exemplo",
+ "예시 맵 모음": "Mapas de exemplo"
 }

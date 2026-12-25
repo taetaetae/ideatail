@@ -115,5 +115,16 @@
  "기본으로": "Default",
  "직접 고르기": "Custom color",
  "저장": "Save",
- "열기": "Open"
+ "열기": "Open",
+ "하위 가지 접기/펼치기 (Ctrl/⌘+/)": "Collapse/expand branches (Ctrl/⌘+/)",
+ ">접기<": ">Collapse<",
+ "'접기'": "'Collapse'",
+ "'펼치기'": "'Expand'",
+ "눌러서 펼치기": "Click to expand",
+ " · 목록을 복사해 붙여 넣으면 가지로": " · paste a copied list to turn it into branches",
+ "노드 ${count}개를 붙여 넣었어요": "Pasted ${count} nodes",
+ "공유받은 맵의 사본을 열었어요. 마음껏 고쳐도 원본은 바뀌지 않습니다.": "You opened a copy of a shared map. Edit freely — the original will not change.",
+ "새 맵 만들기": "Create a new map",
+ "예시에서 시작": "Start from an example",
+ "예시 맵 모음": "Example maps"
 }

@@ -39,6 +39,7 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--
 .node{position:absolute;left:0;top:0;box-sizing:content-box;display:flex;align-items:center;gap:.4em;width:max-content;max-width:18em;padding:.3em .75em;border:2px solid transparent;border-radius:.7em;background:var(--bg);line-height:1.4;cursor:pointer;will-change:transform}
 .node .text{min-width:1em;min-height:1.4em;outline:none;white-space:pre-wrap;overflow-wrap:anywhere}
 .node .badge{flex:none;font-size:.75em;opacity:.7;color:inherit;text-decoration:none;cursor:pointer}
+.node .fold{padding:0 .45em;border:1px solid currentColor;border-radius:999px;opacity:.85;font-weight:600}
 .node[data-depth="0"]{padding:.5em 1.1em;border-radius:1.2em;background:var(--strong);color:var(--strong-ink);font-weight:700}
 .node[data-depth="1"]{border-color:var(--c);font-weight:600}
 .node[data-depth="2"]{background:color-mix(in srgb,var(--c) var(--tint),var(--bg))}
@@ -82,6 +83,11 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--
 #tour .btns{display:flex;gap:8px}
 #tour button{flex:1;height:38px;border:1px solid var(--field);border-radius:10px;background:var(--panel);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
 #tour button.primary{border-color:var(--strong);background:var(--strong);color:var(--strong-ink)}
+#shared{position:fixed;left:0;right:0;top:56px;z-index:6;display:flex;align-items:center;gap:8px;width:max-content;max-width:calc(100vw - 16px);margin:0 auto;padding:8px 8px 8px 14px;border:1px solid var(--line);border-radius:14px;background:var(--panel);box-shadow:0 4px 16px var(--shadow)}
+#shared[hidden]{display:none}
+#shared p{flex:1;min-width:0;margin:0;word-break:keep-all;font-size:13px;line-height:1.5;color:var(--soft)}
+#shared button{flex:none;height:34px;padding:0 12px;border:1px solid var(--field);border-radius:9px;background:var(--panel);color:var(--ink);font:inherit;font-size:13px;cursor:pointer}
+#shared button.primary{border-color:var(--strong);background:var(--strong);color:var(--strong-ink)}
 #help{position:fixed;left:16px;top:52px;font-size:12px;color:var(--muted);pointer-events:none}
 #bar,#tools{position:fixed;display:flex;gap:4px;padding:6px;border-radius:14px;box-shadow:0 4px 16px var(--shadow)}
 #bar{left:0;right:0;bottom:calc(14px + env(safe-area-inset-bottom));width:max-content;margin:0 auto;max-width:calc(100vw - 16px);overflow-x:auto;border:1px solid var(--line);background:var(--panel)}
@@ -143,13 +149,14 @@ dialog button.primary{border-color:var(--strong);background:var(--strong);color:
   <select id="lang"><option value="../">한국어</option><option value="../en/">English</option><option value="../es/">Español</option><option value="../pt/">Português</option><option value="../ja/">日本語</option><option value="../zh/">中文</option><option value="../fr/">Français</option><option value="../de/">Deutsch</option><option value="../id/">Bahasa Indonesia</option><option value="../vi/" selected>Tiếng Việt</option></select>
   <button id="themeToggle" tabindex="-1" title="Chuyển giữa giao diện sáng và tối"></button>
 </div>
-<div id="help">Tab nhánh con · Enter cùng cấp · F2/Space sửa · Delete xóa · Phím mũi tên di chuyển · Ctrl/⌘+Z hoàn tác · Con lăn thu phóng · Kéo bằng nút giữa (hoặc vùng trống) để cuộn khung · Kéo nút để di chuyển · Nhấn giữ một nút để gắn vào nút khác</div>
+<div id="help">Tab nhánh con · Enter cùng cấp · F2/Space sửa · Delete xóa · Phím mũi tên di chuyển · Ctrl/⌘+Z hoàn tác · Con lăn thu phóng · Kéo bằng nút giữa (hoặc vùng trống) để cuộn khung · Kéo nút để di chuyển · Nhấn giữ một nút để gắn vào nút khác · dán danh sách đã sao chép để tạo thành nhánh</div>
 <div id="tools" hidden>
   <div class="row">
     <button tabindex="-1" data-act="child">＋Nhánh con</button>
     <button tabindex="-1" data-act="sibling">＋Cùng cấp</button>
     <button tabindex="-1" data-act="dup">Nhân đôi</button>
     <button tabindex="-1" data-act="remove">Xóa</button>
+    <button tabindex="-1" data-act="fold" title="Thu gọn/mở rộng nhánh (Ctrl/⌘+/)">Thu gọn</button>
     <span class="sep"></span>
     <button tabindex="-1" data-act="bg">Nền</button>
     <button tabindex="-1" data-act="fg">Chữ</button>
@@ -175,10 +182,12 @@ dialog button.primary{border-color:var(--strong);background:var(--strong);color:
   <button tabindex="-1" data-act="search" title="Tìm nút (Ctrl/⌘+F)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg></button>
   <button tabindex="-1" data-act="fullscreen" title="Toàn màn hình"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg></button>
   <button tabindex="-1" data-act="tour" title="Xem lại hướng dẫn">?</button>
+  <a href="examples/" tabindex="-1" title="Sơ đồ mẫu" aria-label="Sơ đồ mẫu"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></a>
   <a href="guide/" tabindex="-1" title="Giới thiệu và hướng dẫn" aria-label="Giới thiệu và cách dùng Sơ đồ tư duy">i</a>
 </div>
 <canvas id="minimap" width="360" height="240" hidden></canvas>
 <div id="tour" hidden></div>
+<div id="shared" hidden></div>
 <div id="bar">
   <button tabindex="-1" data-act="new">Tạo mới</button>
   <button tabindex="-1" data-act="maps">Sơ đồ của tôi</button>
@@ -236,6 +245,8 @@ const langSelect = document.getElementById('lang');
 const side = document.getElementById('side');
 const zoomLabel = document.getElementById('zoomLabel');
 const tourEl = document.getElementById('tour');
+const sharedEl = document.getElementById('shared');
+const foldButton = tools.querySelector('[data-act="fold"]');
 const mini = document.getElementById('minimap');
 const miniContext = mini.getContext('2d');
 const toastEl = document.getElementById('toast');
@@ -301,6 +312,7 @@ function cleanAttrs(raw) {
   if ([1, 2, 3].includes(raw.s)) a.s = raw.s;
   if (raw.w === 0 || raw.w === 1) a.w = raw.w;
   if (raw.i === 1) a.i = 1;
+  if (raw.f === 1) a.f = 1;
   if (Number.isInteger(raw.z) && raw.z && Math.abs(raw.z) <= 6) a.z = raw.z;
   if (typeof raw.n === 'string' && raw.n) a.n = raw.n;
   const link = typeof raw.l === 'string' && safeUrl(raw.l);
@@ -312,6 +324,10 @@ function cleanAttrs(raw) {
 
 function makeNode(text, parent) {
   return { id: ++seq, text, parent, children: [], a: {}, el: null, phase: Math.random() * 6.28, speed: 0.6 + Math.random() * 0.6 };
+}
+
+function kids(n) {
+  return n.a.f ? [] : n.children;
 }
 
 function ser(n) {
@@ -474,6 +490,7 @@ function titleOf(data) {
 function openMap(id) {
   const saved = store.maps[id];
   currentId = saved ? id : newId();
+  sharedEl.hidden = true;
   let fresh = !saved;
   try {
     restore(saved ? saved.d : EMPTY_MAP);
@@ -492,7 +509,16 @@ function openMap(id) {
   if (fresh) startEdit(root);
 }
 
-function openShared(data) {
+function showSharedNotice() {
+  const start = h('button', { type: 'button', tabIndex: -1, className: 'primary', textContent: 'Tạo sơ đồ mới' });
+  start.onclick = newMap;
+  const close = h('button', { type: 'button', tabIndex: -1, textContent: 'Đóng' });
+  close.onclick = () => { sharedEl.hidden = true; };
+  sharedEl.replaceChildren(h('p', { textContent: 'Bạn đã mở bản sao của một sơ đồ được chia sẻ. Cứ thoải mái chỉnh sửa, bản gốc không thay đổi.' }), start, close);
+  sharedEl.hidden = false;
+}
+
+function openShared(data, fromLink) {
   try {
     restore(data);
   } catch {
@@ -507,7 +533,8 @@ function openShared(data) {
   saveCurrent();
   markSaved();
   fit();
-  toast(existing ? 'Đã mở sơ đồ bạn đã lưu sẵn' : 'Đã mở sơ đồ và lưu vào trình duyệt này');
+  if (fromLink && !existing) showSharedNotice();
+  else toast(existing ? 'Đã mở sơ đồ bạn đã lưu sẵn' : 'Đã mở sơ đồ và lưu vào trình duyệt này');
   return true;
 }
 
@@ -634,11 +661,13 @@ function showMaps() {
   }
   const create = h('button', { type: 'button', className: 'primary', textContent: '＋ Sơ đồ mới' });
   create.onclick = () => { dlg.close(); newMap(); };
+  const examples = h('button', { type: 'button', textContent: 'Bắt đầu từ mẫu' });
+  examples.onclick = () => { location.href = 'examples/'; };
   dlg.replaceChildren(h('form', { method: 'dialog' },
     h('h3', { textContent: 'Sơ đồ của tôi' }),
     h('p', { textContent: entries.length ? 'Các sơ đồ này được tự động lưu trong trình duyệt. Xóa dữ liệu trình duyệt sẽ xóa luôn chúng, nên hãy xuất ra tệp những sơ đồ bạn muốn giữ.' : 'Chưa có sơ đồ nào được lưu. Gõ một nút là sơ đồ sẽ tự động lưu.' }),
     list,
-    h('div', { className: 'btns' }, create, h('button', { value: '', textContent: 'Đóng' }))));
+    h('div', { className: 'btns' }, create, examples, h('button', { value: '', textContent: 'Đóng' }))));
   dlg.onclose = null;
   if (!dlg.open) dlg.showModal();
 }
@@ -647,12 +676,14 @@ function createElement(n) {
   n.textEl = h('span', { className: 'text', textContent: n.text });
   n.noteEl = h('span', { className: 'badge', textContent: '≡' });
   n.linkEl = h('a', { className: 'badge', textContent: '↗', target: '_blank', rel: 'noopener noreferrer', draggable: false });
-  n.el = h('div', { className: 'node' }, n.textEl, n.noteEl, n.linkEl);
+  n.foldEl = h('span', { className: 'badge fold', title: 'Nhấp để mở rộng' });
+  n.el = h('div', { className: 'node' }, n.textEl, n.noteEl, n.linkEl, n.foldEl);
   n.el._node = n;
   n.el.addEventListener('mousedown', e => { if (editing === n && !n.textEl.contains(e.target)) e.preventDefault(); });
   n.textEl.addEventListener('input', () => { render(); ensureVisible(n); });
   n.textEl.addEventListener('blur', () => { if (editing === n) finishEdit(); });
   n.noteEl.addEventListener('click', () => { select(n); editNote(n); });
+  n.foldEl.addEventListener('click', () => { select(n); toggleFold(n); });
   world.append(n.el);
   if (n.parent) {
     n.edge = document.createElementNS(SVGNS, 'path');
@@ -686,6 +717,8 @@ function applyStyle(n) {
   n.noteEl.title = a.n || '';
   n.linkEl.hidden = !a.l;
   if (a.l) n.linkEl.href = a.l;
+  n.foldEl.hidden = !a.f || !n.children.length;
+  if (!n.foldEl.hidden) n.foldEl.textContent = '+' + (subtree(n).size - 1);
   n.edge?.setAttribute('stroke', n.line || n.color);
 }
 
@@ -711,7 +744,7 @@ function crossGap() {
 }
 
 function span(n) {
-  n.kidsSpan = n.children.reduce((sum, c) => sum + span(c), 0) + crossGap() * Math.max(0, n.children.length - 1);
+  n.kidsSpan = kids(n).reduce((sum, c) => sum + span(c), 0) + crossGap() * Math.max(0, kids(n).length - 1);
   n.span = Math.max(crossSize(n), n.kidsSpan);
   return n.span;
 }
@@ -729,7 +762,7 @@ function place(n, main, crossCenter, dir) {
   const mainStart = dir > 0 ? main : main - mainSize(n), crossStart = crossCenter - crossSize(n) / 2;
   n.x = isVertical() ? crossStart : mainStart;
   n.y = isVertical() ? mainStart : crossStart;
-  placeStack(n.children, dir > 0 ? main + mainSize(n) + HGAP : main - mainSize(n) - HGAP, dir, crossCenter);
+  placeStack(kids(n), dir > 0 ? main + mainSize(n) + HGAP : main - mainSize(n) - HGAP, dir, crossCenter);
 }
 
 function edgePath(n, parentX, parentY, x, y) {
@@ -839,7 +872,7 @@ function render() {
     if (!n.el) createElement(n);
     applyStyle(n);
     all.push(n);
-    n.children.forEach((c, i) => walk(c, depth + 1, depth ? dir : childDir(i), depth ? color : PALETTE[i % PALETTE.length], c.a.e || line));
+    kids(n).forEach((c, i) => walk(c, depth + 1, depth ? dir : childDir(i), depth ? color : PALETTE[i % PALETTE.length], c.a.e || line));
   })(root, 0, 1, '#212529', root.a.e || null);
 
   const live = new Set(all.map(n => n.el));
@@ -847,6 +880,8 @@ function render() {
     if (live.has(el)) continue;
     el._node.edge?.remove();
     el.remove();
+    el._node.el = null;
+    el._node.cx = undefined;
   }
 
   for (const n of all) {
@@ -892,6 +927,8 @@ function placeTools() {
   if (tools.hidden) return;
   const { w, h: height } = viewportSize();
   const n = selected;
+  foldButton.hidden = !n.children.length;
+  foldButton.textContent = n.a.f ? 'Mở rộng' : 'Thu gọn';
   const top = view.y + n.y * view.k, bottom = top + n.h * view.k;
   const center = view.x + (n.x + n.w / 2) * view.k;
   const x = Math.max(8, Math.min(w - tools.offsetWidth - 8, center - tools.offsetWidth / 2));
@@ -956,10 +993,12 @@ async function findNode() {
   if (typed === null || !typed.trim()) return;
   lastQuery = typed.trim();
   const query = lastQuery.toLowerCase();
-  const matches = all.filter(n => n.text.toLowerCase().includes(query) || (n.a.n || '').toLowerCase().includes(query));
+  const matches = [...subtree(root)].filter(n => n.text.toLowerCase().includes(query) || (n.a.n || '').toLowerCase().includes(query));
   if (!matches.length) return toast(`Không có nút nào chứa '${lastQuery}'`);
   const target = matches[(matches.indexOf(selected) + 1) % matches.length];
+  for (let p = target.parent; p; p = p.parent) delete p.a.f;
   select(target);
+  commit();
   centerOn(target);
   toast(`${matches.indexOf(target) + 1} trên ${matches.length}`);
 }
@@ -984,6 +1023,12 @@ function select(n) {
   selected = n;
   closeSwatches();
   render();
+  ensureVisible(n);
+}
+
+function toggleFold(n) {
+  if (!n.children.length) return;
+  setAttr(n, 'f', n.a.f ? null : 1);
   ensureVisible(n);
 }
 
@@ -1034,6 +1079,7 @@ function insertBeside(n, created) {
 
 function addChild(parent) {
   const n = makeNode('', parent);
+  delete parent.a.f;
   parent.children.push(n);
   selected = n;
   render();
@@ -1111,6 +1157,7 @@ function endNodeDrag() {
       dropTarget.el.classList.remove('drop');
       n.parent.children.splice(n.parent.children.indexOf(n), 1);
       dropTarget.children.push(n);
+      delete dropTarget.a.f;
       n.parent = dropTarget;
       delete n.a.o;
       dropTarget = null;
@@ -1247,8 +1294,9 @@ function toMarkdown() {
   return lines.join('\n') + '\n';
 }
 
-function fromMarkdown(text, fallbackTitle) {
-  const top = { level: 0, text: fallbackTitle, a: {}, kids: [] };
+function parseOutline(text, plainLines) {
+  const itemPattern = plainLines ? /^(\s*)(?:(?:[-*+•]|\d+[.)])\s+)?(\S.*)$/ : /^(\s*)(?:[-*+]|\d+[.)])\s+(.+)$/;
+  const top = { level: 0, a: {}, kids: [] };
   const stack = [top];
   let headingLevel = 0, indents = [], last = null;
   for (const raw of text.split(/\r?\n/)) {
@@ -1258,7 +1306,7 @@ function fromMarkdown(text, fallbackTitle) {
       if (last && quote[1]) last.a.n = last.a.n ? last.a.n + '\n' + quote[1] : quote[1];
       continue;
     }
-    const heading = line.match(/^(#{1,6})\s+(.+)$/), item = line.match(/^(\s*)(?:[-*+]|\d+[.)])\s+(.+)$/);
+    const heading = line.match(/^(#{1,6})\s+(.+)$/), item = line.match(itemPattern);
     let level, label;
     if (heading) {
       level = headingLevel = heading[1].length;
@@ -1281,9 +1329,31 @@ function fromMarkdown(text, fallbackTitle) {
     stack.push(node);
     last = node;
   }
-  if (!top.kids.length) throw new Error('empty');
-  const toTree = n => [n.text, n.a, ...n.kids.map(toTree)];
-  return JSON.stringify([1, 1, toTree(top.kids.length === 1 ? top.kids[0] : top)]);
+  return top.kids;
+}
+
+function outlineTree(n) {
+  return [n.text, n.a, ...n.kids.map(outlineTree)];
+}
+
+function fromMarkdown(text, fallbackTitle) {
+  const found = parseOutline(text, false);
+  if (!found.length) throw new Error('empty');
+  return JSON.stringify([1, 1, outlineTree(found.length === 1 ? found[0] : { text: fallbackTitle, a: {}, kids: found })]);
+}
+
+function pasteOutline(text) {
+  const found = parseOutline(text, true);
+  if (!found.length) return;
+  const parent = selected;
+  delete parent.a.f;
+  const added = found.map(item => deser(outlineTree(item), parent, 0));
+  parent.children.push(...added);
+  const count = added.reduce((sum, n) => sum + subtree(n).size, 0);
+  render();
+  commit();
+  fit();
+  toast(`Đã dán ${count} nút`);
 }
 
 async function exportMap() {
@@ -1352,7 +1422,7 @@ titleInput.addEventListener('change', () => {
 titleInput.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === 'Escape') titleInput.blur(); });
 
 function tidy() {
-  for (const n of all) delete n.a.o;
+  for (const n of subtree(root)) delete n.a.o;
   render();
   commit();
   fit();
@@ -1390,8 +1460,8 @@ function move(key) {
   const along = isVertical() ? { ArrowDown: 1, ArrowUp: -1 } : { ArrowRight: 1, ArrowLeft: -1 };
   if (key in along) {
     const dir = along[key];
-    if (!n.parent) target = n.children.find(c => c.dir === dir);
-    else target = n.dir === dir ? n.children[Math.floor((n.children.length - 1) / 2)] : n.parent;
+    if (!n.parent) target = kids(n).find(c => c.dir === dir);
+    else target = n.dir === dir ? kids(n)[Math.floor((kids(n).length - 1) / 2)] : n.parent;
   } else {
     const position = m => isVertical() ? m.x : m.y;
     const peers = all.filter(m => m.depth === n.depth && m.dir === n.dir).sort((a, b) => position(a) - position(b));
@@ -1405,6 +1475,7 @@ const actions = {
   sibling: () => addSibling(selected),
   dup: () => duplicate(selected),
   remove: () => removeNode(selected),
+  fold: () => toggleFold(selected),
   bg: () => toggleSwatches('b'),
   fg: () => toggleSwatches('c'),
   edge: () => toggleSwatches('e'),
@@ -1450,6 +1521,7 @@ themeToggle.addEventListener('click', () => {
 });
 
 tourEl.addEventListener('mousedown', e => e.preventDefault());
+sharedEl.addEventListener('mousedown', e => e.preventDefault());
 mini.addEventListener('pointerdown', e => { mini.setPointerCapture(e.pointerId); panFromMinimap(e); });
 mini.addEventListener('pointermove', e => { if (mini.hasPointerCapture(e.pointerId)) panFromMinimap(e); });
 if (!document.documentElement.requestFullscreen) side.querySelector('[data-act="fullscreen"]').hidden = true;
@@ -1517,6 +1589,11 @@ document.addEventListener('keydown', e => {
     undo(e.shiftKey ? 1 : -1);
     return;
   }
+  if (mod && e.key === '/') {
+    e.preventDefault();
+    toggleFold(selected);
+    return;
+  }
   if (mod || e.altKey || ['Shift', 'Control', 'Alt', 'Meta', 'CapsLock'].includes(e.key)) return;
   toolsOpen = false;
   switch (e.key) {
@@ -1528,6 +1605,17 @@ document.addEventListener('keydown', e => {
     default: if (e.key.length === 1 || e.keyCode === 229) startEdit(selected);
   }
   placeTools();
+});
+
+document.addEventListener('paste', e => {
+  if (dlg.open || !root || e.target === titleInput) return;
+  const text = e.clipboardData?.getData('text/plain') ?? '';
+  if (editing) {
+    if (text.split(/\r?\n/).filter(line => line.trim()).length < 2) return;
+    editing.textEl.blur();
+  }
+  e.preventDefault();
+  pasteOutline(text);
 });
 
 const pointers = new Map();
@@ -1627,7 +1715,7 @@ async function init() {
   if (hash) {
     history.replaceState(null, '', location.href.split('#')[0]);
     const data = await readLink(hash);
-    if (data && openShared(data)) return;
+    if (data && openShared(data, true)) return;
   }
   if (!root || !hash) openMap(store.last);
 }
