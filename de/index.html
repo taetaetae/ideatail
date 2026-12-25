@@ -179,6 +179,7 @@ dialog button.primary{border-color:var(--strong);background:var(--strong);color:
     <span class="sep"></span>
     <button tabindex="-1" data-act="note">Notiz</button>
     <button tabindex="-1" data-act="link">Link</button>
+    <button tabindex="-1" data-act="ai" title="Diesen Zweig als Text für KI kopieren">KI-Kopie</button>
   </div>
   <div id="swatches" hidden></div>
 </div>
@@ -1385,18 +1386,33 @@ function markdownLabel(n) {
   return n.a.l ? `[${text}](${n.a.l})` : text;
 }
 
-function toMarkdown() {
-  const lines = ['# ' + markdownLabel(root)];
+function toMarkdown(top = root) {
+  const lines = ['# ' + markdownLabel(top)];
   const note = (n, indent) => { if (n.a.n) lines.push(indent + '> ' + n.a.n.replace(/\s*\n\s*/g, ' ')); };
-  note(root, '');
+  note(top, '');
   (function walk(n, depth) {
     for (const c of n.children) {
       lines.push('  '.repeat(depth) + '- ' + markdownLabel(c));
       note(c, '  '.repeat(depth + 1));
       walk(c, depth + 1);
     }
-  })(root, 0);
+  })(top, 0);
   return lines.join('\n') + '\n';
+}
+
+async function copyForAi(top) {
+  const text = `Dies ist eine Mindmap. Tiefere Einrückung bedeutet einen Unterpunkt, und Zeilen, die mit > beginnen, sind Notizen zum Punkt darüber.` + '\n\n' + toMarkdown(top);
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    const field = h('textarea', { value: text });
+    document.body.append(field);
+    field.select();
+    const copied = document.execCommand('copy');
+    field.remove();
+    if (!copied) return toast('Kopieren fehlgeschlagen');
+  }
+  toast('Text zum Einfügen in einen KI-Chat kopiert');
 }
 
 function parseOutline(text, plainLines) {
@@ -1462,13 +1478,14 @@ function pasteOutline(text) {
 }
 
 async function exportMap() {
-  const format = await choose('Export', ['Bild (PNG)', 'PDF', 'JSON (öffnet mit allen Stilen)', 'Markdown (Aufzählung)']);
+  const format = await choose('Export', ['Bild (PNG)', 'PDF', 'JSON (öffnet mit allen Stilen)', 'Markdown (Aufzählung)', 'Als Text für KI kopieren (in einen Chat einfügen)']);
   if (format === null) return;
   try {
     if (format === 0) download((await rasterize('image/png')).blob, 'png');
     else if (format === 1) download(await toPdf(), 'pdf');
     else if (format === 2) download(new Blob([snapshot()], { type: 'application/json' }), 'mindmap.json');
-    else download(new Blob([toMarkdown()], { type: 'text/markdown' }), 'md');
+    else if (format === 3) download(new Blob([toMarkdown()], { type: 'text/markdown' }), 'md');
+    else await copyForAi(root);
   } catch {
     toast('Export fehlgeschlagen');
   }
@@ -1591,6 +1608,7 @@ const actions = {
   bigger: () => resize(selected, 1),
   note: () => editNote(selected),
   link: () => editLink(selected),
+  ai: () => copyForAi(selected),
   maps: showMaps,
   undo: () => undo(-1),
   redo: () => undo(1),

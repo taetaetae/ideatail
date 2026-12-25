@@ -124,5 +124,11 @@
  "예시에서 시작": "Empezar con un ejemplo",
  "예시 맵 모음": "Mapas de ejemplo",
  "메뉴 접기/펼치기": "Contraer/expandir menú",
- "원형으로 펼치기": "Expandir en círculo"
+ "원형으로 펼치기": "Expandir en círculo",
+ "다음은 마인드맵입니다. 들여쓰기가 깊을수록 하위 항목이고, > 로 시작하는 줄은 바로 위 항목의 메모입니다.": "Esto es un mapa mental. Más sangría significa un subelemento, y las líneas que empiezan por > son notas del elemento anterior.",
+ "복사하지 못했어요": "No se pudo copiar",
+ "AI에 붙여 넣을 텍스트를 복사했어요": "Texto copiado para pegar en un chat de IA",
+ "AI용 텍스트 복사 (채팅창에 붙여 넣기)": "Copiar como texto para IA (pegar en un chat)",
+ "이 가지를 AI에 붙여 넣을 텍스트로 복사": "Copiar esta rama como texto para IA",
+ ">AI 복사<": ">Copiar IA<"
 }

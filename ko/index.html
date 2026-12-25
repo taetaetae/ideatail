@@ -179,6 +179,7 @@ dialog button.primary{border-color:var(--strong);background:var(--strong);color:
     <span class="sep"></span>
     <button tabindex="-1" data-act="note">메모</button>
     <button tabindex="-1" data-act="link">링크</button>
+    <button tabindex="-1" data-act="ai" title="이 가지를 AI에 붙여 넣을 텍스트로 복사">AI 복사</button>
   </div>
   <div id="swatches" hidden></div>
 </div>
@@ -1385,18 +1386,33 @@ function markdownLabel(n) {
   return n.a.l ? `[${text}](${n.a.l})` : text;
 }
 
-function toMarkdown() {
-  const lines = ['# ' + markdownLabel(root)];
+function toMarkdown(top = root) {
+  const lines = ['# ' + markdownLabel(top)];
   const note = (n, indent) => { if (n.a.n) lines.push(indent + '> ' + n.a.n.replace(/\s*\n\s*/g, ' ')); };
-  note(root, '');
+  note(top, '');
   (function walk(n, depth) {
     for (const c of n.children) {
       lines.push('  '.repeat(depth) + '- ' + markdownLabel(c));
       note(c, '  '.repeat(depth + 1));
       walk(c, depth + 1);
     }
-  })(root, 0);
+  })(top, 0);
   return lines.join('\n') + '\n';
+}
+
+async function copyForAi(top) {
+  const text = `다음은 마인드맵입니다. 들여쓰기가 깊을수록 하위 항목이고, > 로 시작하는 줄은 바로 위 항목의 메모입니다.` + '\n\n' + toMarkdown(top);
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    const field = h('textarea', { value: text });
+    document.body.append(field);
+    field.select();
+    const copied = document.execCommand('copy');
+    field.remove();
+    if (!copied) return toast('복사하지 못했어요');
+  }
+  toast('AI에 붙여 넣을 텍스트를 복사했어요');
 }
 
 function parseOutline(text, plainLines) {
@@ -1462,13 +1478,14 @@ function pasteOutline(text) {
 }
 
 async function exportMap() {
-  const format = await choose('내보내기', ['이미지 (PNG)', 'PDF', 'JSON (서식까지 그대로 다시 열 수 있음)', '마크다운 (글머리 목록)']);
+  const format = await choose('내보내기', ['이미지 (PNG)', 'PDF', 'JSON (서식까지 그대로 다시 열 수 있음)', '마크다운 (글머리 목록)', 'AI용 텍스트 복사 (채팅창에 붙여 넣기)']);
   if (format === null) return;
   try {
     if (format === 0) download((await rasterize('image/png')).blob, 'png');
     else if (format === 1) download(await toPdf(), 'pdf');
     else if (format === 2) download(new Blob([snapshot()], { type: 'application/json' }), 'mindmap.json');
-    else download(new Blob([toMarkdown()], { type: 'text/markdown' }), 'md');
+    else if (format === 3) download(new Blob([toMarkdown()], { type: 'text/markdown' }), 'md');
+    else await copyForAi(root);
   } catch {
     toast('내보내지 못했어요');
   }
@@ -1591,6 +1608,7 @@ const actions = {
   bigger: () => resize(selected, 1),
   note: () => editNote(selected),
   link: () => editLink(selected),
+  ai: () => copyForAi(selected),
   maps: showMaps,
   undo: () => undo(-1),
   redo: () => undo(1),

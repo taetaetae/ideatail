@@ -179,6 +179,7 @@ dialog button.primary{border-color:var(--strong);background:var(--strong);color:
     <span class="sep"></span>
     <button tabindex="-1" data-act="note">Catatan</button>
     <button tabindex="-1" data-act="link">Tautan</button>
+    <button tabindex="-1" data-act="ai" title="Salin cabang ini sebagai teks untuk AI">Salin AI</button>
   </div>
   <div id="swatches" hidden></div>
 </div>
@@ -1385,18 +1386,33 @@ function markdownLabel(n) {
   return n.a.l ? `[${text}](${n.a.l})` : text;
 }
 
-function toMarkdown() {
-  const lines = ['# ' + markdownLabel(root)];
+function toMarkdown(top = root) {
+  const lines = ['# ' + markdownLabel(top)];
   const note = (n, indent) => { if (n.a.n) lines.push(indent + '> ' + n.a.n.replace(/\s*\n\s*/g, ' ')); };
-  note(root, '');
+  note(top, '');
   (function walk(n, depth) {
     for (const c of n.children) {
       lines.push('  '.repeat(depth) + '- ' + markdownLabel(c));
       note(c, '  '.repeat(depth + 1));
       walk(c, depth + 1);
     }
-  })(root, 0);
+  })(top, 0);
   return lines.join('\n') + '\n';
+}
+
+async function copyForAi(top) {
+  const text = `Ini adalah peta pikiran. Indentasi yang lebih dalam berarti sub-butir, dan baris yang diawali > adalah catatan untuk butir di atasnya.` + '\n\n' + toMarkdown(top);
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    const field = h('textarea', { value: text });
+    document.body.append(field);
+    field.select();
+    const copied = document.execCommand('copy');
+    field.remove();
+    if (!copied) return toast('Gagal menyalin');
+  }
+  toast('Teks untuk ditempel ke chat AI telah disalin');
 }
 
 function parseOutline(text, plainLines) {
@@ -1462,13 +1478,14 @@ function pasteOutline(text) {
 }
 
 async function exportMap() {
-  const format = await choose('Ekspor', ['Gambar (PNG)', 'PDF', 'JSON (dibuka lagi dengan semua gaya)', 'Markdown (daftar berpoin)']);
+  const format = await choose('Ekspor', ['Gambar (PNG)', 'PDF', 'JSON (dibuka lagi dengan semua gaya)', 'Markdown (daftar berpoin)', 'Salin sebagai teks untuk AI (tempel ke chat)']);
   if (format === null) return;
   try {
     if (format === 0) download((await rasterize('image/png')).blob, 'png');
     else if (format === 1) download(await toPdf(), 'pdf');
     else if (format === 2) download(new Blob([snapshot()], { type: 'application/json' }), 'mindmap.json');
-    else download(new Blob([toMarkdown()], { type: 'text/markdown' }), 'md');
+    else if (format === 3) download(new Blob([toMarkdown()], { type: 'text/markdown' }), 'md');
+    else await copyForAi(root);
   } catch {
     toast('Ekspor gagal');
   }
@@ -1591,6 +1608,7 @@ const actions = {
   bigger: () => resize(selected, 1),
   note: () => editNote(selected),
   link: () => editLink(selected),
+  ai: () => copyForAi(selected),
   maps: showMaps,
   undo: () => undo(-1),
   redo: () => undo(1),
