@@ -126,5 +126,7 @@
  "공유받은 맵의 사본을 열었어요. 마음껏 고쳐도 원본은 바뀌지 않습니다.": "Has abierto una copia de un mapa compartido. Edítala con libertad: el original no cambia.",
  "새 맵 만들기": "Crear un mapa nuevo",
  "예시에서 시작": "Empezar con un ejemplo",
- "예시 맵 모음": "Mapas de ejemplo"
+ "예시 맵 모음": "Mapas de ejemplo",
+ "메뉴 접기/펼치기": "Contraer/expandir menú",
+ "원형으로 펼치기": "Expandir en círculo"
 }

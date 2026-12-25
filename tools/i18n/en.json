@@ -126,5 +126,7 @@
  "공유받은 맵의 사본을 열었어요. 마음껏 고쳐도 원본은 바뀌지 않습니다.": "You opened a copy of a shared map. Edit freely — the original will not change.",
  "새 맵 만들기": "Create a new map",
  "예시에서 시작": "Start from an example",
- "예시 맵 모음": "Example maps"
+ "예시 맵 모음": "Example maps",
+ "메뉴 접기/펼치기": "Collapse/expand menu",
+ "원형으로 펼치기": "Spread in a circle"
 }

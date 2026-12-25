@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-import base64
 import html
 import json
 import pathlib
@@ -8,10 +7,10 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = 'https://taetaetae.github.io/mindmap/'
-DEFAULT_LANG = 'en'
+DEFAULT_LANG = 'ko'
 KOREAN_FONTS = '"Apple SD Gothic Neo","Pretendard","Malgun Gothic",sans-serif'
 LANGS = {
-    'ko': {'path': '', 'locale': 'ko-KR', 'name': '한국어'},
+    'ko': {'path': 'ko/', 'locale': 'ko-KR', 'name': '한국어'},
     'en': {'path': 'en/', 'locale': 'en-US', 'name': 'English'},
     'es': {'path': 'es/', 'locale': 'es-ES', 'name': 'Español'},
     'pt': {'path': 'pt/', 'locale': 'pt-BR', 'name': 'Português'},
@@ -24,6 +23,8 @@ LANGS = {
 }
 KEEP_KOREAN = [LANGS['ko']['name']]
 ALTERNATES = re.compile(r'(<link rel="alternate" hreflang="[^"]+" href="[^"]+">\n)+')
+TOPICS = re.compile(r'const DEFAULT_TOPICS = \[[^\]]*\];')
+TOPIC_KEY = "'주제'"
 SELECT = re.compile(r'<select id="lang"([^>]*)>.*?</select>', re.S)
 CANONICAL = re.compile(r'<link rel="canonical" href="[^"]*">')
 OG_URL = re.compile(r'<meta property="og:url" content="[^"]*">')
@@ -79,14 +80,9 @@ def alternates(codes, suffix):
     return ''.join(lines)
 
 
-def relative(current, target, suffix=''):
-    up = '../' if LANGS[current]['path'] else ''
-    return (up + LANGS[target]['path'] + suffix) or './'
-
-
 def select(codes, current):
     options = ''.join(
-        f'<option value="{relative(current, code)}"{" selected" if code == current else ""}>{LANGS[code]["name"]}</option>'
+        f'<option value="../{LANGS[code]["path"]}"{" selected" if code == current else ""}>{LANGS[code]["name"]}</option>'
         for code in codes)
     return lambda match: f'<select id="lang"{match.group(1)}>{options}</select>'
 
@@ -100,12 +96,16 @@ def check_no_korean(text, label):
 
 
 def build_app(codes):
-    source_path = ROOT / 'index.html'
+    source_path = ROOT / LANGS['ko']['path'] / 'index.html'
     source = source_path.read_text()
+    reference = json.loads((ROOT / 'tools' / 'i18n' / 'en.json').read_text())
+    topics = ['주제'] + [
+        json.loads((ROOT / 'tools' / 'i18n' / f'{code}.json').read_text())[TOPIC_KEY].strip("'") for code in codes if code != 'ko']
+    topics_line = f'const DEFAULT_TOPICS = {json.dumps(topics, ensure_ascii=False)};'
     source = ALTERNATES.sub(alternates(codes, ''), source, count=1)
     source = SELECT.sub(select(codes, 'ko'), source, count=1)
+    source = TOPICS.sub(topics_line, source, count=1)
     source_path.write_text(source)
-    reference = json.loads((ROOT / 'tools' / 'i18n' / 'en.json').read_text())
     for code in codes:
         if code == 'ko':
             continue
@@ -113,6 +113,7 @@ def build_app(codes):
         if set(strings) != set(reference):
             sys.exit(f'{code}.json: 문구 목록이 en.json 과 다릅니다 {sorted(set(strings) ^ set(reference))[:5]}')
         text = SELECT.sub('<select id="lang"></select>', source, count=1)
+        text = TOPICS.sub('const DEFAULT_TOPICS = [];', text, count=1)
         for korean in sorted(strings, key=len, reverse=True):
             if korean not in text:
                 sys.exit(f'{code}.json: 원본에 없는 문구입니다: {korean}')
@@ -121,9 +122,9 @@ def build_app(codes):
         lang = LANGS[code]
         for old, new in [
             ('<html lang="ko">', f'<html lang="{code}">'),
-            (f'<link rel="canonical" href="{BASE}">', f'<link rel="canonical" href="{BASE}{lang["path"]}">'),
-            (f'<meta property="og:url" content="{BASE}">', f'<meta property="og:url" content="{BASE}{lang["path"]}">'),
-            (f'"url":"{BASE}"', f'"url":"{BASE}{lang["path"]}"'),
+            (f'<link rel="canonical" href="{BASE}ko/">', f'<link rel="canonical" href="{BASE}{lang["path"]}">'),
+            (f'<meta property="og:url" content="{BASE}ko/">', f'<meta property="og:url" content="{BASE}{lang["path"]}">'),
+            (f'"url":"{BASE}ko/"', f'"url":"{BASE}{lang["path"]}"'),
             ('"inLanguage":"ko"', f'"inLanguage":"{code}"'),
             ('content="ko_KR"', f'content="{lang["locale"].replace("-", "_")}"'),
             ("'ko-KR'", f"'{lang['locale']}'"),
@@ -133,6 +134,7 @@ def build_app(codes):
                 sys.exit(f'{code}: 구조 치환 대상이 {text.count(old)}개입니다: {old}')
             text = text.replace(old, new)
         text = SELECT.sub(select(codes, code), text, count=1)
+        text = TOPICS.sub(topics_line, text, count=1)
         target = ROOT / lang['path'] / 'index.html'
         target.parent.mkdir(exist_ok=True)
         target.write_text(text)
@@ -156,9 +158,8 @@ def build_guides(codes):
         text = ALTERNATES.sub(alternates(built, 'guide/'), text, count=1)
         text = HEADER_LANG_LINK.sub('', text)
         text = GUIDE_NAV.sub('', text)
-        up = '../../' if LANGS[code]['path'] else '../'
         links = ' · '.join(
-            f'<a href="{up}{LANGS[other]["path"]}guide/" hreflang="{other}" lang="{other}">{LANGS[other]["name"]}</a>'
+            f'<a href="../../{LANGS[other]["path"]}guide/" hreflang="{other}" lang="{other}">{LANGS[other]["name"]}</a>'
             for other in built)
         examples = html.escape(load_examples(code)['examples'])
         text = text.replace(
@@ -174,9 +175,8 @@ def load_examples(code):
     return json.loads((ROOT / 'tools' / 'examples' / f'{code}.json').read_text())
 
 
-def share_hash(item):
-    snapshot = json.dumps([1, 1, item['tree'], 0, item['title']], ensure_ascii=False, separators=(',', ':'))
-    return 'u' + base64.urlsafe_b64encode(snapshot.encode()).decode().rstrip('=')
+def example_snapshot(item):
+    return json.dumps([1, 1, item['tree'], 0, item['title']], ensure_ascii=False, separators=(',', ':'))
 
 
 def tree_list(nodes, css=''):
@@ -188,7 +188,7 @@ def tree_list(nodes, css=''):
 
 def example_page(codes, code, strings, suffix, title, description, body, icon, brand_svg):
     escape = html.escape
-    depth = suffix.count('/') + (1 if LANGS[code]['path'] else 0)
+    depth = suffix.count('/') + 1
     home = '../' * depth
     app = home + LANGS[code]['path']
     url = f'{BASE}{LANGS[code]["path"]}{suffix}'
@@ -232,7 +232,7 @@ def example_page(codes, code, strings, suffix, title, description, body, icon, b
 
 def build_examples(codes):
     escape = html.escape
-    guide = (ROOT / 'guide' / 'index.html').read_text()
+    guide = (ROOT / LANGS['ko']['path'] / 'guide' / 'index.html').read_text()
     icon, brand_svg = ICON.search(guide).group(0), BRAND_SVG.search(guide).group(0)
     reference = load_examples('ko')
     suffixes = ['examples/'] + [f'examples/{item["slug"]}/' for item in reference['items']]
@@ -245,7 +245,7 @@ def build_examples(codes):
   <h2><a href="{item['slug']}/">{escape(item['title'])}</a></h2>
   <p>{escape(item['summary'])}</p>
   <ul class="chips">{''.join(f'<li>{escape(branch if isinstance(branch, str) else branch[0])}</li>' for branch in item['tree'][1:])}</ul>
-  <div class="actions"><a class="cta" href="../#{share_hash(item)}">{escape(strings['open'])}</a><a class="ghost" href="{item['slug']}/">{escape(strings['more'])}</a></div>
+  <div class="actions"><a class="cta" href="../#x{item['slug']}">{escape(strings['open'])}</a><a class="ghost" href="{item['slug']}/">{escape(strings['more'])}</a></div>
 </article>
 ''' for item in strings['items'])
         pages = {'examples/': example_page(
@@ -259,7 +259,7 @@ def build_examples(codes):
             body = f'''<p class="crumb"><a href="../">{escape(strings['examples'])}</a></p>
 <h1>{escape(strings['detail_h1'].replace('{title}', item['title']))}</h1>
 <p class="lead">{escape(item['description'])}</p>
-<p><a class="cta" href="../../#{share_hash(item)}">{escape(strings['open'])}</a></p>
+<p><a class="cta" href="../../#x{item['slug']}">{escape(strings['open'])}</a></p>
 <h2>{escape(strings['structure'])}</h2>
 <ul class="tree"><li>{escape(item['tree'][0])}{tree_list(item['tree'][1:])}</li></ul>
 <h2>{escape(strings['how'])}</h2>
@@ -269,6 +269,11 @@ def build_examples(codes):
             suffix = f'examples/{item["slug"]}/'
             pages[suffix] = example_page(
                 codes, code, strings, suffix, strings['detail_title'].replace('{title}', item['title']), item['summary'], body, icon, brand_svg)
+        data = json.dumps({item['slug']: example_snapshot(item) for item in strings['items']}, ensure_ascii=False)
+        if code != 'ko':
+            check_no_korean(data, f'{code}/examples/data.json')
+        base.mkdir(parents=True, exist_ok=True)
+        (base / 'data.json').write_text(data)
         for suffix, text in pages.items():
             if code != 'ko':
                 check_no_korean(text, f'{code}/{suffix}')
@@ -277,6 +282,27 @@ def build_examples(codes):
             target.write_text(text)
         print(f'{LANGS[code]["path"]}examples/ ({len(pages)}개 페이지)')
     return suffixes
+
+
+def build_redirects(suffixes):
+    for suffix in suffixes:
+        url = f'{BASE}{LANGS[DEFAULT_LANG]["path"]}{suffix}'
+        target = '../' * suffix.count('/') + LANGS[DEFAULT_LANG]['path'] + suffix
+        page = ROOT / suffix / 'index.html'
+        page.parent.mkdir(parents=True, exist_ok=True)
+        page.write_text(f'''<!doctype html>
+<html lang="{DEFAULT_LANG}">
+<head>
+<meta charset="utf-8">
+<title>{LANGS[DEFAULT_LANG]["name"]}</title>
+<link rel="canonical" href="{url}">
+<script>location.replace('{target}' + location.search + location.hash);</script>
+<meta http-equiv="refresh" content="0;url={target}">
+</head>
+<body><a href="{target}">{url}</a></body>
+</html>
+''')
+    print(f'기본 언어로 넘기는 페이지 {len(suffixes)}개')
 
 
 def build_sitemap(codes, guides, examples):
@@ -290,4 +316,6 @@ def build_sitemap(codes, guides, examples):
 
 codes = available()
 build_app(codes)
-build_sitemap(codes, build_guides(codes), build_examples(codes))
+guides, examples = build_guides(codes), build_examples(codes)
+build_redirects(['', 'guide/'] + examples)
+build_sitemap(codes, guides, examples)
