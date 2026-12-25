@@ -31,7 +31,7 @@ OG_URL = re.compile(r'<meta property="og:url" content="[^"]*">')
 HEADER_LANG_LINK = re.compile(r'<a href="[^"]*" hreflang="[a-z]+" lang="[a-z]+" style="[^"]*">[^<]*</a>')
 GUIDE_NAV = re.compile(r'(<p class="more">.*?</p>\n)?<nav class="langs">.*?</nav>\n', re.S)
 ICON = re.compile(r'<link rel="icon" href="[^"]*">')
-BRAND_SVG = re.compile(r'<svg viewBox="0 0 32 32".*?</svg>', re.S)
+BRAND_SVG = re.compile(r'<svg viewBox="0 0 47 32".*?</svg>', re.S)
 EXAMPLE_STYLE = '''
 :root{color-scheme:light dark;--bg:#fff;--ink:#212529;--soft:#495057;--line:#dee2e6;--panel:#f8f9fa;--strong:#212529;--strong-ink:#fff}
 @media (prefers-color-scheme:dark){:root{--bg:#16181c;--ink:#e9ecef;--soft:#adb5bd;--line:#3a3f45;--panel:#23262b;--strong:#e9ecef;--strong-ink:#16181c}}
@@ -41,7 +41,7 @@ html[lang="ko"] body{word-break:keep-all}
 main{max-width:860px;margin:0 auto;padding:32px 20px 80px}
 header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:40px}
 header a.brand{display:flex;align-items:center;gap:8px;color:inherit;font-weight:800;text-decoration:none}
-header svg{width:30px;height:30px}
+header svg{width:44px;height:30px}
 a{color:inherit}
 a.cta{display:inline-block;padding:10px 18px;border-radius:12px;background:var(--strong);color:var(--strong-ink);font-weight:700;text-decoration:none}
 a.ghost{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none}
@@ -294,7 +294,7 @@ def build_redirects(suffixes):
 <html lang="{DEFAULT_LANG}">
 <head>
 <meta charset="utf-8">
-<title>{LANGS[DEFAULT_LANG]["name"]}</title>
+<title>Ideatail</title>
 <link rel="canonical" href="{url}">
 <script>location.replace('{target}' + location.search + location.hash);</script>
 <meta http-equiv="refresh" content="0;url={target}">

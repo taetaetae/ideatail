@@ -1,5 +1,5 @@
 {
-  "brand": "Mind Map",
+  "brand": "Ideatail",
   "start": "Start with a blank map",
   "guide": "About & how to use",
   "examples": "Examples",
@@ -19,19 +19,43 @@
     "Share your finished map with a single link, or export it as an image, PDF, or Markdown."
   ],
   "others": "More examples",
-  "footer": "Mind Map is a free online mind mapping tool you can use without signing in. Your maps are saved only in your browser.",
+  "footer": "Ideatail is a free online mind mapping tool you can use without signing in. Your maps are saved only in your browser.",
   "items": [
     {
       "slug": "reading-notes",
       "title": "Book Notes",
       "summary": "Capture a book's key ideas, favorite quotes, your thoughts, and action items on one page.",
       "description": "If you only jot down the plot after reading a book, it fades fast. This book notes mind map splits your notes into five branches: book details, key ideas, favorite quotes, my thoughts, and action items. When you come back to it, the main points and what you took away are clear at a glance. It also works as an outline before you write a book report or review.",
-      "tree": ["Book Notes",
-        ["Book details", "Title", "Author", "Dates read"],
-        ["Key ideas", "Argument 1", "Argument 2", "Argument 3"],
-        ["Favorite quotes", "Quote and page", "Why I underlined it"],
-        ["My thoughts", "What I agree with", "What I disagree with", "To explore further"],
-        ["Action items", "Try this week", "Habits to build"]
+      "tree": [
+        "Book Notes",
+        [
+          "Book details",
+          "Title",
+          "Author",
+          "Dates read"
+        ],
+        [
+          "Key ideas",
+          "Argument 1",
+          "Argument 2",
+          "Argument 3"
+        ],
+        [
+          "Favorite quotes",
+          "Quote and page",
+          "Why I underlined it"
+        ],
+        [
+          "My thoughts",
+          "What I agree with",
+          "What I disagree with",
+          "To explore further"
+        ],
+        [
+          "Action items",
+          "Try this week",
+          "Habits to build"
+        ]
       ]
     },
     {
@@ -39,12 +63,36 @@
       "title": "Meeting Notes",
       "summary": "A structure for taking down the agenda, discussion, decisions, and action items as the meeting happens.",
       "description": "Meetings often end with everyone unsure what was decided and who is doing what. This meeting notes mind map has branches for meeting details, agenda, discussion, decisions, and action items, so you can take notes as people talk. Share the link afterward and it doubles as your meeting minutes.",
-      "tree": ["Meeting Notes",
-        ["Meeting details", "Date and time", "Attendees", "Purpose"],
-        ["Agenda", "Topic 1", "Topic 2", "Topic 3"],
-        ["Discussion", "Opinions raised", "Open issues", "Needs follow-up"],
-        ["Decisions", "Decision 1", "Decision 2"],
-        ["Action items", "Owner and due date", "Next meeting"]
+      "tree": [
+        "Meeting Notes",
+        [
+          "Meeting details",
+          "Date and time",
+          "Attendees",
+          "Purpose"
+        ],
+        [
+          "Agenda",
+          "Topic 1",
+          "Topic 2",
+          "Topic 3"
+        ],
+        [
+          "Discussion",
+          "Opinions raised",
+          "Open issues",
+          "Needs follow-up"
+        ],
+        [
+          "Decisions",
+          "Decision 1",
+          "Decision 2"
+        ],
+        [
+          "Action items",
+          "Owner and due date",
+          "Next meeting"
+        ]
       ]
     },
     {
@@ -52,13 +100,50 @@
       "title": "Project Plan",
       "summary": "Lay out goals, scope, timeline, roles, and risks on one page to see the whole project.",
       "description": "When goals, scope, and timeline are scattered across documents at kickoff, it's hard to see the big picture. This project plan mind map puts goals, scope, timeline, roles, risks, and communication on one page, making it easy to spot anything missing. Use it for your kickoff meeting or as a first draft of a project proposal.",
-      "tree": ["Project Plan",
-        ["Goals", "Problem to solve", "Success criteria"],
-        ["Scope", "In scope", "Out of scope"],
-        ["Timeline", ["Phase 1: Prepare", "Gather requirements"], ["Phase 2: Execute", "Midpoint review"], ["Phase 3: Wrap up", "Retrospective"]],
-        ["Roles", "Project lead", "Team members", "Reviewers"],
-        ["Risks", "Schedule delays", "Understaffing", "Mitigation"],
-        ["Communication", "Regular meetings", "Status updates"]
+      "tree": [
+        "Project Plan",
+        [
+          "Goals",
+          "Problem to solve",
+          "Success criteria"
+        ],
+        [
+          "Scope",
+          "In scope",
+          "Out of scope"
+        ],
+        [
+          "Timeline",
+          [
+            "Phase 1: Prepare",
+            "Gather requirements"
+          ],
+          [
+            "Phase 2: Execute",
+            "Midpoint review"
+          ],
+          [
+            "Phase 3: Wrap up",
+            "Retrospective"
+          ]
+        ],
+        [
+          "Roles",
+          "Project lead",
+          "Team members",
+          "Reviewers"
+        ],
+        [
+          "Risks",
+          "Schedule delays",
+          "Understaffing",
+          "Mitigation"
+        ],
+        [
+          "Communication",
+          "Regular meetings",
+          "Status updates"
+        ]
       ]
     },
     {
@@ -66,12 +151,50 @@
       "title": "Study Plan",
       "summary": "Manage your whole exam prep by breaking it into subjects, weak spots, and a weekly schedule.",
       "description": "The more material an exam covers, the harder it is to decide where to start. This study plan mind map shows your prep at a glance with branches for exam info, topics by subject, weak spots, a weekly schedule, and study methods. Add units under each subject and change their color as you finish them.",
-      "tree": ["Study Plan",
-        ["Exam info", "Exam date", "Material covered", "Target score"],
-        ["Subjects", ["Subject 1", "Unit 1", "Unit 2"], ["Subject 2", "Unit 1", "Unit 2"], ["Subject 3", "Unit 1", "Unit 2"]],
-        ["Weak spots", "Frequent mistakes", "Confusing concepts"],
-        ["Weekly schedule", "3 weeks out: Concepts", "2 weeks out: Practice", "1 week out: Mistakes", "Day before: Skim notes"],
-        ["Study methods", "Make summary notes", "Take past exams", "Explain out loud"]
+      "tree": [
+        "Study Plan",
+        [
+          "Exam info",
+          "Exam date",
+          "Material covered",
+          "Target score"
+        ],
+        [
+          "Subjects",
+          [
+            "Subject 1",
+            "Unit 1",
+            "Unit 2"
+          ],
+          [
+            "Subject 2",
+            "Unit 1",
+            "Unit 2"
+          ],
+          [
+            "Subject 3",
+            "Unit 1",
+            "Unit 2"
+          ]
+        ],
+        [
+          "Weak spots",
+          "Frequent mistakes",
+          "Confusing concepts"
+        ],
+        [
+          "Weekly schedule",
+          "3 weeks out: Concepts",
+          "2 weeks out: Practice",
+          "1 week out: Mistakes",
+          "Day before: Skim notes"
+        ],
+        [
+          "Study methods",
+          "Make summary notes",
+          "Take past exams",
+          "Explain out loud"
+        ]
       ]
     },
     {
@@ -79,13 +202,54 @@
       "title": "Travel Planning",
       "summary": "Organize your trip with branches for itinerary, transportation, lodging, sights, packing, and budget.",
       "description": "Planning a trip branches out in many directions, from flights and hotels to the itinerary and packing. This travel planning mind map has branches for trip basics, transportation, lodging, things to do, packing list, and budget, so you can check that nothing is left out. Send the link to your travel companions and fill it in together.",
-      "tree": ["Travel Planning",
-        ["Trip basics", "Destination", "Dates", "Travel companions"],
-        ["Transportation", "Outbound", "Return", "Getting around"],
-        ["Lodging", "Location", "Check-in and check-out", "Confirmation number"],
-        ["Things to do", ["Day 1", "Morning", "Afternoon"], ["Day 2", "Morning", "Afternoon"], "Rainy day backup"],
-        ["Packing list", "Passport or ID", "Chargers", "Medications", "Clothes"],
-        ["Budget", "Transportation", "Lodging", "Food", "Emergency fund"]
+      "tree": [
+        "Travel Planning",
+        [
+          "Trip basics",
+          "Destination",
+          "Dates",
+          "Travel companions"
+        ],
+        [
+          "Transportation",
+          "Outbound",
+          "Return",
+          "Getting around"
+        ],
+        [
+          "Lodging",
+          "Location",
+          "Check-in and check-out",
+          "Confirmation number"
+        ],
+        [
+          "Things to do",
+          [
+            "Day 1",
+            "Morning",
+            "Afternoon"
+          ],
+          [
+            "Day 2",
+            "Morning",
+            "Afternoon"
+          ],
+          "Rainy day backup"
+        ],
+        [
+          "Packing list",
+          "Passport or ID",
+          "Chargers",
+          "Medications",
+          "Clothes"
+        ],
+        [
+          "Budget",
+          "Transportation",
+          "Lodging",
+          "Food",
+          "Emergency fund"
+        ]
       ]
     },
     {
@@ -93,12 +257,37 @@
       "title": "Brainstorming",
       "summary": "Put your topic in the center and branch out into problem, audience, ideas, evaluation, and next steps.",
       "description": "Ideas from a brainstorming session scatter easily when you just write them down as they come. This brainstorming mind map has you start with the problem and audience, list ideas freely, then narrow them down with criteria and move on to next steps. You can grow the ideas branch quickly using just Tab and Enter.",
-      "tree": ["Brainstorming",
-        ["Problem to solve", "Current pain points", "Why it matters"],
-        ["Audience", "Who it's for", "What they want"],
-        ["Ideas", "Idea 1", "Idea 2", "Idea 3", "Wild idea"],
-        ["Criteria", "Impact", "Effort", "Novelty"],
-        ["Next steps", "Pick the best idea", "Run a small test", "Get feedback"]
+      "tree": [
+        "Brainstorming",
+        [
+          "Problem to solve",
+          "Current pain points",
+          "Why it matters"
+        ],
+        [
+          "Audience",
+          "Who it's for",
+          "What they want"
+        ],
+        [
+          "Ideas",
+          "Idea 1",
+          "Idea 2",
+          "Idea 3",
+          "Wild idea"
+        ],
+        [
+          "Criteria",
+          "Impact",
+          "Effort",
+          "Novelty"
+        ],
+        [
+          "Next steps",
+          "Pick the best idea",
+          "Run a small test",
+          "Get feedback"
+        ]
       ]
     },
     {
@@ -106,12 +295,34 @@
       "title": "SWOT Analysis",
       "summary": "A framework that sorts strengths, weaknesses, opportunities, and threats and connects them to strategy.",
       "description": "SWOT analysis is a way to size up your current situation in four parts: strengths, weaknesses, opportunities, and threats. This SWOT analysis mind map comes with prompts for each of the four areas, plus a branch that turns your findings into strategy. Use it for business plans, class presentations, career decisions, and more.",
-      "tree": ["SWOT Analysis",
-        ["Strengths", "What we do well", "Hard to copy"],
-        ["Weaknesses", "Missing resources", "Areas to improve"],
-        ["Opportunities", "Market shifts", "New demand"],
-        ["Threats", "Competitors", "Regulatory or external changes"],
-        ["Strategy", "Use strengths on opportunities", "Fix weaknesses", "Prepare for threats"]
+      "tree": [
+        "SWOT Analysis",
+        [
+          "Strengths",
+          "What we do well",
+          "Hard to copy"
+        ],
+        [
+          "Weaknesses",
+          "Missing resources",
+          "Areas to improve"
+        ],
+        [
+          "Opportunities",
+          "Market shifts",
+          "New demand"
+        ],
+        [
+          "Threats",
+          "Competitors",
+          "Regulatory or external changes"
+        ],
+        [
+          "Strategy",
+          "Use strengths on opportunities",
+          "Fix weaknesses",
+          "Prepare for threats"
+        ]
       ]
     },
     {
@@ -119,12 +330,36 @@
       "title": "Weekly To-Do List",
       "summary": "Gather this week's goals, work tasks, personal plans, backlog, and review on one page.",
       "description": "When your to-do list gets long, it's hard to see what matters. This weekly to-do list mind map starts with your goals for the week, branches into work, personal, and backlog, and ends with a weekend review. Delete or recolor finished tasks, and duplicate the map to start fresh each week.",
-      "tree": ["Weekly To-Do List",
-        ["Weekly goals", "Top priority", "Nice to finish"],
-        ["Work", "Deadlines", "Meetings", "Replies to send"],
-        ["Personal", "Exercise", "Plans with others", "Chores"],
-        ["Backlog", "One overdue task", "Move to next week"],
-        ["Review", "What went well", "What didn't", "Change next week"]
+      "tree": [
+        "Weekly To-Do List",
+        [
+          "Weekly goals",
+          "Top priority",
+          "Nice to finish"
+        ],
+        [
+          "Work",
+          "Deadlines",
+          "Meetings",
+          "Replies to send"
+        ],
+        [
+          "Personal",
+          "Exercise",
+          "Plans with others",
+          "Chores"
+        ],
+        [
+          "Backlog",
+          "One overdue task",
+          "Move to next week"
+        ],
+        [
+          "Review",
+          "What went well",
+          "What didn't",
+          "Change next week"
+        ]
       ]
     }
   ]
