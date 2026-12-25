@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>マインドマップの使い方 — 無料オンラインマインドマップ作成ツールガイド</title>
+<meta name="description" content="マインドマップ専用の無料オンラインツールの使い方。Tabで枝を伸ばす、長押しで枝を付け替える、パスワード付きリンクで共有する方法に加え、ショートカット、書き出し形式、よくある質問を紹介します。">
+<link rel="canonical" href="https://taetaetae.github.io/mindmap/ja/guide/">
+<link rel="alternate" hreflang="ko" href="https://taetaetae.github.io/mindmap/guide/">
+<link rel="alternate" hreflang="en" href="https://taetaetae.github.io/mindmap/en/guide/">
+<link rel="alternate" hreflang="es" href="https://taetaetae.github.io/mindmap/es/guide/">
+<link rel="alternate" hreflang="pt" href="https://taetaetae.github.io/mindmap/pt/guide/">
+<link rel="alternate" hreflang="ja" href="https://taetaetae.github.io/mindmap/ja/guide/">
+<link rel="alternate" hreflang="zh" href="https://taetaetae.github.io/mindmap/zh/guide/">
+<link rel="alternate" hreflang="fr" href="https://taetaetae.github.io/mindmap/fr/guide/">
+<link rel="alternate" hreflang="de" href="https://taetaetae.github.io/mindmap/de/guide/">
+<link rel="alternate" hreflang="id" href="https://taetaetae.github.io/mindmap/id/guide/">
+<link rel="alternate" hreflang="vi" href="https://taetaetae.github.io/mindmap/vi/guide/">
+<link rel="alternate" hreflang="x-default" href="https://taetaetae.github.io/mindmap/en/guide/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="マインドマップ">
+<meta property="og:title" content="マインドマップの使い方">
+<meta property="og:description" content="Tabひとつで枝を伸ばし、リンクひとつで共有。無料オンラインマインドマップ作成ツールの使い方ガイドです。">
+<meta property="og:url" content="https://taetaetae.github.io/mindmap/ja/guide/">
+<meta property="og:image" content="https://taetaetae.github.io/mindmap/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23fff'/%3E%3Cg fill='none' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M16 16C20 15 21 9 26 7' stroke='%23e8590c'/%3E%3Cpath d='M16 16C21 17 22 21 27 22' stroke='%231c7ed6'/%3E%3Cpath d='M16 16C11 16 10 19 5 21' stroke='%232f9e44'/%3E%3C/g%3E%3Ccircle cx='26' cy='7' r='2.6' fill='%23e8590c'/%3E%3Ccircle cx='27' cy='22' r='2.6' fill='%231c7ed6'/%3E%3Ccircle cx='5' cy='21' r='2.6' fill='%232f9e44'/%3E%3Ccircle cx='16' cy='16' r='5.2' fill='%23212529'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#212529;--soft:#495057;--line:#dee2e6;--panel:#f8f9fa;--strong:#212529;--strong-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#16181c;--ink:#e9ecef;--soft:#adb5bd;--line:#3a3f45;--panel:#23262b;--strong:#e9ecef;--strong-ink:#16181c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.7}
+main{max-width:760px;margin:0 auto;padding:32px 20px 80px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:40px}
+header a.brand{display:flex;align-items:center;gap:8px;color:inherit;font-weight:800;text-decoration:none}
+header svg{width:30px;height:30px}
+a.cta{display:inline-block;padding:10px 18px;border-radius:12px;background:var(--strong);color:var(--strong-ink);font-weight:700;text-decoration:none}
+h1{margin:0 0 16px;font-size:32px;line-height:1.25;letter-spacing:-.02em}
+h2{margin:48px 0 12px;font-size:22px;letter-spacing:-.01em}
+h3{margin:24px 0 6px;font-size:17px}
+p{margin:0 0 14px;color:var(--soft)}
+.lead{font-size:18px}
+ul,ol{margin:0 0 14px;padding-left:22px;color:var(--soft)}
+li{margin-bottom:6px}
+strong{color:var(--ink)}
+table{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:15px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--soft);font-weight:600}
+kbd{padding:2px 7px;border:1px solid var(--line);border-radius:6px;background:var(--panel);font:inherit;font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0 0 14px}
+.cards div{padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.cards h3{margin:0 0 6px}
+.cards p{margin:0;font-size:15px}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+.langs{margin-top:12px;font-size:14px;color:var(--soft)}
+.langs a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <a class="brand" href="../">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <g fill="none" stroke-width="2.2" stroke-linecap="round">
+        <path d="M16 16C20 15 21 9 26 7" stroke="#e8590c"/>
+        <path d="M16 16C21 17 22 21 27 22" stroke="#1c7ed6"/>
+        <path d="M16 16C11 16 10 19 5 21" stroke="#2f9e44"/>
+      </g>
+      <circle cx="26" cy="7" r="2.6" fill="#e8590c"/>
+      <circle cx="27" cy="22" r="2.6" fill="#1c7ed6"/>
+      <circle cx="5" cy="21" r="2.6" fill="#2f9e44"/>
+      <circle cx="16" cy="16" r="5.2" fill="currentColor"/>
+    </svg>
+    マインドマップ
+  </a>
+  <span><a class="cta" href="../">マインドマップを作る</a></span>
+</header>
+
+<h1>真っ白な画面の中央から始める無料オンラインマインドマップ</h1>
+<p class="lead">汎用の作図ツールに含まれるマインドマップ用テンプレートではなく、マインドマップ専用に作られたツールです。ページを開くと中央にテーマがひとつあり、<kbd>Tab</kbd>を押すと枝が伸びます。登録もインストールも不要です。</p>
+<p><a class="cta" href="../">今すぐ始める</a></p>
+
+<h2>このツールの特長</h2>
+<div class="cards">
+  <div><h3>枝が増えるとノードも大きく</h3><p>直下の子ノードが多いノードほど文字が大きくなり、考えが集まっている場所がひと目で分かります。この機能はオフにできます。</p></div>
+  <div><h3>リンクひとつで共有</h3><p>マップ全体がリンクの中に入ります。相手はログインせずに開くことができ、相手が編集しても元のマップは変わりません。</p></div>
+  <div><h3>パスワード付きリンク</h3><p>パスワードを設定すると、マップは暗号化されてリンクに入ります。パスワードを知っている人だけが開けます。</p></div>
+  <div><h3>生きているようなキャンバス</h3><p>ノードはゆるやかに揺れ動きます。ドラッグすると枝が後を追い、近くのノードは道を空けます。</p></div>
+  <div><h3>長押しで付け替え</h3><p>ノードを長押しで持ち上げ、別のノードの上に置くと、そのノードの子になります。</p></div>
+  <div><h3>保存先はブラウザの中だけ</h3><p>マップがサーバーに送信されることはありません。お使いのブラウザに保存されるため、アカウント作成は不要です。</p></div>
+</div>
+
+<h2>3ステップで始める</h2>
+<ol>
+  <li><strong>テーマを入力します。</strong>中央のノードに入力して<kbd>Enter</kbd>を押します。</li>
+  <li><strong>枝を伸ばします。</strong>ノードを選んだ状態で<kbd>Tab</kbd>を押すと子ノード、<kbd>Enter</kbd>を押すと兄弟ノードが追加され、すぐに入力できます。</li>
+  <li><strong>保存して共有します。</strong><strong>保存</strong>でマップに名前を付け、<strong>共有</strong>でリンクを作成します。</li>
+</ol>
+<p>スマートフォンでは、ノードをタップしてツールバーの<strong>＋子</strong>と<strong>＋兄弟</strong>を使います。拡大・縮小は2本指のピンチ操作です。</p>
+
+<h2>ノードのスタイル設定</h2>
+<p>ノードをクリックすると、その上にツールバーが表示されます。次の操作ができます。</p>
+<ul>
+  <li>背景・文字・線の色を変更する</li>
+  <li>形を変更する（角丸四角形、四角形、カプセル形、楕円）</li>
+  <li>文字を太字や斜体にし、サイズを変更する</li>
+  <li>メモやリンクを追加する</li>
+  <li>子や兄弟の追加、複製、削除</li>
+</ul>
+
+<h2>レイアウトと表示</h2>
+<p>下部バーの矢印ボタンで、枝を展開する方向（両側、右、左、下、上）を選べます。左下のツールには拡大・縮小、画面に合わせる、ミニマップ、ノード検索、全画面があり、右上のボタンでダークモードを切り替えます。</p>
+
+<h2>キーボードショートカット</h2>
+<table>
+  <thead><tr><th>操作</th><th>キー</th></tr></thead>
+  <tbody>
+    <tr><td>子ノードを追加</td><td><kbd>Tab</kbd></td></tr>
+    <tr><td>兄弟ノードを追加</td><td><kbd>Enter</kbd></td></tr>
+    <tr><td>文字を編集</td><td><kbd>F2</kbd>または<kbd>Space</kbd>、もしくはそのまま入力</td></tr>
+    <tr><td>改行</td><td><kbd>Shift</kbd> + <kbd>Enter</kbd></td></tr>
+    <tr><td>ノードを削除</td><td><kbd>Delete</kbd></td></tr>
+    <tr><td>ノード間の移動</td><td>矢印キー</td></tr>
+    <tr><td>元に戻す / やり直し</td><td><kbd>Ctrl/⌘</kbd> + <kbd>Z</kbd> / <kbd>Ctrl/⌘</kbd> + <kbd>Shift</kbd> + <kbd>Z</kbd></td></tr>
+    <tr><td>保存</td><td><kbd>Ctrl/⌘</kbd> + <kbd>S</kbd></td></tr>
+    <tr><td>ノードを検索</td><td><kbd>Ctrl/⌘</kbd> + <kbd>F</kbd></td></tr>
+    <tr><td>拡大・縮小</td><td>マウスホイール</td></tr>
+    <tr><td>画面移動</td><td>中ボタンでドラッグ、または余白をドラッグ</td></tr>
+  </tbody>
+</table>
+
+<h2>書き出しと読み込み</h2>
+<p><strong>書き出し</strong>では画像 (PNG)、PDF、JSON、Markdownを選べます。スライドには画像かPDF、アウトラインを別の文章作成ツールに移すにはMarkdownが便利です。色・形・位置を保ったままマップを開き直すには、JSONで書き出してください。<strong>読み込み</strong>はJSONとMarkdownのファイルに対応し、見出し（<code>#</code>）とリスト（<code>-</code>）で書かれたMarkdown文書をそのままマインドマップに変換します。</p>
+
+<h2>よくある質問</h2>
+<h3>無料ですか？ログインは必要ですか？</h3>
+<p>無料で、ログインは不要です。マップやノードの数に制限はありません。</p>
+<h3>マップはどこに保存されますか？</h3>
+<p>お使いのブラウザの中だけに保存されます。ブラウザのデータを消去すると削除されるため、残したいマップはファイルに書き出すか、共有リンクを保管してください。</p>
+<h3>共有リンクは安全ですか？</h3>
+<p>パスワードなしで作ったリンクは、持っている人なら誰でも開けます。パスワード付きで作ったリンクには暗号化されたマップが入っており、パスワードがなければ内容を読めません。パスワードを忘れた場合、そのリンクは復元できません。</p>
+<h3>共有したマップを相手が編集すると、自分のマップも変わりますか？</h3>
+<p>変わりません。相手のブラウザにコピーが保存され、編集内容はそのコピーにのみ反映されます。</p>
+<h3>スマートフォンでも使えますか？</h3>
+<p>使えます。ノードをタップするとツールバーが表示され、ドラッグで移動、ピンチで拡大・縮小できます。</p>
+
+<p style="margin-top:40px"><a class="cta" href="../">マインドマップを作る</a></p>
+<footer>マインドマップ · 登録不要の無料オンラインマインドマップ作成ツール</footer>
+<nav class="langs"><a href="../../guide/" hreflang="ko" lang="ko">한국어</a> · <a href="../../en/guide/" hreflang="en" lang="en">English</a> · <a href="../../es/guide/" hreflang="es" lang="es">Español</a> · <a href="../../pt/guide/" hreflang="pt" lang="pt">Português</a> · <a href="../../ja/guide/" hreflang="ja" lang="ja">日本語</a> · <a href="../../zh/guide/" hreflang="zh" lang="zh">中文</a> · <a href="../../fr/guide/" hreflang="fr" lang="fr">Français</a> · <a href="../../de/guide/" hreflang="de" lang="de">Deutsch</a> · <a href="../../id/guide/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../vi/guide/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+</main>
+</body>
+</html>

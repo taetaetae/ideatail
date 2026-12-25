@@ -1,0 +1,1643 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,interactive-widget=resizes-content">
+<title>思维导图 — 免费在线思维导图工具，免注册，一个链接即可分享</title>
+<meta name="description" content="免费在线思维导图工具，从空白画布中央的一个主题开始。按 Tab 即可延伸分支，用一个链接分享，还能加密码保护。无需注册。支持导出 PNG、PDF 和 Markdown，并提供深色模式。">
+<link rel="canonical" href="https://taetaetae.github.io/mindmap/zh/">
+<link rel="alternate" hreflang="ko" href="https://taetaetae.github.io/mindmap/">
+<link rel="alternate" hreflang="en" href="https://taetaetae.github.io/mindmap/en/">
+<link rel="alternate" hreflang="es" href="https://taetaetae.github.io/mindmap/es/">
+<link rel="alternate" hreflang="pt" href="https://taetaetae.github.io/mindmap/pt/">
+<link rel="alternate" hreflang="ja" href="https://taetaetae.github.io/mindmap/ja/">
+<link rel="alternate" hreflang="zh" href="https://taetaetae.github.io/mindmap/zh/">
+<link rel="alternate" hreflang="fr" href="https://taetaetae.github.io/mindmap/fr/">
+<link rel="alternate" hreflang="de" href="https://taetaetae.github.io/mindmap/de/">
+<link rel="alternate" hreflang="id" href="https://taetaetae.github.io/mindmap/id/">
+<link rel="alternate" hreflang="vi" href="https://taetaetae.github.io/mindmap/vi/">
+<link rel="alternate" hreflang="x-default" href="https://taetaetae.github.io/mindmap/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="思维导图">
+<meta property="og:title" content="思维导图 — 免费在线思维导图工具，免注册，一个链接即可分享">
+<meta property="og:description" content="免费在线思维导图工具，从空白画布中央的一个主题开始。按 Tab 即可延伸分支，用一个链接分享，还能加密码保护。无需注册。支持导出 PNG、PDF 和 Markdown，并提供深色模式。">
+<meta property="og:url" content="https://taetaetae.github.io/mindmap/zh/">
+<meta property="og:image" content="https://taetaetae.github.io/mindmap/og.png">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"思维导图","url":"https://taetaetae.github.io/mindmap/zh/","description":"免费在线思维导图工具，从空白画布中央的一个主题开始。按 Tab 即可延伸分支，用一个链接分享，还能加密码保护。无需注册。支持导出 PNG、PDF 和 Markdown，并提供深色模式。","applicationCategory":"ProductivityApplication","operatingSystem":"Web","inLanguage":"zh","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23fff'/%3E%3Cg fill='none' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M16 16C20 15 21 9 26 7' stroke='%23e8590c'/%3E%3Cpath d='M16 16C21 17 22 21 27 22' stroke='%231c7ed6'/%3E%3Cpath d='M16 16C11 16 10 19 5 21' stroke='%232f9e44'/%3E%3C/g%3E%3Ccircle cx='26' cy='7' r='2.6' fill='%23e8590c'/%3E%3Ccircle cx='27' cy='22' r='2.6' fill='%231c7ed6'/%3E%3Ccircle cx='5' cy='21' r='2.6' fill='%232f9e44'/%3E%3Ccircle cx='16' cy='16' r='5.2' fill='%23212529'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--bg:#fff;--ink:#212529;--panel:#fff;--line:#dee2e6;--field:#ced4da;--muted:#868e96;--soft:#495057;--grid:#e4e9ee;--grid-fine:#f3f5f7;--hover:#f1f3f5;--strong:#212529;--strong-ink:#fff;--tools:#212529;--tint:10%;--shadow:rgba(0,0,0,.12)}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#16181c;--ink:#e9ecef;--panel:#23262b;--line:#3a3f45;--field:#495057;--muted:#868e96;--soft:#adb5bd;--grid:#2b3036;--grid-fine:#1f2227;--hover:#30353b;--strong:#e9ecef;--strong-ink:#16181c;--tools:#343a40;--tint:26%;--shadow:rgba(0,0,0,.5)}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+#vp{position:fixed;inset:0;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;--g:120px;--gx:0px;--gy:0px;--m:calc(var(--g)/5);background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px),linear-gradient(var(--grid-fine) 1px,transparent 1px),linear-gradient(90deg,var(--grid-fine) 1px,transparent 1px);background-size:var(--g) var(--g),var(--g) var(--g),var(--m) var(--m),var(--m) var(--m);background-position:var(--gx) var(--gy)}
+#world{position:absolute;left:0;top:0;transform-origin:0 0}
+#edges{position:absolute;left:0;top:0;width:1px;height:1px;overflow:visible;pointer-events:none}
+#edges path{fill:none;stroke-width:2;stroke-linecap:round}
+.node{position:absolute;left:0;top:0;box-sizing:content-box;display:flex;align-items:center;gap:.4em;width:max-content;max-width:18em;padding:.3em .75em;border:2px solid transparent;border-radius:.7em;background:var(--bg);line-height:1.4;cursor:pointer;will-change:transform}
+.node .text{min-width:1em;min-height:1.4em;outline:none;white-space:pre-wrap;overflow-wrap:anywhere}
+.node .badge{flex:none;font-size:.75em;opacity:.7;color:inherit;text-decoration:none;cursor:pointer}
+.node[data-depth="0"]{padding:.5em 1.1em;border-radius:1.2em;background:var(--strong);color:var(--strong-ink);font-weight:700}
+.node[data-depth="1"]{border-color:var(--c);font-weight:600}
+.node[data-depth="2"]{background:color-mix(in srgb,var(--c) var(--tint),var(--bg))}
+.node[data-shape="1"]{border-radius:4px}
+.node[data-shape="2"]{border-radius:999px}
+.node[data-shape="3"]{padding:.7em 1.3em;border-radius:50%}
+.node.selected{box-shadow:0 0 0 3px var(--bg),0 0 0 6px #4dabf7}
+.node.lifted{z-index:5;opacity:.88;pointer-events:none;box-shadow:0 14px 30px rgba(0,0,0,.3)}
+.node.drop{box-shadow:0 0 0 3px var(--bg),0 0 0 7px #2f9e44}
+#edges path.cut{stroke-dasharray:3 7;opacity:.45}
+.node.editing{cursor:text}
+#vp.grabbing,#vp.grabbing *{cursor:grabbing}
+.node.editing .text{user-select:text;-webkit-user-select:text}
+#top{position:fixed;left:12px;top:10px;display:flex;align-items:center;gap:8px;max-width:calc(100vw - 230px)}
+#brand{flex:none;display:flex;align-items:center;gap:6px;font-size:15px;font-weight:800;letter-spacing:-.02em}
+#brand svg{width:30px;height:30px}
+#brand h1{margin:0;font:inherit}
+#top .sep{height:18px;align-self:center;margin:0 2px}
+#mapTitle{flex:1;min-width:0;width:min(50vw,20em);height:36px;padding:0 10px;border:1px solid transparent;border-radius:9px;background:color-mix(in srgb,var(--bg) 85%,transparent);color:var(--ink);font:inherit;font-size:16px;font-weight:700;text-overflow:ellipsis}
+#mapTitle:hover,#mapTitle:focus{border-color:var(--field);outline:none}
+#bar .label{flex:none;align-self:center;padding:0 4px 0 8px;font-size:12px;color:var(--muted)}
+#corner{position:fixed;right:12px;top:10px;display:flex;align-items:center;gap:8px}
+#lang{height:36px;max-width:132px;padding:0 8px;border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--ink);font:inherit;font-size:13px;cursor:pointer}
+#themeToggle{height:36px;padding:0 12px;border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--ink);font:inherit;font-size:13px;font-weight:600;cursor:pointer;box-shadow:0 2px 8px var(--shadow)}
+#themeToggle:hover{background:var(--hover)}
+#side{position:fixed;left:12px;bottom:calc(76px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:2px;padding:4px;border:1px solid var(--line);border-radius:12px;background:var(--panel);box-shadow:0 4px 16px var(--shadow)}
+#side button,#side a{display:grid;place-items:center;width:36px;height:34px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+#side button:hover,#side a:hover{background:var(--hover)}
+#side a{text-decoration:none;font-weight:700}
+#side button[aria-pressed="true"]{background:var(--strong);color:var(--strong-ink)}
+#side svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#side .sep{width:auto;height:1px;margin:3px 4px}
+#side #zoomLabel{font-size:11px}
+#minimap{position:fixed;left:64px;bottom:calc(76px + env(safe-area-inset-bottom));width:180px;height:120px;border:1px solid var(--line);border-radius:12px;background:var(--panel);box-shadow:0 4px 16px var(--shadow);cursor:pointer;touch-action:none}
+#tour{position:fixed;left:0;right:0;bottom:calc(84px + env(safe-area-inset-bottom));z-index:6;width:min(92vw,380px);margin:0 auto;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--panel);box-shadow:0 12px 40px rgba(0,0,0,.25)}
+#tour .dots{display:flex;gap:5px;margin-bottom:10px}
+#tour .dots i{width:6px;height:6px;border-radius:3px;background:var(--line)}
+#tour .dots i.on{width:18px;background:var(--strong)}
+#tour h3{margin:0 0 6px;font-size:16px}
+#tour p{margin:0 0 14px;font-size:13px;line-height:1.6;color:var(--soft);white-space:pre-line}
+#tour .btns{display:flex;gap:8px}
+#tour button{flex:1;height:38px;border:1px solid var(--field);border-radius:10px;background:var(--panel);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+#tour button.primary{border-color:var(--strong);background:var(--strong);color:var(--strong-ink)}
+#help{position:fixed;left:16px;top:52px;font-size:12px;color:var(--muted);pointer-events:none}
+#bar,#tools{position:fixed;display:flex;gap:4px;padding:6px;border-radius:14px;box-shadow:0 4px 16px var(--shadow)}
+#bar{left:0;right:0;bottom:calc(14px + env(safe-area-inset-bottom));width:max-content;margin:0 auto;max-width:calc(100vw - 16px);overflow-x:auto;border:1px solid var(--line);background:var(--panel)}
+#tools{left:0;top:0;flex-direction:column;max-width:calc(100vw - 16px);background:var(--tools)}
+#tools[hidden],#swatches[hidden]{display:none}
+#tools .row,#swatches{display:flex;flex-wrap:wrap;align-items:center;gap:2px}
+#bar button,#tools button{flex:none;border:0;border-radius:9px;background:transparent;font:inherit;cursor:pointer}
+#bar button{height:40px;padding:0 12px;color:var(--ink);font-size:14px}
+#bar button:hover{background:var(--hover)}
+#bar button[aria-pressed="true"]{background:var(--strong);color:var(--strong-ink)}
+#tools button{height:34px;padding:0 9px;color:#f8f9fa;font-size:13px}
+#tools button:hover{background:#495057}
+.sep{flex:none;align-self:stretch;width:1px;margin:6px 3px;background:var(--line)}
+#tools .sep{background:#495057}
+#swatches{padding-top:6px;border-top:1px solid #495057}
+#swatches .sw{width:26px;height:26px;padding:0;border:2px solid #868e96;border-radius:50%}
+#swatches input{width:34px;height:28px;padding:0;border:0;background:none}
+#toast{position:fixed;left:50%;top:18px;transform:translateX(-50%);padding:10px 16px;border-radius:10px;background:var(--strong);color:var(--strong-ink);font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:10}
+#toast.on{opacity:1}
+dialog{width:min(92vw,420px);padding:20px;border:0;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.25);background:var(--panel);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.35)}
+dialog h3{margin:0 0 8px;font-size:17px}
+dialog p{margin:0 0 12px;font-size:13px;line-height:1.5;color:var(--soft)}
+dialog input,dialog textarea{width:100%;padding:10px 12px;border:1px solid var(--field);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px}
+dialog textarea{height:140px;resize:vertical}
+dialog .btns{display:flex;flex-direction:row-reverse;flex-wrap:wrap;gap:8px;margin-top:14px}
+dialog button{height:40px;padding:0 14px;border:1px solid var(--field);border-radius:10px;background:var(--panel);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+dialog button.primary{border-color:var(--strong);background:var(--strong);color:var(--strong-ink)}
+.maps{display:flex;flex-direction:column;gap:6px;max-height:50vh;overflow-y:auto}
+.maps .item{display:flex;gap:6px}
+.maps .open{flex:1;min-width:0;height:auto;padding:8px 12px;text-align:left}
+.maps .open.current{border-color:var(--strong)}
+.maps .open b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.maps .open small{color:var(--muted)}
+@media (max-width:760px){#help{display:none}#side [data-act^="zoom"],#side .sep,#side [data-act="fullscreen"]{display:none}#lang{max-width:84px}#brand h1,#top .sep{display:none}#bar{left:8px;right:8px;width:auto;max-width:none;justify-content:space-between;gap:0;padding:4px}#bar button{padding:0 7px;font-size:13px}}
+</style>
+</head>
+<body>
+<div id="vp"><div id="world"><svg id="edges"></svg></div></div>
+<div id="top">
+  <div id="brand" title="思维导图">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <g fill="none" stroke-width="2.2" stroke-linecap="round">
+        <path d="M16 16C20 15 21 9 26 7" stroke="#e8590c"/>
+        <path d="M16 16C21 17 22 21 27 22" stroke="#1c7ed6"/>
+        <path d="M16 16C11 16 10 19 5 21" stroke="#2f9e44"/>
+      </g>
+      <circle cx="26" cy="7" r="2.6" fill="#e8590c"/>
+      <circle cx="27" cy="22" r="2.6" fill="#1c7ed6"/>
+      <circle cx="5" cy="21" r="2.6" fill="#2f9e44"/>
+      <circle cx="16" cy="16" r="5.2" fill="currentColor"/>
+    </svg>
+    <h1>思维导图</h1>
+  </div>
+  <span class="sep"></span>
+  <input id="mapTitle" placeholder="未命名导图" maxlength="80" autocomplete="off" title="导图标题">
+</div>
+<div id="corner">
+  <select id="lang"><option value="../">한국어</option><option value="../en/">English</option><option value="../es/">Español</option><option value="../pt/">Português</option><option value="../ja/">日本語</option><option value="../zh/" selected>中文</option><option value="../fr/">Français</option><option value="../de/">Deutsch</option><option value="../id/">Bahasa Indonesia</option><option value="../vi/">Tiếng Việt</option></select>
+  <button id="themeToggle" tabindex="-1" title="切换浅色和深色模式"></button>
+</div>
+<div id="help">Tab 子节点 · Enter 同级节点 · F2/Space 编辑 · Delete 删除 · 方向键移动 · Ctrl/⌘+Z 撤销 · 滚轮缩放 · 按住中键（或空白处）拖动平移画布 · 拖动节点调整位置 · 长按节点可挂到另一个节点上</div>
+<div id="tools" hidden>
+  <div class="row">
+    <button tabindex="-1" data-act="child">＋子节点</button>
+    <button tabindex="-1" data-act="sibling">＋同级</button>
+    <button tabindex="-1" data-act="dup">复制</button>
+    <button tabindex="-1" data-act="remove">删除</button>
+    <span class="sep"></span>
+    <button tabindex="-1" data-act="bg">填充</button>
+    <button tabindex="-1" data-act="fg">文字</button>
+    <button tabindex="-1" data-act="edge">线条</button>
+    <button tabindex="-1" data-act="shape">形状</button>
+    <button tabindex="-1" data-act="bold" title="加粗"><b>B</b></button>
+    <button tabindex="-1" data-act="italic" title="斜体"><i>I</i></button>
+    <button tabindex="-1" data-act="smaller" title="缩小文字">A−</button>
+    <button tabindex="-1" data-act="bigger" title="放大文字">A＋</button>
+    <span class="sep"></span>
+    <button tabindex="-1" data-act="note">备注</button>
+    <button tabindex="-1" data-act="link">链接</button>
+  </div>
+  <div id="swatches" hidden></div>
+</div>
+<div id="side">
+  <button tabindex="-1" data-act="zoomIn" title="放大">＋</button>
+  <button tabindex="-1" data-act="zoomReset" id="zoomLabel" title="恢复到 100%">100%</button>
+  <button tabindex="-1" data-act="zoomOut" title="缩小">−</button>
+  <span class="sep"></span>
+  <button tabindex="-1" data-act="fit" title="适应屏幕 — 显示整张导图"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+  <button tabindex="-1" data-act="minimap" title="显示/隐藏小地图" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg></button>
+  <button tabindex="-1" data-act="search" title="查找节点 (Ctrl/⌘+F)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg></button>
+  <button tabindex="-1" data-act="fullscreen" title="全屏"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg></button>
+  <button tabindex="-1" data-act="tour" title="重新查看使用引导">?</button>
+  <a href="guide/" tabindex="-1" title="介绍与用法" aria-label="思维导图介绍与使用方法">i</a>
+</div>
+<canvas id="minimap" width="360" height="240" hidden></canvas>
+<div id="tour" hidden></div>
+<div id="bar">
+  <button tabindex="-1" data-act="new">新建</button>
+  <button tabindex="-1" data-act="maps">我的导图</button>
+  <button tabindex="-1" data-act="save" title="保存 (Ctrl/⌘+S)">保存</button>
+  <button tabindex="-1" data-act="undo" title="撤销">↶</button>
+  <button tabindex="-1" data-act="redo" title="重做">↷</button>
+  <span class="sep"></span>
+  <button tabindex="-1" data-act="dyn" aria-pressed="true">自动大小</button>
+  <span class="label">布局</span>
+  <button tabindex="-1" data-act="layout0" title="向两侧展开">↔</button>
+  <button tabindex="-1" data-act="layout1" title="向右展开">→</button>
+  <button tabindex="-1" data-act="layout2" title="向左展开">←</button>
+  <button tabindex="-1" data-act="layout3" title="向下展开">↓</button>
+  <button tabindex="-1" data-act="layout4" title="向上展开">↑</button>
+  <button tabindex="-1" data-act="tidy" title="将手动移动过的节点恢复到自动布局位置" hidden>重置位置</button>
+  <span class="sep"></span>
+  <button tabindex="-1" data-act="import">导入</button>
+  <button tabindex="-1" data-act="export">导出</button>
+  <button tabindex="-1" data-act="share">分享</button>
+</div>
+<input id="picker" type="file" accept=".json,.md,.markdown,.txt" hidden>
+<dialog id="dlg"></dialog>
+<div id="toast"></div>
+<script>
+const PALETTE = ['#e8590c', '#1c7ed6', '#2f9e44', '#ae3ec9', '#f08c00', '#0c8599', '#e03131', '#5c7cfa'];
+const SWATCHES = ['#212529', '#868e96', '#ffffff', '#e03131', '#e8590c', '#f08c00', '#2f9e44', '#0c8599', '#1c7ed6', '#ae3ec9', '#ffe3e3', '#fff3bf', '#d3f9d8', '#d0ebff'];
+const HGAP = 56, VGAP = 14, SVGNS = 'http://www.w3.org/2000/svg';
+const HEX_COLOR = /^#[0-9a-f]{6}$/i;
+const EMPTY_MAP = JSON.stringify([1, 1, '主题']);
+const DEFAULT_TITLE = document.title;
+const STORE_KEY = 'mindmap.v1', THEME_KEY = 'mindmap.theme', TOUR_KEY = 'mindmap.toured', MINIMAP_KEY = 'mindmap.minimap';
+const TOUR_STEPS = [
+  ['先写主题', '中间的节点是整张导图的中心。输入主题后按 Enter。\n单击节点后再单击一次，即可随时修改。'],
+  ['延伸分支', '选中节点后，按 Tab 添加子节点，按 Enter 添加同级节点，并可直接输入文字。\n在手机上，点一下节点，使用工具栏中的 ＋子节点 和 ＋同级。'],
+  ['美化样式', '单击节点，上方会出现工具栏。可以更改填充、文字和线条颜色、形状和字号，还能添加备注和链接。'],
+  ['移动与重新挂接', '拖动节点即可移动。长按将其提起，再放到另一个节点上，就会成为该节点的子节点。\n滚动滚轮缩放，拖动空白处平移画布。'],
+  ['保存与分享', '修改内容会自动保存在此浏览器中。用“保存”为导图命名，在“我的导图”中重新打开。\n“分享”会生成链接（密码可选），“导出”会生成 PNG、PDF、JSON 或 Markdown 文件。'],
+  ['左下角工具', '缩放、适应屏幕、小地图、查找节点和全屏都在这里。\n随时可以点击 ? 按钮重新查看本引导。'],
+];
+const LAYOUT_COUNT = 5;
+const CROSS_GAP_VERTICAL = 24, LIFT_DELAY = 450, EXPORT_PADDING = 40, EXPORT_MAX_PIXELS = 8000;
+const GRID = 120, SWAY = 3, EASE = 0.16, PUSH_REACH = 150, PUSH_FORCE = 36;
+const KEY_ITERATIONS = 600000;
+const vp = document.getElementById('vp');
+const world = document.getElementById('world');
+const edges = document.getElementById('edges');
+const tools = document.getElementById('tools');
+const swatches = document.getElementById('swatches');
+const bar = document.getElementById('bar');
+const dlg = document.getElementById('dlg');
+const picker = document.getElementById('picker');
+const titleInput = document.getElementById('mapTitle');
+const themeToggle = document.getElementById('themeToggle');
+const langSelect = document.getElementById('lang');
+const side = document.getElementById('side');
+const zoomLabel = document.getElementById('zoomLabel');
+const tourEl = document.getElementById('tour');
+const mini = document.getElementById('minimap');
+const miniContext = mini.getContext('2d');
+const toastEl = document.getElementById('toast');
+const view = { x: 0, y: 0, k: 1 };
+
+let root, selected, all = [];
+let editing = null, editOrig = '', cancelEdit = false;
+let dragging = null, dragGroup = new Set(), lifted = false, liftOrigin, dropTarget = null;
+let layout = 0, mapTitle = '';
+let dark = readDark(), inkColor = '#212529';
+let minimapOn = readFlag(MINIMAP_KEY), miniScale = null, lastQuery = '';
+let dyn = true, toolsOpen = false, swatchKey = null, seq = 0;
+let undoStack = [], undoIndex = 0;
+let store = { last: null, maps: {} }, currentId;
+let toastTimer;
+
+function h(tag, props, ...kids) {
+  const el = Object.assign(document.createElement(tag), props);
+  el.append(...kids);
+  return el;
+}
+
+function readDark() {
+  try {
+    const saved = localStorage.getItem(THEME_KEY);
+    if (saved) return saved === 'dark';
+  } catch {}
+  return matchMedia('(prefers-color-scheme: dark)').matches;
+}
+
+function readFlag(key) {
+  try {
+    return localStorage.getItem(key) === '1';
+  } catch {
+    return false;
+  }
+}
+
+function writeFlag(key, on) {
+  try { localStorage.setItem(key, on ? '1' : '0'); } catch {}
+}
+
+function applyTheme() {
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  inkColor = getComputedStyle(document.documentElement).getPropertyValue('--ink').trim();
+  themeToggle.textContent = dark ? '☀ 浅色' : '☾ 深色';
+}
+
+function safeUrl(s) {
+  try {
+    const url = new URL(s);
+    return /^https?:$/.test(url.protocol) ? url.href : null;
+  } catch {
+    return null;
+  }
+}
+
+function cleanAttrs(raw) {
+  const a = {};
+  if (HEX_COLOR.test(raw.b)) a.b = raw.b;
+  if (HEX_COLOR.test(raw.c)) a.c = raw.c;
+  if (HEX_COLOR.test(raw.e)) a.e = raw.e;
+  if ([1, 2, 3].includes(raw.s)) a.s = raw.s;
+  if (raw.w === 0 || raw.w === 1) a.w = raw.w;
+  if (raw.i === 1) a.i = 1;
+  if (Number.isInteger(raw.z) && raw.z && Math.abs(raw.z) <= 6) a.z = raw.z;
+  if (typeof raw.n === 'string' && raw.n) a.n = raw.n;
+  const link = typeof raw.l === 'string' && safeUrl(raw.l);
+  if (link) a.l = link;
+  const offset = Array.isArray(raw.o) && raw.o.length === 2 && raw.o.every(v => Number.isFinite(v) && Math.abs(v) < 1e5) && raw.o.map(Math.round);
+  if (offset && (offset[0] || offset[1])) a.o = offset;
+  return a;
+}
+
+function makeNode(text, parent) {
+  return { id: ++seq, text, parent, children: [], a: {}, el: null, phase: Math.random() * 6.28, speed: 0.6 + Math.random() * 0.6 };
+}
+
+function ser(n) {
+  const a = cleanAttrs(n.a);
+  const hasAttrs = Object.keys(a).length > 0;
+  if (!hasAttrs && !n.children.length) return n.text;
+  return [n.text, ...(hasAttrs ? [a] : []), ...n.children.map(ser)];
+}
+
+function deser(v, parent, depth) {
+  if (depth > 500) throw new Error('too deep');
+  if (typeof v === 'string') return makeNode(v, parent);
+  if (!Array.isArray(v) || typeof v[0] !== 'string') throw new Error('bad node');
+  const n = makeNode(v[0], parent);
+  const rest = v.slice(1);
+  if (rest[0] && typeof rest[0] === 'object' && !Array.isArray(rest[0])) n.a = cleanAttrs(rest.shift());
+  n.children = rest.map(c => deser(c, n, depth + 1));
+  return n;
+}
+
+function snapshot() {
+  return JSON.stringify([1, dyn ? 1 : 0, ser(root), ...(layout || mapTitle ? [layout] : []), ...(mapTitle ? [mapTitle] : [])]);
+}
+
+function restore(s) {
+  const data = JSON.parse(s);
+  if (!Array.isArray(data) || data[0] !== 1) throw new Error('bad version');
+  const tree = deser(data[2], null, 0);
+  editing = null;
+  world.querySelectorAll('.node').forEach(el => el.remove());
+  edges.replaceChildren();
+  root = tree;
+  dyn = !!data[1];
+  layout = [1, 2, 3, 4].includes(data[3]) ? data[3] : 0;
+  mapTitle = typeof data[4] === 'string' ? data[4].slice(0, 80) : '';
+  selected = root;
+  toolsOpen = false;
+  closeSwatches();
+  render();
+}
+
+async function pipe(bytes, stream) {
+  return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer());
+}
+
+function toBase64Url(bytes) {
+  let s = '';
+  for (const b of bytes) s += String.fromCharCode(b);
+  return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+
+function fromBase64Url(s) {
+  return Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+}
+
+async function pack(s) {
+  const raw = new TextEncoder().encode(s);
+  if (!window.CompressionStream) return { tag: 'u', bytes: raw };
+  return { tag: 'c', bytes: await pipe(raw, new CompressionStream('deflate-raw')) };
+}
+
+async function unpack(tag, bytes) {
+  return new TextDecoder().decode(tag === 'c' ? await pipe(bytes, new DecompressionStream('deflate-raw')) : bytes);
+}
+
+async function deriveKey(password, salt) {
+  const material = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: KEY_ITERATIONS, hash: 'SHA-256' }, material, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+}
+
+async function makeLink(s, password) {
+  const { tag, bytes } = await pack(s);
+  if (!password) return tag + toBase64Url(bytes);
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const plain = new Uint8Array(bytes.length + 1);
+  plain[0] = tag.charCodeAt(0);
+  plain.set(bytes, 1);
+  const sealed = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, await deriveKey(password, salt), plain));
+  const out = new Uint8Array(28 + sealed.length);
+  out.set(salt);
+  out.set(iv, 16);
+  out.set(sealed, 28);
+  return 'e' + toBase64Url(out);
+}
+
+async function readLink(hash) {
+  try {
+    const tag = hash[0], bytes = fromBase64Url(hash.slice(1));
+    if (tag !== 'e') return await unpack(tag, bytes);
+    let hint = '此导图受密码保护。';
+    for (;;) {
+      const password = await ask({ title: '输入密码', hint, type: 'password', okText: '打开' });
+      if (password === null) return null;
+      try {
+        const key = await deriveKey(password, bytes.slice(0, 16));
+        const plain = new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes.slice(16, 28) }, key, bytes.slice(28)));
+        return await unpack(String.fromCharCode(plain[0]), plain.slice(1));
+      } catch {
+        hint = '密码错误，请重新输入。';
+      }
+    }
+  } catch {
+    toast('无法读取此链接');
+    return null;
+  }
+}
+
+function loadStore() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORE_KEY));
+    if (saved && saved.maps && typeof saved.maps === 'object') store = saved;
+  } catch {}
+}
+
+function persist() {
+  try {
+    localStorage.setItem(STORE_KEY, JSON.stringify(store));
+  } catch {
+    toast('无法保存到浏览器存储空间');
+  }
+}
+
+function markSaved() {
+  store.maps[currentId].s = store.maps[currentId].d;
+  persist();
+}
+
+function hasUnsavedChanges() {
+  return snapshot() !== (store.maps[currentId]?.s ?? EMPTY_MAP);
+}
+
+function discardUnsaved() {
+  const entry = store.maps[currentId];
+  if (!entry) return;
+  if (entry.s) entry.d = entry.s;
+  else delete store.maps[currentId];
+  persist();
+}
+
+function saveCurrent() {
+  store.maps[currentId] = { ...store.maps[currentId], d: snapshot(), t: Date.now() };
+  store.last = currentId;
+  persist();
+}
+
+function newId() {
+  return Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+}
+
+function titleOf(data) {
+  try {
+    const parsed = JSON.parse(data), tree = parsed[2];
+    return parsed[4] || (typeof tree === 'string' ? tree : tree[0]) || '无标题';
+  } catch {
+    return '无标题';
+  }
+}
+
+function openMap(id) {
+  const saved = store.maps[id];
+  currentId = saved ? id : newId();
+  let fresh = !saved;
+  try {
+    restore(saved ? saved.d : EMPTY_MAP);
+  } catch {
+    currentId = newId();
+    fresh = true;
+    restore(EMPTY_MAP);
+  }
+  undoStack = [snapshot()];
+  undoIndex = 0;
+  if (!fresh) {
+    store.last = currentId;
+    persist();
+  }
+  fit();
+  if (fresh) startEdit(root);
+}
+
+function openShared(data) {
+  try {
+    restore(data);
+  } catch {
+    toast('无法读取此链接');
+    return false;
+  }
+  const normalized = snapshot();
+  const existing = Object.keys(store.maps).find(id => store.maps[id].d === normalized);
+  currentId = existing ?? newId();
+  undoStack = [normalized];
+  undoIndex = 0;
+  saveCurrent();
+  markSaved();
+  fit();
+  toast(existing ? '已打开你保存过的导图' : '导图已打开并保存到此浏览器');
+  return true;
+}
+
+function commit() {
+  const s = snapshot();
+  if (s === undoStack[undoIndex]) return;
+  undoStack.length = undoIndex + 1;
+  undoStack.push(s);
+  undoIndex++;
+  saveCurrent();
+}
+
+function undo(step) {
+  const s = undoStack[undoIndex + step];
+  if (!s) return;
+  undoIndex += step;
+  restore(s);
+  saveCurrent();
+}
+
+function toast(message) {
+  toastEl.textContent = message;
+  toastEl.classList.add('on');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toastEl.classList.remove('on'), 2200);
+}
+
+function ask({ title, hint, value = '', multiline = false, type = 'text', placeholder = '', okText = '确定' }) {
+  return new Promise(resolve => {
+    const field = h(multiline ? 'textarea' : 'input', { value, placeholder });
+    if (!multiline) {
+      field.type = type;
+      field.autocomplete = type === 'password' ? 'new-password' : 'off';
+    }
+    dlg.replaceChildren(h('form', { method: 'dialog' },
+      h('h3', { textContent: title }),
+      ...(hint ? [h('p', { textContent: hint })] : []),
+      field,
+      h('div', { className: 'btns' },
+        h('button', { value: 'ok', className: 'primary', textContent: okText }),
+        h('button', { value: '', textContent: '取消' }))));
+    dlg.returnValue = '';
+    dlg.onclose = () => resolve(dlg.returnValue === 'ok' ? field.value : null);
+    if (!dlg.open) dlg.showModal();
+    field.focus();
+    field.select();
+  });
+}
+
+function showLink(url) {
+  const field = h('input', { value: url, readOnly: true });
+  const copy = h('button', { type: 'button', className: 'primary', textContent: '复制' });
+  copy.onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(url);
+    } catch {
+      field.select();
+      document.execCommand('copy');
+    }
+    dlg.close();
+    toast('分享链接已复制');
+  };
+  dlg.replaceChildren(h('form', { method: 'dialog' },
+    h('h3', { textContent: '分享链接' }),
+    h('p', { textContent: '收到此链接的人无需登录即可打开导图。对方的修改不会影响你的导图。' }),
+    field,
+    h('div', { className: 'btns' }, copy, h('button', { value: '', textContent: '关闭' }))));
+  dlg.onclose = null;
+  if (!dlg.open) dlg.showModal();
+  field.select();
+}
+
+async function share() {
+  const password = await ask({
+    title: '链接分享',
+    hint: '设置密码后，只有知道密码的人才能打开导图。留空则凭链接即可打开。',
+    type: 'password',
+    placeholder: '密码（可选）',
+    okText: '生成链接',
+  });
+  if (password === null) return;
+  try {
+    showLink(location.href.split('#')[0] + '#' + await makeLink(snapshot(), password));
+  } catch {
+    toast('无法生成链接');
+  }
+}
+
+function choose(title, options, current) {
+  return new Promise(resolve => {
+    let picked = null;
+    const list = h('div', { className: 'maps' });
+    options.forEach((label, index) => {
+      const option = h('button', { type: 'button', className: index === current ? 'open current' : 'open', textContent: label });
+      option.onclick = () => { picked = index; dlg.close(); };
+      list.append(option);
+    });
+    dlg.replaceChildren(h('form', { method: 'dialog' },
+      h('h3', { textContent: title }),
+      list,
+      h('div', { className: 'btns' }, h('button', { value: '', textContent: '关闭' }))));
+    dlg.onclose = () => resolve(picked);
+    if (!dlg.open) dlg.showModal();
+  });
+}
+
+function showMaps() {
+  const list = h('div', { className: 'maps' });
+  const entries = Object.entries(store.maps).sort((a, b) => b[1].t - a[1].t);
+  for (const [id, map] of entries) {
+    const open = h('button', { type: 'button', className: id === currentId ? 'open current' : 'open' },
+      h('b', { textContent: titleOf(map.d) }),
+      h('small', { textContent: new Date(map.t).toLocaleString('zh-CN') }));
+    open.onclick = () => { dlg.close(); openMap(id); };
+    const remove = h('button', { type: 'button', textContent: '删除' });
+    remove.onclick = () => {
+      if (!confirm(`要删除'${titleOf(map.d)}'吗？此操作无法撤销。`)) return;
+      delete store.maps[id];
+      persist();
+      if (id === currentId) openMap(Object.keys(store.maps)[0]);
+      showMaps();
+    };
+    list.append(h('div', { className: 'item' }, open, remove));
+  }
+  const create = h('button', { type: 'button', className: 'primary', textContent: '＋ 新导图' });
+  create.onclick = () => { dlg.close(); newMap(); };
+  dlg.replaceChildren(h('form', { method: 'dialog' },
+    h('h3', { textContent: '我的导图' }),
+    h('p', { textContent: entries.length ? '这些导图自动保存在此浏览器中。清除浏览器数据会一并删除，需要保留的导图请导出为文件备份。' : '还没有保存的导图。输入一个节点后会自动保存。' }),
+    list,
+    h('div', { className: 'btns' }, create, h('button', { value: '', textContent: '关闭' }))));
+  dlg.onclose = null;
+  if (!dlg.open) dlg.showModal();
+}
+
+function createElement(n) {
+  n.textEl = h('span', { className: 'text', textContent: n.text });
+  n.noteEl = h('span', { className: 'badge', textContent: '≡' });
+  n.linkEl = h('a', { className: 'badge', textContent: '↗', target: '_blank', rel: 'noopener noreferrer', draggable: false });
+  n.el = h('div', { className: 'node' }, n.textEl, n.noteEl, n.linkEl);
+  n.el._node = n;
+  n.el.addEventListener('mousedown', e => { if (editing === n && !n.textEl.contains(e.target)) e.preventDefault(); });
+  n.textEl.addEventListener('input', () => { render(); ensureVisible(n); });
+  n.textEl.addEventListener('blur', () => { if (editing === n) finishEdit(); });
+  n.noteEl.addEventListener('click', () => { select(n); editNote(n); });
+  world.append(n.el);
+  if (n.parent) {
+    n.edge = document.createElementNS(SVGNS, 'path');
+    edges.append(n.edge);
+  }
+}
+
+function readableOn(hex) {
+  const [r, g, b] = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16));
+  return r * 0.299 + g * 0.587 + b * 0.114 > 150 ? '#212529' : '#ffffff';
+}
+
+function fontSize(n) {
+  const base = n.depth === 0 ? 22 : n.depth === 1 ? 17 : 16;
+  return base * (dyn ? 1 + 0.1 * Math.min(n.children.length, 12) : 1) * 1.12 ** (n.a.z || 0);
+}
+
+function applyStyle(n) {
+  const a = n.a, style = n.el.style;
+  n.el.dataset.depth = Math.min(n.depth, 2);
+  n.el.dataset.shape = a.s || 0;
+  n.el.classList.toggle('selected', n === selected);
+  style.setProperty('--c', n.color);
+  style.fontSize = fontSize(n) + 'px';
+  style.background = a.b || '';
+  style.borderColor = a.b || '';
+  style.color = a.c || (a.b ? readableOn(a.b) : '');
+  style.fontWeight = a.w === undefined ? '' : a.w ? 700 : 400;
+  style.fontStyle = a.i ? 'italic' : '';
+  n.noteEl.hidden = !a.n;
+  n.noteEl.title = a.n || '';
+  n.linkEl.hidden = !a.l;
+  if (a.l) n.linkEl.href = a.l;
+  n.edge?.setAttribute('stroke', n.line || n.color);
+}
+
+function isVertical() {
+  return layout >= 3;
+}
+
+function childDir(index) {
+  if (layout === 0) return index % 2 ? -1 : 1;
+  return layout === 2 || layout === 4 ? -1 : 1;
+}
+
+function mainSize(n) {
+  return isVertical() ? n.h : n.w;
+}
+
+function crossSize(n) {
+  return isVertical() ? n.w : n.h;
+}
+
+function crossGap() {
+  return isVertical() ? CROSS_GAP_VERTICAL : VGAP;
+}
+
+function span(n) {
+  n.kidsSpan = n.children.reduce((sum, c) => sum + span(c), 0) + crossGap() * Math.max(0, n.children.length - 1);
+  n.span = Math.max(crossSize(n), n.kidsSpan);
+  return n.span;
+}
+
+function placeStack(nodes, main, dir, crossCenter) {
+  const total = nodes.reduce((sum, c) => sum + c.span, 0) + crossGap() * Math.max(0, nodes.length - 1);
+  let cross = crossCenter - total / 2;
+  for (const c of nodes) {
+    place(c, main, cross + c.span / 2, dir);
+    cross += c.span + crossGap();
+  }
+}
+
+function place(n, main, crossCenter, dir) {
+  const mainStart = dir > 0 ? main : main - mainSize(n), crossStart = crossCenter - crossSize(n) / 2;
+  n.x = isVertical() ? crossStart : mainStart;
+  n.y = isVertical() ? mainStart : crossStart;
+  placeStack(n.children, dir > 0 ? main + mainSize(n) + HGAP : main - mainSize(n) - HGAP, dir, crossCenter);
+}
+
+function edgePath(n, parentX, parentY, x, y) {
+  const p = n.parent;
+  if (isVertical()) {
+    const x1 = parentX + p.w / 2, y1 = n.dir > 0 ? parentY + p.h : parentY;
+    const x2 = x + n.w / 2, y2 = n.dir > 0 ? y : y + n.h;
+    const mid = (y1 + y2) / 2;
+    return `M${x1} ${y1}C${x1} ${mid} ${x2} ${mid} ${x2} ${y2}`;
+  }
+  const x1 = n.dir > 0 ? parentX + p.w : parentX, y1 = parentY + p.h / 2;
+  const x2 = n.dir > 0 ? x : x + n.w, y2 = y + n.h / 2;
+  const mid = (x1 + x2) / 2;
+  return `M${x1} ${y1}C${mid} ${y1} ${mid} ${y2} ${x2} ${y2}`;
+}
+
+function draw(time) {
+  const t = time / 1000;
+  for (const n of all) {
+    const p = n.parent;
+    let targetX = p ? p.cx + n.x - p.x : n.x, targetY = p ? p.cy + n.y - p.y : n.y;
+    if (dragging && !lifted && !dragGroup.has(n)) {
+      const dx = n.cx + n.w / 2 - dragging.cx - dragging.w / 2, dy = n.cy + n.h / 2 - dragging.cy - dragging.h / 2;
+      const distance = Math.hypot(dx, dy) || 1;
+      const push = Math.max(0, 1 - distance / PUSH_REACH) * PUSH_FORCE;
+      targetX += dx / distance * push;
+      targetY += dy / distance * push;
+    }
+    const ease = n === dragging ? 1 : EASE;
+    n.cx += ((n === dragging ? n.x : targetX) - n.cx) * ease;
+    n.cy += ((n === dragging ? n.y : targetY) - n.cy) * ease;
+    const sway = n === editing || n === dragging ? 0 : SWAY;
+    n.rx = n.cx + Math.sin(t * n.speed + n.phase) * sway;
+    n.ry = n.cy + Math.cos(t * n.speed * 0.8 + n.phase) * sway;
+    n.el.style.transform = `translate(${n.rx}px,${n.ry}px)` + (lifted && n === dragging ? ' scale(1.08)' : '');
+  }
+  for (const n of all) {
+    if (n.parent) n.edge.setAttribute('d', edgePath(n, n.parent.rx, n.parent.ry, n.rx, n.ry));
+  }
+  if (minimapOn) drawMinimap();
+}
+
+function drawMinimap() {
+  const { w, h: height } = viewportSize();
+  const viewX = -view.x / view.k, viewY = -view.y / view.k, viewW = w / view.k, viewH = height / view.k;
+  const minX = Math.min(viewX, ...all.map(n => n.cx)), minY = Math.min(viewY, ...all.map(n => n.cy));
+  const maxX = Math.max(viewX + viewW, ...all.map(n => n.cx + n.w)), maxY = Math.max(viewY + viewH, ...all.map(n => n.cy + n.h));
+  const scale = Math.min(mini.width / (maxX - minX), mini.height / (maxY - minY)) * 0.92;
+  const originX = (mini.width - (maxX - minX) * scale) / 2 - minX * scale, originY = (mini.height - (maxY - minY) * scale) / 2 - minY * scale;
+  miniContext.clearRect(0, 0, mini.width, mini.height);
+  for (const n of all) {
+    miniContext.fillStyle = n.parent ? n.line || n.color : inkColor;
+    miniContext.fillRect(originX + n.cx * scale, originY + n.cy * scale, Math.max(3, n.w * scale), Math.max(3, n.h * scale));
+  }
+  miniContext.strokeStyle = '#4dabf7';
+  miniContext.lineWidth = 3;
+  miniContext.strokeRect(originX + viewX * scale, originY + viewY * scale, viewW * scale, viewH * scale);
+  miniScale = { scale, originX, originY };
+}
+
+function panFromMinimap(e) {
+  if (!miniScale) return;
+  const box = mini.getBoundingClientRect(), { w, h: height } = viewportSize();
+  const worldX = ((e.clientX - box.left) * mini.width / box.width - miniScale.originX) / miniScale.scale;
+  const worldY = ((e.clientY - box.top) * mini.height / box.height - miniScale.originY) / miniScale.scale;
+  view.x = w / 2 - worldX * view.k;
+  view.y = height / 2 - worldY * view.k;
+  applyView();
+}
+
+function applyMinimap() {
+  mini.hidden = !minimapOn;
+  side.querySelector('[data-act="minimap"]').setAttribute('aria-pressed', minimapOn);
+}
+
+function showTour(step) {
+  if (step < 0 || step >= TOUR_STEPS.length) {
+    tourEl.hidden = true;
+    writeFlag(TOUR_KEY, true);
+    return;
+  }
+  const [heading, body] = TOUR_STEPS[step], last = step === TOUR_STEPS.length - 1;
+  const skip = h('button', { type: 'button', tabIndex: -1, textContent: '跳过' });
+  skip.onclick = () => showTour(-1);
+  const next = h('button', { type: 'button', tabIndex: -1, className: 'primary', textContent: last ? '开始使用' : '下一步' });
+  next.onclick = () => showTour(last ? -1 : step + 1);
+  tourEl.replaceChildren(
+    h('div', { className: 'dots' }, ...TOUR_STEPS.map((_, index) => h('i', { className: index === step ? 'on' : '' }))),
+    h('h3', { textContent: heading }),
+    h('p', { textContent: body }),
+    h('div', { className: 'btns' }, ...(last ? [next] : [skip, next])));
+  tourEl.hidden = false;
+}
+
+function loop(time) {
+  if (root) draw(time);
+  requestAnimationFrame(loop);
+}
+
+function render() {
+  all = [];
+  (function walk(n, depth, dir, color, line) {
+    n.depth = depth;
+    n.dir = dir;
+    n.color = color;
+    n.line = line;
+    if (!n.el) createElement(n);
+    applyStyle(n);
+    all.push(n);
+    n.children.forEach((c, i) => walk(c, depth + 1, depth ? dir : childDir(i), depth ? color : PALETTE[i % PALETTE.length], c.a.e || line));
+  })(root, 0, 1, '#212529', root.a.e || null);
+
+  const live = new Set(all.map(n => n.el));
+  for (const el of world.querySelectorAll('.node')) {
+    if (live.has(el)) continue;
+    el._node.edge?.remove();
+    el.remove();
+  }
+
+  for (const n of all) {
+    n.w = n.el.offsetWidth;
+    n.h = n.el.offsetHeight;
+  }
+  root.children.forEach(span);
+  root.x = -root.w / 2;
+  root.y = -root.h / 2;
+  placeStack(root.children.filter(c => c.dir > 0), mainSize(root) / 2 + HGAP, 1, 0);
+  placeStack(root.children.filter(c => c.dir < 0), -mainSize(root) / 2 - HGAP, -1, 0);
+
+  for (const n of all) {
+    const offset = n.a.o || [0, 0];
+    n.offsetX = (n.parent?.offsetX || 0) + offset[0];
+    n.offsetY = (n.parent?.offsetY || 0) + offset[1];
+    n.x += n.offsetX;
+    n.y += n.offsetY;
+  }
+
+  for (const n of all) {
+    if (n.cx !== undefined) continue;
+    n.cx = n.parent?.cx ?? n.x;
+    n.cy = n.parent?.cy ?? n.y;
+  }
+  draw(performance.now());
+  placeTools();
+  bar.querySelector('[data-act="dyn"]').setAttribute('aria-pressed', dyn);
+  for (let index = 0; index < LAYOUT_COUNT; index++) bar.querySelector(`[data-act="layout${index}"]`).setAttribute('aria-pressed', index === layout);
+  bar.querySelector('[data-act="tidy"]').hidden = !all.some(n => n.a.o);
+  if (document.activeElement !== titleInput) titleInput.value = mapTitle;
+  titleInput.placeholder = root.text;
+  const named = mapTitle || (root.text === '主题' && !root.children.length ? '' : root.text);
+  document.title = named ? named + ' · 思维导图' : DEFAULT_TITLE;
+}
+
+function viewportSize() {
+  return { w: innerWidth, h: window.visualViewport?.height ?? innerHeight };
+}
+
+function placeTools() {
+  tools.hidden = !toolsOpen || !!editing || !selected;
+  if (tools.hidden) return;
+  const { w, h: height } = viewportSize();
+  const n = selected;
+  const top = view.y + n.y * view.k, bottom = top + n.h * view.k;
+  const center = view.x + (n.x + n.w / 2) * view.k;
+  const x = Math.max(8, Math.min(w - tools.offsetWidth - 8, center - tools.offsetWidth / 2));
+  let y = top - tools.offsetHeight - 14;
+  if (y < 8) y = Math.min(bottom + 14, height - tools.offsetHeight - 8);
+  tools.style.transform = `translate(${x}px,${y}px)`;
+}
+
+function applyView() {
+  world.style.transform = `translate(${view.x}px,${view.y}px) scale(${view.k})`;
+  zoomLabel.textContent = Math.round(view.k * 100) + '%';
+  vp.style.setProperty('--g', GRID * view.k + 'px');
+  vp.style.setProperty('--gx', view.x + 'px');
+  vp.style.setProperty('--gy', view.y + 'px');
+  placeTools();
+}
+
+function zoomAt(px, py, factor) {
+  const k = Math.min(3, Math.max(0.15, view.k * factor));
+  view.x = px - (px - view.x) * k / view.k;
+  view.y = py - (py - view.y) * k / view.k;
+  view.k = k;
+  applyView();
+}
+
+function ensureVisible(n) {
+  const { w, h: height } = viewportSize();
+  const margin = 24, topMargin = 70, bottomEdge = height - 90;
+  const left = view.x + n.x * view.k, top = view.y + n.y * view.k;
+  const right = left + n.w * view.k, low = top + n.h * view.k;
+  if (left < margin) view.x += margin - left;
+  else if (right > w - margin) view.x -= right - (w - margin);
+  if (top < topMargin) view.y += topMargin - top;
+  else if (low > bottomEdge) view.y -= low - bottomEdge;
+  applyView();
+}
+
+function fit() {
+  const { w, h: height } = viewportSize();
+  const minX = Math.min(...all.map(n => n.x)), maxX = Math.max(...all.map(n => n.x + n.w));
+  const minY = Math.min(...all.map(n => n.y)), maxY = Math.max(...all.map(n => n.y + n.h));
+  view.k = Math.min(1, Math.max(0.15, Math.min((w - 48) / (maxX - minX), (height - 200) / (maxY - minY))));
+  view.x = w / 2 - (minX + maxX) / 2 * view.k;
+  view.y = (height - 50) / 2 - (minY + maxY) / 2 * view.k;
+  applyView();
+}
+
+function zoomCenter(factor) {
+  const { w, h: height } = viewportSize();
+  zoomAt(w / 2, height / 2, factor);
+}
+
+function centerOn(n) {
+  const { w, h: height } = viewportSize();
+  view.x = w / 2 - (n.x + n.w / 2) * view.k;
+  view.y = height / 2 - (n.y + n.h / 2) * view.k;
+  applyView();
+}
+
+async function findNode() {
+  const typed = await ask({ title: '查找节点', hint: '跳转到包含所输入文字的节点（含备注）。再次查找相同文字会跳到下一个节点。', value: lastQuery, okText: '查找' });
+  if (typed === null || !typed.trim()) return;
+  lastQuery = typed.trim();
+  const query = lastQuery.toLowerCase();
+  const matches = all.filter(n => n.text.toLowerCase().includes(query) || (n.a.n || '').toLowerCase().includes(query));
+  if (!matches.length) return toast(`没有包含'${lastQuery}'的节点`);
+  const target = matches[(matches.indexOf(selected) + 1) % matches.length];
+  select(target);
+  centerOn(target);
+  toast(`第 ${matches.indexOf(target) + 1} 个，共 ${matches.length} 个`);
+}
+
+function toggleFullscreen() {
+  if (document.fullscreenElement) document.exitFullscreen();
+  else document.documentElement.requestFullscreen();
+}
+
+function closeSwatches() {
+  swatchKey = null;
+  swatches.hidden = true;
+}
+
+function toggleSwatches(key) {
+  swatchKey = swatchKey === key ? null : key;
+  swatches.hidden = !swatchKey;
+  placeTools();
+}
+
+function select(n) {
+  selected = n;
+  closeSwatches();
+  render();
+  ensureVisible(n);
+}
+
+function setAttr(n, key, value) {
+  if (value === null) delete n.a[key];
+  else n.a[key] = value;
+  render();
+  commit();
+}
+
+function startEdit(n) {
+  editing = n;
+  toolsOpen = false;
+  editOrig = n.text;
+  cancelEdit = false;
+  try { n.textEl.contentEditable = 'plaintext-only'; } catch { n.textEl.contentEditable = 'true'; }
+  n.el.classList.add('editing');
+  n.textEl.focus({ preventScroll: true });
+  getSelection().selectAllChildren(n.textEl);
+  ensureVisible(n);
+}
+
+function finishEdit() {
+  const n = editing;
+  editing = null;
+  n.textEl.contentEditable = 'false';
+  n.el.classList.remove('editing');
+  getSelection().removeAllRanges();
+  const text = cancelEdit ? editOrig : n.textEl.innerText.trim();
+  if (!text && n.parent) {
+    n.parent.children.splice(n.parent.children.indexOf(n), 1);
+    selected = n.parent;
+  } else {
+    n.text = text || '主题';
+    n.textEl.textContent = n.text;
+  }
+  render();
+  commit();
+}
+
+function insertBeside(n, created) {
+  const siblings = n.parent.children;
+  if (n.depth === 1) siblings.push(created);
+  else siblings.splice(siblings.indexOf(n) + 1, 0, created);
+  selected = created;
+  render();
+}
+
+function addChild(parent) {
+  const n = makeNode('', parent);
+  parent.children.push(n);
+  selected = n;
+  render();
+  startEdit(n);
+}
+
+function addSibling(n) {
+  if (!n.parent) return addChild(n);
+  const created = makeNode('', n.parent);
+  insertBeside(n, created);
+  startEdit(created);
+}
+
+function duplicate(n) {
+  if (!n.parent) return toast('中心主题无法复制');
+  insertBeside(n, deser(ser(n), n.parent, 0));
+  ensureVisible(selected);
+  commit();
+}
+
+function removeNode(n) {
+  if (!n.parent) return;
+  const siblings = n.parent.children;
+  const index = siblings.indexOf(n);
+  siblings.splice(index, 1);
+  select(n.depth > 1 && (siblings[index] ?? siblings[index - 1]) || n.parent);
+  commit();
+}
+
+function subtree(n, into = new Set()) {
+  into.add(n);
+  n.children.forEach(c => subtree(c, into));
+  return into;
+}
+
+function beginNodeDrag(n) {
+  if (editing) editing.textEl.blur();
+  dragging = n;
+  dragGroup = subtree(n);
+  selected = n;
+  toolsOpen = false;
+  closeSwatches();
+}
+
+function lift(n) {
+  if (!drag || drag.moved || drag.mover !== n) return;
+  drag.moved = true;
+  beginNodeDrag(n);
+  lifted = true;
+  liftOrigin = n.a.o;
+  n.el.classList.add('lifted');
+  n.edge.classList.add('cut');
+  vp.classList.add('grabbing');
+  navigator.vibrate?.(15);
+  render();
+}
+
+function updateDropTarget(clientX, clientY) {
+  const x = (clientX - view.x) / view.k, y = (clientY - view.y) / view.k;
+  const hit = all.findLast(n => !dragGroup.has(n) && x >= n.cx && x <= n.cx + n.w && y >= n.cy && y <= n.cy + n.h) ?? null;
+  if (hit === dropTarget) return;
+  dropTarget?.el.classList.remove('drop');
+  hit?.el.classList.add('drop');
+  dropTarget = hit;
+}
+
+function endNodeDrag() {
+  const n = dragging;
+  dragging = null;
+  if (lifted) {
+    lifted = false;
+    n.el.classList.remove('lifted');
+    n.edge.classList.remove('cut');
+    if (dropTarget) {
+      dropTarget.el.classList.remove('drop');
+      n.parent.children.splice(n.parent.children.indexOf(n), 1);
+      dropTarget.children.push(n);
+      n.parent = dropTarget;
+      delete n.a.o;
+      dropTarget = null;
+    } else if (liftOrigin) {
+      n.a.o = liftOrigin;
+    } else {
+      delete n.a.o;
+    }
+  } else if (n.a.o) {
+    n.a.o = n.a.o.map(Math.round);
+  }
+  render();
+  commit();
+}
+
+function fileName(extension) {
+  return (mapTitle || root.text).replace(/[\\/:*?"<>|\s]+/g, '_').slice(0, 40) + '.' + extension;
+}
+
+function download(blob, extension) {
+  const link = h('a', { href: URL.createObjectURL(blob), download: fileName(extension) });
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+}
+
+function escapeXml(s) {
+  return s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+}
+
+function textLines(n) {
+  const textNode = n.textEl.firstChild, lines = [];
+  if (!textNode) return lines;
+  const box = n.el.getBoundingClientRect(), range = document.createRange();
+  let index = 0;
+  for (const ch of n.text) {
+    range.setStart(textNode, index);
+    range.setEnd(textNode, index += ch.length);
+    const rect = range.getClientRects()[0];
+    if (!rect || ch === '\n') continue;
+    const top = (rect.top - box.top) / view.k, height = rect.height / view.k;
+    const line = lines.at(-1);
+    if (line && Math.abs(top - line.top) < height / 2) line.text += ch;
+    else lines.push({ top, height, left: (rect.left - box.left) / view.k, text: ch });
+  }
+  return lines;
+}
+
+function buildSvg() {
+  const minX = Math.min(...all.map(n => n.x)) - EXPORT_PADDING, minY = Math.min(...all.map(n => n.y)) - EXPORT_PADDING;
+  const width = Math.max(...all.map(n => n.x + n.w)) + EXPORT_PADDING - minX, height = Math.max(...all.map(n => n.y + n.h)) + EXPORT_PADDING - minY;
+  const parts = [
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="${minX} ${minY} ${width} ${height}">`,
+    `<rect x="${minX}" y="${minY}" width="${width}" height="${height}" fill="${getComputedStyle(document.documentElement).getPropertyValue('--bg').trim()}"/>`,
+  ];
+  for (const n of all) {
+    if (n.parent) parts.push(`<path d="${edgePath(n, n.parent.x, n.parent.y, n.x, n.y)}" fill="none" stroke="${n.line || n.color}" stroke-width="2" stroke-linecap="round"/>`);
+  }
+  for (const n of all) {
+    const style = getComputedStyle(n.el);
+    const corner = style.borderTopLeftRadius;
+    const radiusX = corner.endsWith('%') ? n.w / 2 : Math.min(parseFloat(corner), n.h / 2);
+    const radiusY = corner.endsWith('%') ? n.h / 2 : radiusX;
+    parts.push(`<rect x="${n.x + 1}" y="${n.y + 1}" width="${n.w - 2}" height="${n.h - 2}" rx="${radiusX}" ry="${radiusY}" fill="${style.backgroundColor}" stroke="${style.borderTopColor}" stroke-width="2"/>`);
+    for (const line of textLines(n)) {
+      parts.push(`<text x="${n.x + line.left}" y="${n.y + line.top + line.height / 2}" dominant-baseline="central" font-family="${escapeXml(style.fontFamily)}" font-size="${style.fontSize}" font-weight="${style.fontWeight}" font-style="${style.fontStyle}" fill="${style.color}" xml:space="preserve">${escapeXml(line.text)}</text>`);
+    }
+  }
+  parts.push('</svg>');
+  return { svg: parts.join(''), width, height };
+}
+
+async function rasterize(type) {
+  const { svg, width, height } = buildSvg();
+  const scale = Math.min(2, EXPORT_MAX_PIXELS / Math.max(width, height));
+  const url = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
+  try {
+    const image = new Image();
+    image.src = url;
+    await image.decode();
+    const canvas = h('canvas', { width: Math.round(width * scale), height: Math.round(height * scale) });
+    canvas.getContext('2d').drawImage(image, 0, 0, canvas.width, canvas.height);
+    const blob = await new Promise(resolve => canvas.toBlob(resolve, type, 0.92));
+    return { blob, width, height, pixelWidth: canvas.width, pixelHeight: canvas.height };
+  } finally {
+    URL.revokeObjectURL(url);
+  }
+}
+
+async function toPdf() {
+  const { blob, width, height, pixelWidth, pixelHeight } = await rasterize('image/jpeg');
+  const jpeg = new Uint8Array(await blob.arrayBuffer());
+  const pageWidth = (width * 0.75).toFixed(2), pageHeight = (height * 0.75).toFixed(2);
+  const content = `q ${pageWidth} 0 0 ${pageHeight} 0 0 cm /Im0 Do Q`;
+  const encoder = new TextEncoder(), chunks = [], offsets = [];
+  let size = 0;
+  const put = part => {
+    const bytes = typeof part === 'string' ? encoder.encode(part) : part;
+    chunks.push(bytes);
+    size += bytes.length;
+  };
+  const object = (...parts) => {
+    offsets.push(size);
+    put(`${offsets.length} 0 obj\n`);
+    parts.forEach(put);
+    put('\nendobj\n');
+  };
+  put('%PDF-1.4\n');
+  object('<</Type/Catalog/Pages 2 0 R>>');
+  object('<</Type/Pages/Kids[3 0 R]/Count 1>>');
+  object(`<</Type/Page/Parent 2 0 R/MediaBox[0 0 ${pageWidth} ${pageHeight}]/Resources<</XObject<</Im0 4 0 R>>>>/Contents 5 0 R>>`);
+  object(`<</Type/XObject/Subtype/Image/Width ${pixelWidth}/Height ${pixelHeight}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${jpeg.length}>>\nstream\n`, jpeg, '\nendstream');
+  object(`<</Length ${content.length}>>\nstream\n${content}\nendstream`);
+  const xrefStart = size;
+  put(`xref\n0 6\n0000000000 65535 f \n${offsets.map(offset => String(offset).padStart(10, '0') + ' 00000 n \n').join('')}trailer\n<</Size 6/Root 1 0 R>>\nstartxref\n${xrefStart}\n%%EOF\n`);
+  return new Blob(chunks, { type: 'application/pdf' });
+}
+
+function markdownLabel(n) {
+  const text = n.text.replace(/\s*\n\s*/g, ' ');
+  return n.a.l ? `[${text}](${n.a.l})` : text;
+}
+
+function toMarkdown() {
+  const lines = ['# ' + markdownLabel(root)];
+  const note = (n, indent) => { if (n.a.n) lines.push(indent + '> ' + n.a.n.replace(/\s*\n\s*/g, ' ')); };
+  note(root, '');
+  (function walk(n, depth) {
+    for (const c of n.children) {
+      lines.push('  '.repeat(depth) + '- ' + markdownLabel(c));
+      note(c, '  '.repeat(depth + 1));
+      walk(c, depth + 1);
+    }
+  })(root, 0);
+  return lines.join('\n') + '\n';
+}
+
+function fromMarkdown(text, fallbackTitle) {
+  const top = { level: 0, text: fallbackTitle, a: {}, kids: [] };
+  const stack = [top];
+  let headingLevel = 0, indents = [], last = null;
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.replace(/\t/g, '  ');
+    const quote = line.match(/^\s*>\s?(.*)$/);
+    if (quote) {
+      if (last && quote[1]) last.a.n = last.a.n ? last.a.n + '\n' + quote[1] : quote[1];
+      continue;
+    }
+    const heading = line.match(/^(#{1,6})\s+(.+)$/), item = line.match(/^(\s*)(?:[-*+]|\d+[.)])\s+(.+)$/);
+    let level, label;
+    if (heading) {
+      level = headingLevel = heading[1].length;
+      indents = [];
+      label = heading[2];
+    } else if (item) {
+      const width = item[1].length;
+      while (indents.length && indents.at(-1) > width) indents.pop();
+      if (!indents.length || indents.at(-1) < width) indents.push(width);
+      level = headingLevel + indents.length;
+      label = item[2];
+    } else {
+      continue;
+    }
+    const linked = label.trim().match(/^\[(.+)\]\((\S+)\)$/);
+    const node = { level, text: (linked ? linked[1] : label).replace(/\*\*|__|`/g, '').trim(), a: {}, kids: [] };
+    if (linked) node.a.l = linked[2];
+    while (stack.at(-1).level >= level) stack.pop();
+    stack.at(-1).kids.push(node);
+    stack.push(node);
+    last = node;
+  }
+  if (!top.kids.length) throw new Error('empty');
+  const toTree = n => [n.text, n.a, ...n.kids.map(toTree)];
+  return JSON.stringify([1, 1, toTree(top.kids.length === 1 ? top.kids[0] : top)]);
+}
+
+async function exportMap() {
+  const format = await choose('导出', ['图片 (PNG)', 'PDF', 'JSON（重新打开时保留全部样式）', 'Markdown（项目符号列表）']);
+  if (format === null) return;
+  try {
+    if (format === 0) download((await rasterize('image/png')).blob, 'png');
+    else if (format === 1) download(await toPdf(), 'pdf');
+    else if (format === 2) download(new Blob([snapshot()], { type: 'application/json' }), 'mindmap.json');
+    else download(new Blob([toMarkdown()], { type: 'text/markdown' }), 'md');
+  } catch {
+    toast('导出失败');
+  }
+}
+
+picker.addEventListener('change', async () => {
+  const file = picker.files[0];
+  picker.value = '';
+  if (!file) return;
+  const text = await file.text();
+  try {
+    openShared(/\.json$/i.test(file.name) ? text : fromMarkdown(text, file.name.replace(/\.[^.]+$/, '')));
+  } catch {
+    toast('文件中未找到导图');
+  }
+});
+
+function setLayout(index) {
+  if (index === layout) return;
+  layout = index;
+  tidy();
+}
+
+async function save() {
+  if (!mapTitle) {
+    const typed = await ask({ title: '导图标题', hint: '用于“我的导图”列表和文件名。可随时在左上角修改。', value: root.text, okText: '保存' });
+    if (typed === null) return false;
+    mapTitle = typed.trim().slice(0, 80);
+    render();
+  }
+  commit();
+  saveCurrent();
+  markSaved();
+  toast(`已保存'${mapTitle || root.text}'`);
+  return true;
+}
+
+async function newMap() {
+  if (hasUnsavedChanges()) {
+    const picked = await choose('要保存修改吗？', ['保存并新建', '不保存并新建']);
+    if (picked === null) return;
+    if (picked === 0) {
+      if (!await save()) return;
+    } else {
+      discardUnsaved();
+    }
+  }
+  openMap();
+}
+
+titleInput.addEventListener('change', () => {
+  mapTitle = titleInput.value.trim();
+  render();
+  commit();
+});
+titleInput.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === 'Escape') titleInput.blur(); });
+
+function tidy() {
+  for (const n of all) delete n.a.o;
+  render();
+  commit();
+  fit();
+}
+
+function resize(n, step) {
+  const z = Math.max(-3, Math.min(6, (n.a.z || 0) + step));
+  setAttr(n, 'z', z || null);
+}
+
+function toggleBold(n) {
+  const byDefault = n.depth <= 1 ? 1 : 0;
+  const next = (n.a.w ?? byDefault) ? 0 : 1;
+  setAttr(n, 'w', next === byDefault ? null : next);
+}
+
+async function editNote(n) {
+  const note = await ask({ title: '备注', hint: '清空后保存即可删除备注。', value: n.a.n || '', multiline: true, okText: '保存' });
+  if (note !== null) setAttr(n, 'n', note.trim() || null);
+}
+
+async function editLink(n) {
+  const input = await ask({ title: '链接', hint: '清空后保存即可删除链接。', value: n.a.l || '', placeholder: 'https://', okText: '保存' });
+  if (input === null) return;
+  const typed = input.trim();
+  if (!typed) return setAttr(n, 'l', null);
+  const url = safeUrl(/^[a-z][a-z0-9+.-]*:/i.test(typed) ? typed : 'https://' + typed);
+  if (!url) return toast('只能填写 http 或 https 地址');
+  setAttr(n, 'l', url);
+}
+
+function move(key) {
+  const n = selected;
+  let target;
+  const along = isVertical() ? { ArrowDown: 1, ArrowUp: -1 } : { ArrowRight: 1, ArrowLeft: -1 };
+  if (key in along) {
+    const dir = along[key];
+    if (!n.parent) target = n.children.find(c => c.dir === dir);
+    else target = n.dir === dir ? n.children[Math.floor((n.children.length - 1) / 2)] : n.parent;
+  } else {
+    const position = m => isVertical() ? m.x : m.y;
+    const peers = all.filter(m => m.depth === n.depth && m.dir === n.dir).sort((a, b) => position(a) - position(b));
+    target = peers[peers.indexOf(n) + (key === 'ArrowDown' || key === 'ArrowRight' ? 1 : -1)];
+  }
+  if (target) select(target);
+}
+
+const actions = {
+  child: () => addChild(selected),
+  sibling: () => addSibling(selected),
+  dup: () => duplicate(selected),
+  remove: () => removeNode(selected),
+  bg: () => toggleSwatches('b'),
+  fg: () => toggleSwatches('c'),
+  edge: () => toggleSwatches('e'),
+  shape: () => setAttr(selected, 's', ((selected.a.s || 0) + 1) % 4 || null),
+  bold: () => toggleBold(selected),
+  italic: () => setAttr(selected, 'i', selected.a.i ? null : 1),
+  smaller: () => resize(selected, -1),
+  bigger: () => resize(selected, 1),
+  note: () => editNote(selected),
+  link: () => editLink(selected),
+  maps: showMaps,
+  undo: () => undo(-1),
+  redo: () => undo(1),
+  dyn: () => { dyn = !dyn; render(); ensureVisible(selected); commit(); },
+  save,
+  new: newMap,
+  zoomIn: () => zoomCenter(1.25),
+  zoomOut: () => zoomCenter(0.8),
+  zoomReset: () => zoomCenter(1 / view.k),
+  minimap: () => {
+    minimapOn = !minimapOn;
+    writeFlag(MINIMAP_KEY, minimapOn);
+    applyMinimap();
+  },
+  search: findNode,
+  fullscreen: toggleFullscreen,
+  tour: () => showTour(0),
+  fit,
+  tidy,
+  import: () => picker.click(),
+  export: exportMap,
+  share,
+};
+
+for (let index = 0; index < LAYOUT_COUNT; index++) actions['layout' + index] = () => setLayout(index);
+
+langSelect.addEventListener('change', () => { location.href = langSelect.value; });
+themeToggle.addEventListener('mousedown', e => e.preventDefault());
+themeToggle.addEventListener('click', () => {
+  dark = !dark;
+  try { localStorage.setItem(THEME_KEY, dark ? 'dark' : 'light'); } catch {}
+  applyTheme();
+});
+
+tourEl.addEventListener('mousedown', e => e.preventDefault());
+mini.addEventListener('pointerdown', e => { mini.setPointerCapture(e.pointerId); panFromMinimap(e); });
+mini.addEventListener('pointermove', e => { if (mini.hasPointerCapture(e.pointerId)) panFromMinimap(e); });
+if (!document.documentElement.requestFullscreen) side.querySelector('[data-act="fullscreen"]').hidden = true;
+
+for (const panel of [bar, tools, side]) {
+  panel.addEventListener('mousedown', e => { if (e.target.type !== 'color') e.preventDefault(); });
+  panel.addEventListener('click', e => {
+    const act = e.target.closest('button')?.dataset.act;
+    if (!act) return;
+    if (editing) editing.textEl.blur();
+    actions[act]();
+  });
+}
+
+swatches.append(h('button', { className: 'sw', tabIndex: -1, title: '默认', textContent: '⌀' }));
+for (const color of SWATCHES) {
+  const swatch = h('button', { className: 'sw', tabIndex: -1, title: color });
+  swatch.dataset.color = color;
+  swatch.style.background = color;
+  swatches.append(swatch);
+}
+const customColor = h('input', { type: 'color', tabIndex: -1, title: '自定义' });
+swatches.append(customColor);
+swatches.addEventListener('click', e => {
+  if (!e.target.classList.contains('sw')) return;
+  setAttr(selected, swatchKey, e.target.dataset.color ?? null);
+});
+customColor.addEventListener('input', () => { selected.a[swatchKey] = customColor.value; render(); });
+customColor.addEventListener('change', commit);
+
+document.addEventListener('keydown', e => {
+  if (dlg.open || !root) return;
+  if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 's') {
+    e.preventDefault();
+    document.activeElement.blur();
+    save();
+    return;
+  }
+  if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'f') {
+    e.preventDefault();
+    document.activeElement.blur();
+    findNode();
+    return;
+  }
+  if (e.target === titleInput || e.target === langSelect) return;
+  if (editing) {
+    const n = editing;
+    if (e.key === 'Enter' && !e.shiftKey) {
+      e.preventDefault();
+      n.textEl.blur();
+    } else if (e.key === 'Tab') {
+      e.preventDefault();
+      n.textEl.blur();
+      if (selected === n) addChild(n);
+    } else if (e.key === 'Escape') {
+      e.preventDefault();
+      cancelEdit = true;
+      n.textEl.blur();
+    }
+    return;
+  }
+  const mod = e.metaKey || e.ctrlKey;
+  if (mod && e.key.toLowerCase() === 'z') {
+    e.preventDefault();
+    undo(e.shiftKey ? 1 : -1);
+    return;
+  }
+  if (mod || e.altKey || ['Shift', 'Control', 'Alt', 'Meta', 'CapsLock'].includes(e.key)) return;
+  toolsOpen = false;
+  switch (e.key) {
+    case 'Tab': e.preventDefault(); addChild(selected); break;
+    case 'Enter': e.preventDefault(); addSibling(selected); break;
+    case 'Delete': case 'Backspace': e.preventDefault(); removeNode(selected); break;
+    case 'F2': case ' ': e.preventDefault(); startEdit(selected); break;
+    case 'ArrowLeft': case 'ArrowRight': case 'ArrowUp': case 'ArrowDown': e.preventDefault(); move(e.key); break;
+    default: if (e.key.length === 1 || e.keyCode === 229) startEdit(selected);
+  }
+  placeTools();
+});
+
+const pointers = new Map();
+let drag = null;
+
+function tap(n, wasEditing) {
+  if (editing) editing.textEl.blur();
+  if (!n || !n.el.isConnected) {
+    toolsOpen = false;
+    closeSwatches();
+    placeTools();
+    return;
+  }
+  if (n === selected && toolsOpen && !wasEditing) return startEdit(n);
+  toolsOpen = true;
+  select(n);
+}
+
+vp.addEventListener('mousedown', e => { if (e.button === 1) e.preventDefault(); });
+vp.addEventListener('contextmenu', e => e.preventDefault());
+
+vp.addEventListener('pointerdown', e => {
+  const middle = e.pointerType === 'mouse' && e.button === 1;
+  if (e.pointerType === 'mouse' && e.button !== 0 && !middle) return;
+  if (e.target.closest('.badge')) return;
+  if (editing && editing.el.contains(e.target)) return;
+  pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (pointers.size === 1) {
+    const node = middle ? null : e.target.closest('.node')?._node;
+    drag = { x: e.clientX, y: e.clientY, moved: middle, node, mover: node?.parent ? node : null, wasEditing: !!editing };
+    if (middle) vp.classList.add('grabbing');
+    if (drag.mover) drag.timer = setTimeout(lift, LIFT_DELAY, drag.mover);
+  } else if (drag) {
+    clearTimeout(drag.timer);
+    drag.moved = true;
+  }
+});
+
+addEventListener('pointermove', e => {
+  const p = pointers.get(e.pointerId);
+  if (!p) return;
+  if (pointers.size === 1 && drag) {
+    if (!drag.moved) {
+      if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 5) return;
+      clearTimeout(drag.timer);
+      drag.moved = true;
+      vp.classList.add('grabbing');
+      if (drag.mover) beginNodeDrag(drag.mover);
+    }
+    const dx = e.clientX - p.x, dy = e.clientY - p.y;
+    p.x = e.clientX;
+    p.y = e.clientY;
+    if (dragging) {
+      const offset = dragging.a.o || [0, 0];
+      dragging.a.o = [offset[0] + dx / view.k, offset[1] + dy / view.k];
+      render();
+      if (lifted) updateDropTarget(e.clientX, e.clientY);
+    } else {
+      view.x += dx;
+      view.y += dy;
+      applyView();
+    }
+  } else if (pointers.size === 2) {
+    const other = [...pointers.values()].find(q => q !== p);
+    const before = Math.hypot(p.x - other.x, p.y - other.y) || 1;
+    const beforeX = (p.x + other.x) / 2, beforeY = (p.y + other.y) / 2;
+    p.x = e.clientX;
+    p.y = e.clientY;
+    const afterX = (p.x + other.x) / 2, afterY = (p.y + other.y) / 2;
+    view.x += afterX - beforeX;
+    view.y += afterY - beforeY;
+    zoomAt(afterX, afterY, Math.hypot(p.x - other.x, p.y - other.y) / before);
+  }
+});
+
+function endPointer(e) {
+  if (!pointers.delete(e.pointerId) || pointers.size) return;
+  clearTimeout(drag?.timer);
+  vp.classList.remove('grabbing');
+  if (dragging) endNodeDrag();
+  else if (drag && !drag.moved && e.type === 'pointerup') tap(drag.node, drag.wasEditing);
+  drag = null;
+}
+addEventListener('pointerup', endPointer);
+addEventListener('pointercancel', endPointer);
+
+vp.addEventListener('wheel', e => {
+  e.preventDefault();
+  const delta = e.deltaY * (e.deltaMode === 1 ? 33 : 1);
+  zoomAt(e.clientX, e.clientY, Math.exp(-delta * (e.ctrlKey ? 0.01 : 0.0015)));
+}, { passive: false });
+
+addEventListener('resize', placeTools);
+
+async function init() {
+  const hash = location.hash.slice(1);
+  if (hash) {
+    history.replaceState(null, '', location.href.split('#')[0]);
+    const data = await readLink(hash);
+    if (data && openShared(data)) return;
+  }
+  if (!root || !hash) openMap(store.last);
+}
+
+applyTheme();
+loadStore();
+addEventListener('hashchange', init);
+applyMinimap();
+requestAnimationFrame(loop);
+init().then(() => { if (!readFlag(TOUR_KEY)) showTour(0); });
+</script>
+</body>
+</html>
