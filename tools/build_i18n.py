@@ -32,7 +32,7 @@ HEADER_LANG_LINK = re.compile(r'<a href="[^"]*" hreflang="[a-z]+" lang="[a-z]+" 
 GUIDE_NAV = re.compile(r'(<p class="more">.*?</p>\n)?<nav class="langs">.*?</nav>\n', re.S)
 ICON = re.compile(r'<link rel="icon" href="[^"]*">')
 BRAND_SVG = re.compile(r'<svg viewBox="0 0 47 32".*?</svg>', re.S)
-CONTACT_URL = 'https://github.com/taetaetae/ideatail/issues'
+CONTACT_URL = 'mailto:taetaetae_@naver.com'
 GUIDE_HEADER = re.compile(r'<header>.*?</header>\n\n?', re.S)
 GUIDE_FOOTER = re.compile(r'<footer>.*?</footer>\n', re.S)
 SITE_HEAD_BLOCK = re.compile(r'(<style id="site">.*?</style>\n(<script id="theme">.*?</script>\n)?)?</head>', re.S)
@@ -130,7 +130,7 @@ def site_footer(code, app, langs):
     site, strings = load_site(code), load_examples(code)
     return f'''<footer>
   <p>{escape(strings['footer'])}</p>
-  <nav class="links"><a href="{app}examples/">{escape(strings['examples'])}</a><a href="{app}guide/">{escape(strings['guide'])}</a><a href="{app}privacy/">{escape(site['privacy'])}</a><a href="{CONTACT_URL}" rel="noopener noreferrer">{escape(site['contact'])}</a></nav>
+  <nav class="links"><a href="{app}examples/">{escape(strings['examples'])}</a><a href="{app}guide/">{escape(strings['guide'])}</a><a href="{app}privacy/">{escape(site['privacy'])}</a><a href="{CONTACT_URL}">{escape(site['contact'])}</a></nav>
   <nav class="langs">{langs}</nav>
 </footer>
 '''
