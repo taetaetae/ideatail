@@ -53,7 +53,7 @@ html,body{margin:0;height:100%;overflow:hidden;touch-action:pan-x pan-y;backgrou
 .node.editing{cursor:text}
 #vp.grabbing,#vp.grabbing *{cursor:grabbing}
 .node.editing .text{user-select:text;-webkit-user-select:text}
-#top{position:fixed;left:12px;top:10px;display:flex;align-items:center;gap:8px;max-width:calc(100vw - 230px)}
+#top{position:fixed;left:12px;top:10px;display:flex;align-items:center;gap:8px;max-width:calc(100vw - 340px)}
 #brand{flex:none;display:flex;align-items:center;padding:2px 4px;border-radius:10px;color:inherit;text-decoration:none}
 #brand:hover{background:var(--hover)}
 #brand svg{width:50px;height:34px}
@@ -62,10 +62,44 @@ html,body{margin:0;height:100%;overflow:hidden;touch-action:pan-x pan-y;backgrou
 #mapTitle{flex:1;min-width:0;width:min(50vw,20em);height:36px;padding:0 10px;border:1px solid transparent;border-radius:9px;background:color-mix(in srgb,var(--bg) 85%,transparent);color:var(--ink);font:inherit;font-size:16px;font-weight:700;text-overflow:ellipsis}
 #mapTitle:hover,#mapTitle:focus{border-color:var(--field);outline:none}
 #bar .label{flex:none;align-self:center;padding:0 4px 0 8px;font-size:12px;color:var(--muted)}
-#corner{position:fixed;right:12px;top:10px;display:flex;align-items:center;gap:8px}
+#corner{position:fixed;right:12px;top:10px;z-index:9;display:flex;align-items:center;gap:8px}
 #lang{height:36px;max-width:132px;padding:0 8px;border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--ink);font:inherit;font-size:13px;cursor:pointer}
-#themeToggle{height:36px;padding:0 12px;border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--ink);font:inherit;font-size:13px;font-weight:600;cursor:pointer;box-shadow:0 2px 8px var(--shadow)}
-#themeToggle:hover{background:var(--hover)}
+#themeToggle,#outlineToggle{height:36px;padding:0 12px;border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--ink);font:inherit;font-size:13px;font-weight:600;cursor:pointer;box-shadow:0 2px 8px var(--shadow)}
+#themeToggle:hover,#outlineToggle:hover{background:var(--hover)}
+#outlineToggle[aria-pressed="true"]{border-color:var(--strong);background:var(--strong);color:var(--strong-ink)}
+body.home #outlineToggle{display:none}
+#outline{position:fixed;right:12px;top:76px;bottom:calc(84px + env(safe-area-inset-bottom));display:flex;flex-direction:column;width:300px;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:var(--panel);box-shadow:0 4px 16px var(--shadow)}
+#outline[hidden],.ad[hidden]{display:none}
+#outline header{padding:10px 14px;border-bottom:1px solid var(--line);font-size:13px}
+#outline p{margin:0;padding:8px 14px;border-top:1px solid var(--line);font-size:11px;line-height:1.5;color:var(--muted)}
+#outlineList{flex:1;overflow-y:auto;padding:6px;font-size:13px}
+.orow{display:flex;align-items:flex-start;gap:2px;padding:3px 6px;border-radius:7px;line-height:1.5;cursor:pointer}
+.orow:hover{background:var(--hover)}
+.orow.on{background:color-mix(in srgb,#4dabf7 24%,var(--panel))}
+.orow i{flex:none;width:16px;font-style:normal;text-align:center;color:var(--muted)}
+.orow span{flex:1;min-width:1em;min-height:1.5em;outline:none;white-space:pre-wrap;overflow-wrap:anywhere}
+.orow.editing{background:var(--bg);box-shadow:inset 0 0 0 2px #4dabf7;cursor:text}
+#home{position:fixed;inset:0;z-index:8;overflow-y:auto;background:var(--bg)}
+#home[hidden]{display:none}
+#home .inner{max-width:920px;margin:0 auto;padding:64px 20px 60px}
+#home .logo{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800}
+#home .logo svg{width:50px;height:34px}
+#home h2{margin:28px 0 8px;font-size:30px;line-height:1.3;word-break:keep-all}
+#home h3{margin:36px 0 12px;font-size:17px}
+#home p{margin:12px 0 0;font-size:14px;line-height:1.6;color:var(--soft)}
+#home .lead{margin:0 0 20px;font-size:15px}
+#home a{color:inherit}
+#home .btns{display:flex;flex-wrap:wrap;gap:8px}
+#home .btns button{height:44px;padding:0 18px;border:1px solid var(--field);border-radius:12px;background:var(--panel);color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+#home .btns button.primary{border-color:var(--strong);background:var(--strong);color:var(--strong-ink)}
+#home .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+#home .card{min-width:0;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+#home .card:hover{border-color:var(--strong)}
+#home .card b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
+#home .card small{font-size:12px;color:var(--muted)}
+#home dl{display:grid;gap:12px;margin:0}
+#home dt{font-size:14px;font-weight:700}
+#home dd{margin:2px 0 0;font-size:13px;line-height:1.6;color:var(--soft);white-space:pre-line}
 #side{position:fixed;left:12px;bottom:calc(76px + env(safe-area-inset-bottom));padding:4px;border:1px solid var(--line);border-radius:12px;background:var(--panel);box-shadow:0 4px 16px var(--shadow)}
 #side button,#side a{display:grid;place-items:center;width:36px;height:34px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
 #side button:hover,#side a:hover{background:var(--hover)}
@@ -130,7 +164,7 @@ dialog button.primary{border-color:var(--strong);background:var(--strong);color:
 .maps .open.current{border-color:var(--strong)}
 .maps .open b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .maps .open small{color:var(--muted)}
-@media (max-width:760px){#help{display:none}#side [data-act^="zoom"],#side .sep,#side [data-act="fullscreen"]{display:none}#lang{max-width:84px}#top .sep{display:none}#bar{left:8px;right:8px;width:auto;max-width:none;justify-content:space-between;gap:0;padding:4px}#bar button{padding:0 7px;font-size:13px}}
+@media (max-width:760px){#help,#outline,#outlineToggle{display:none}#top{max-width:calc(100vw - 230px)}#home h2{font-size:24px}#side [data-act^="zoom"],#side .sep,#side [data-act="fullscreen"]{display:none}#lang{max-width:84px}#top .sep{display:none}#bar{left:8px;right:8px;width:auto;max-width:none;justify-content:space-between;gap:0;padding:4px}#bar button{padding:0 7px;font-size:13px}}
 </style>
 </head>
 <body>
@@ -158,7 +192,14 @@ dialog button.primary{border-color:var(--strong);background:var(--strong);color:
 <div id="corner">
   <select id="lang"><option value="../ko/">한국어</option><option value="../en/" selected>English</option><option value="../es/">Español</option><option value="../pt/">Português</option><option value="../ja/">日本語</option><option value="../zh/">中文</option><option value="../fr/">Français</option><option value="../de/">Deutsch</option><option value="../id/">Bahasa Indonesia</option><option value="../vi/">Tiếng Việt</option></select>
   <button id="themeToggle" tabindex="-1" title="Switch between light and dark"></button>
+  <button id="outlineToggle" tabindex="-1" title="Show/hide the map as an outline" aria-pressed="false">☰ Outline</button>
 </div>
+<aside id="outline" hidden>
+  <header><b>Outline</b></header>
+  <div id="outlineList"></div>
+  <div class="ad" hidden></div>
+  <p>Edit text here and the map changes too. Enter: sibling · Tab: child</p>
+</aside>
 <div id="help">Tab child · Enter sibling · F2/Space edit · Delete remove · Arrows move · Ctrl/⌘+Z undo · Wheel zoom · Middle-button (or empty-space) drag to pan · Drag a node to move it · Press and hold a node to attach it to another · paste a copied list to turn it into branches</div>
 <div id="tools" hidden>
   <div class="row">
@@ -202,6 +243,7 @@ dialog button.primary{border-color:var(--strong);background:var(--strong);color:
 <canvas id="minimap" width="360" height="240" hidden></canvas>
 <div id="tour" hidden></div>
 <div id="shared" hidden></div>
+<div id="home" hidden></div>
 <div id="bar">
   <button tabindex="-1" data-act="new">New</button>
   <button tabindex="-1" data-act="maps">My maps</button>
@@ -236,7 +278,9 @@ const EMPTY_MAP = JSON.stringify([1, 1, 'Topic']);
 const DEFAULT_TOPICS = ["주제", "Topic", "Tema", "Tema", "テーマ", "主题", "Sujet", "Thema", "Topik", "Chủ đề"];
 const LANG = document.documentElement.lang;
 const DEFAULT_TITLE = document.title;
-const STORE_KEY = 'mindmap.v1', THEME_KEY = 'mindmap.theme', TOUR_KEY = 'mindmap.toured', MINIMAP_KEY = 'mindmap.minimap', SIDE_KEY = 'mindmap.sideClosed';
+const STORE_KEY = 'mindmap.v1', THEME_KEY = 'mindmap.theme', TOUR_KEY = 'mindmap.toured', MINIMAP_KEY = 'mindmap.minimap', SIDE_KEY = 'mindmap.sideClosed', OUTLINE_KEY = 'mindmap.outline';
+const LOCALE = 'en-US';
+const HISTORY_KEEP = 10, HISTORY_GAP = 5 * 60 * 1000, BACKUP_NUDGE_MAPS = 3, BACKUP_NUDGE_GAP = 14 * 24 * 60 * 60 * 1000, OUTLINE_MIN_WIDTH = 1100;
 const TOUR_STEPS = [
   ['Start with a topic', 'The node in the middle is the center of your map. Type a topic and press Enter.\nClick a node, then click it again to edit it any time.'],
   ['Grow branches', 'With a node selected, press Tab for a child node or Enter for a sibling, and start typing right away.\nOn a phone, tap a node and use ＋Child and ＋Sibling in the toolbar.'],
@@ -265,6 +309,11 @@ const side = document.getElementById('side');
 const zoomLabel = document.getElementById('zoomLabel');
 const tourEl = document.getElementById('tour');
 const sharedEl = document.getElementById('shared');
+const homeEl = document.getElementById('home');
+const brand = document.getElementById('brand');
+const outlineEl = document.getElementById('outline');
+const outlineList = document.getElementById('outlineList');
+const outlineToggle = document.getElementById('outlineToggle');
 const foldButton = tools.querySelector('[data-act="fold"]');
 const mini = document.getElementById('minimap');
 const miniContext = mini.getContext('2d');
@@ -274,6 +323,7 @@ const view = { x: 0, y: 0, k: 1 };
 
 let root, selected, all = [];
 let editing = null, editOrig = '', cancelEdit = false;
+let outlineEditing = null, outlineField = null, viaOutline = false;
 let dragging = null, dragGroup = new Set(), lifted = false, liftOrigin, dropTarget = null;
 let layout = 0, mapTitle = '';
 let dark = readDark(), inkColor = '#212529';
@@ -302,6 +352,15 @@ function readFlag(key) {
     return localStorage.getItem(key) === '1';
   } catch {
     return false;
+  }
+}
+
+function readOutline() {
+  try {
+    const saved = localStorage.getItem(OUTLINE_KEY);
+    return saved ? saved === '1' : innerWidth >= OUTLINE_MIN_WIDTH;
+  } catch {
+    return innerWidth >= OUTLINE_MIN_WIDTH;
   }
 }
 
@@ -539,14 +598,18 @@ function openMap(id) {
   else if (saved.x && saved.xl !== LANG) localizeExample(currentId, saved.x);
 }
 
-async function fetchExample(slug) {
+async function fetchExamples() {
   try {
-    if (!EXAMPLE_SLUG.test(slug)) return null;
-    const examples = await (await fetch('examples/data.json')).json();
-    return Object.hasOwn(examples, slug) && typeof examples[slug] === 'string' ? examples[slug] : null;
+    return await (await fetch('examples/data.json')).json();
   } catch {
-    return null;
+    return {};
   }
+}
+
+async function fetchExample(slug) {
+  if (!EXAMPLE_SLUG.test(slug)) return null;
+  const examples = await fetchExamples();
+  return Object.hasOwn(examples, slug) && typeof examples[slug] === 'string' ? examples[slug] : null;
 }
 
 function markExample(slug) {
@@ -595,9 +658,18 @@ function openShared(data, fromLink) {
   return true;
 }
 
+function remember(force) {
+  const entry = store.maps[currentId];
+  if (!entry) return;
+  const history = entry.h ?? [], latest = history.at(-1);
+  if (latest?.d === entry.d || !force && Date.now() - (latest?.t ?? 0) < HISTORY_GAP) return;
+  entry.h = [...history, { t: Date.now(), d: entry.d }].slice(-HISTORY_KEEP);
+}
+
 function commit() {
   const s = snapshot();
   if (s === undoStack[undoIndex]) return;
+  remember();
   undoStack.length = undoIndex + 1;
   undoStack.push(s);
   undoIndex++;
@@ -612,11 +684,11 @@ function undo(step) {
   saveCurrent();
 }
 
-function toast(message) {
+function toast(message, hold = 2200) {
   toastEl.textContent = message;
   toastEl.classList.add('on');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => toastEl.classList.remove('on'), 2200);
+  toastTimer = setTimeout(() => toastEl.classList.remove('on'), hold);
 }
 
 function ask({ title, hint, value = '', multiline = false, type = 'text', placeholder = '', okText = 'OK' }) {
@@ -698,13 +770,49 @@ function choose(title, options, current) {
   });
 }
 
+async function showHistory(id) {
+  const history = [...store.maps[id].h].reverse();
+  const picked = await choose('Choose a point to restore', history.map(entry => new Date(entry.t).toLocaleString(LOCALE)));
+  if (picked === null) return;
+  openMap(id);
+  remember(true);
+  restore(history[picked].d);
+  commit();
+  fit();
+  toast('Restored the earlier version. Use Undo to go back.', 5000);
+}
+
+function backupAll() {
+  const maps = Object.fromEntries(Object.entries(store.maps).map(([id, { d, t, s }]) => [id, { d, t, s }]));
+  download(new Blob([JSON.stringify({ ideatail: 1, maps })], { type: 'application/json' }), 'json', `ideatail-backup-${new Date().toISOString().slice(0, 10)}.json`);
+  store.b = Date.now();
+  persist();
+}
+
+function mergeBackup(maps) {
+  const known = new Set(Object.values(store.maps).map(map => map.d));
+  let count = 0;
+  for (const [id, map] of Object.entries(maps)) {
+    if (!/^[a-z0-9]+$/.test(id) || store.maps[id] || typeof map?.d !== 'string' || known.has(map.d)) continue;
+    try {
+      if (JSON.parse(map.d)[0] !== 1) continue;
+    } catch {
+      continue;
+    }
+    store.maps[id] = { d: map.d, t: Number(map.t) || Date.now(), s: map.d };
+    count++;
+  }
+  persist();
+  toast(count ? `Imported ${count} maps from the backup file` : 'No new maps to import from the backup file', 4000);
+}
+
 function showMaps() {
   const list = h('div', { className: 'maps' });
   const entries = Object.entries(store.maps).sort((a, b) => b[1].t - a[1].t);
   for (const [id, map] of entries) {
     const open = h('button', { type: 'button', className: id === currentId ? 'open current' : 'open' },
       h('b', { textContent: titleOf(map.d) }),
-      h('small', { textContent: new Date(map.t).toLocaleString('en-US') }));
+      h('small', { textContent: new Date(map.t).toLocaleString(LOCALE) }));
     open.onclick = () => { dlg.close(); openMap(id); };
     const remove = h('button', { type: 'button', textContent: 'Delete' });
     remove.onclick = () => {
@@ -714,17 +822,21 @@ function showMaps() {
       if (id === currentId) openMap(Object.keys(store.maps)[0]);
       showMaps();
     };
-    list.append(h('div', { className: 'item' }, open, remove));
+    const history = h('button', { type: 'button', textContent: '↺', title: 'Version history', ariaLabel: 'Version history', hidden: !map.h?.length });
+    history.onclick = () => showHistory(id);
+    list.append(h('div', { className: 'item' }, open, history, remove));
   }
   const create = h('button', { type: 'button', className: 'primary', textContent: '＋ New map' });
   create.onclick = () => { dlg.close(); newMap(); };
   const examples = h('button', { type: 'button', textContent: 'Start from an example' });
   examples.onclick = () => { location.href = 'examples/'; };
+  const backup = h('button', { type: 'button', textContent: 'Back up all', hidden: !entries.length });
+  backup.onclick = backupAll;
   dlg.replaceChildren(h('form', { method: 'dialog' },
     h('h3', { textContent: 'My maps' }),
     h('p', { textContent: entries.length ? 'These maps are saved automatically in this browser. Clearing browser data removes them, so export the ones you want to keep.' : 'No saved maps yet. Type a node and it is saved automatically.' }),
     list,
-    h('div', { className: 'btns' }, create, examples, h('button', { value: '', textContent: 'Close' }))));
+    h('div', { className: 'btns' }, create, examples, backup, h('button', { value: '', textContent: 'Close' }))));
   dlg.onclose = null;
   if (!dlg.open) dlg.showModal();
 }
@@ -935,6 +1047,102 @@ function showTip(target) {
   tipEl.classList.add('on');
 }
 
+function applyOutline(on) {
+  outlineEl.hidden = !on;
+  outlineToggle.setAttribute('aria-pressed', on);
+  if (!root) return;
+  render();
+  ensureVisible(selected);
+}
+
+function renderOutline() {
+  if (outlineEl.hidden || outlineEditing) return;
+  outlineList.replaceChildren(...all.map(n => {
+    const row = h('div', { className: n === selected ? 'orow on' : 'orow' },
+      h('i', { textContent: n.children.length ? n.a.f ? '▸' : '▾' : '' }),
+      h('span', { textContent: n.text }));
+    row.style.paddingLeft = 6 + n.depth * 14 + 'px';
+    row._node = n;
+    return row;
+  }));
+  outlineList.querySelector('.on')?.scrollIntoView({ block: 'nearest' });
+}
+
+function startOutlineEdit(n) {
+  const row = [...outlineList.children].find(candidate => candidate._node === n);
+  if (!row) return startEdit(n);
+  outlineEditing = n;
+  outlineField = row.lastChild;
+  toolsOpen = false;
+  editOrig = n.text;
+  cancelEdit = false;
+  try { outlineField.contentEditable = 'plaintext-only'; } catch { outlineField.contentEditable = 'true'; }
+  row.classList.add('editing');
+  outlineField.focus();
+  getSelection().selectAllChildren(outlineField);
+  placeTools();
+}
+
+function finishOutlineEdit() {
+  const n = outlineEditing;
+  outlineEditing = null;
+  getSelection().removeAllRanges();
+  applyText(n, cancelEdit ? editOrig : outlineField.innerText.trim());
+}
+
+function countNodes(tree) {
+  if (!Array.isArray(tree)) return 1;
+  return 1 + tree.slice(1).reduce((sum, child) => sum + (typeof child === 'string' || Array.isArray(child) ? countNodes(child) : 0), 0);
+}
+
+function homeCard(title, detail, open) {
+  const card = h('button', { type: 'button', className: 'card' }, h('b', { textContent: title }), h('small', { textContent: detail }));
+  card.onclick = () => { hideHome(); open(); };
+  return card;
+}
+
+function hideHome() {
+  homeEl.hidden = true;
+  titleInput.disabled = false;
+  document.body.classList.remove('home');
+  document.activeElement.blur();
+}
+
+function showHome() {
+  const recent = Object.entries(store.maps).sort((a, b) => b[1].t - a[1].t).slice(0, 12);
+  const create = h('button', { type: 'button', className: 'primary', textContent: 'Create a new map' });
+  create.onclick = () => { hideHome(); newMap(); };
+  const back = h('button', { type: 'button', textContent: 'Back to my map' });
+  back.onclick = hideHome;
+  const examples = h('div', { className: 'cards' });
+  homeEl.replaceChildren(h('div', { className: 'inner' },
+    h('div', { className: 'logo' }, brand.querySelector('svg').cloneNode(true), 'Ideatail'),
+    h('h2', { textContent: 'A mind map where one idea leads to the next' }),
+    h('p', { className: 'lead', textContent: 'Start right away — no sign-up, no install. Your maps are saved automatically in this browser.' }),
+    h('div', { className: 'btns' }, create, back),
+    ...(recent.length ? [
+      h('h3', { textContent: 'Recent maps' }),
+      h('div', { className: 'cards' }, ...recent.map(([id, map]) => homeCard(titleOf(map.d), new Date(map.t).toLocaleString(LOCALE), () => openMap(id)))),
+    ] : []),
+    h('h3', { textContent: 'Start from an example' }),
+    examples,
+    h('p', {}, h('a', { href: 'examples/', textContent: 'More examples' })),
+    h('div', { className: 'ad', hidden: true }),
+    h('h3', { textContent: 'How to use' }),
+    h('dl', {}, ...TOUR_STEPS.flatMap(([heading, body]) => [h('dt', { textContent: heading }), h('dd', { textContent: body })])),
+    h('p', {}, h('a', { href: 'guide/', textContent: 'About and guide' }))));
+  homeEl.hidden = false;
+  titleInput.disabled = true;
+  homeEl.scrollTop = 0;
+  document.body.classList.add('home');
+  fetchExamples().then(found => {
+    examples.replaceChildren(...Object.entries(found).filter(([, data]) => typeof data === 'string').map(([slug, data]) => {
+      const count = countNodes(JSON.parse(data)[2]);
+      return homeCard(titleOf(data), `${count} nodes`, () => { if (openShared(data, true)) markExample(slug); });
+    }));
+  }).catch(() => {});
+}
+
 function applyMinimap() {
   mini.hidden = !minimapOn;
   side.querySelector('[data-act="minimap"]').setAttribute('aria-pressed', minimapOn);
@@ -1018,6 +1226,7 @@ function render() {
   bar.querySelector('[data-act="dyn"]').setAttribute('aria-pressed', dyn);
   for (let index = 0; index < LAYOUT_COUNT; index++) bar.querySelector(`[data-act="layout${index}"]`).setAttribute('aria-pressed', index === layout);
   bar.querySelector('[data-act="tidy"]').hidden = !all.some(n => n.a.o);
+  renderOutline();
   if (document.activeElement !== titleInput) titleInput.value = mapTitle;
   titleInput.placeholder = root.text;
   const named = mapTitle || (root.text === 'Topic' && !root.children.length ? '' : root.text);
@@ -1025,7 +1234,8 @@ function render() {
 }
 
 function viewportSize() {
-  return { w: innerWidth, h: window.visualViewport?.height ?? innerHeight };
+  const taken = outlineEl.offsetWidth ? outlineEl.offsetWidth + 12 : 0;
+  return { w: innerWidth - taken, h: window.visualViewport?.height ?? innerHeight };
 }
 
 function placeTools() {
@@ -1163,7 +1373,10 @@ function finishEdit() {
   n.textEl.contentEditable = 'false';
   n.el.classList.remove('editing');
   getSelection().removeAllRanges();
-  const text = cancelEdit ? editOrig : n.textEl.innerText.trim();
+  applyText(n, cancelEdit ? editOrig : n.textEl.innerText.trim());
+}
+
+function applyText(n, text) {
   if (!text && n.parent) {
     n.parent.children.splice(n.parent.children.indexOf(n), 1);
     selected = n.parent;
@@ -1189,14 +1402,14 @@ function addChild(parent) {
   parent.children.push(n);
   selected = n;
   render();
-  startEdit(n);
+  (viaOutline ? startOutlineEdit : startEdit)(n);
 }
 
 function addSibling(n) {
   if (!n.parent) return addChild(n);
   const created = makeNode('', n.parent);
   insertBeside(n, created);
-  startEdit(created);
+  (viaOutline ? startOutlineEdit : startEdit)(created);
 }
 
 function duplicate(n) {
@@ -1283,8 +1496,8 @@ function fileName(extension) {
   return (mapTitle || root.text).replace(/[\\/:*?"<>|\s]+/g, '_').slice(0, 40) + '.' + extension;
 }
 
-function download(blob, extension) {
-  const link = h('a', { href: URL.createObjectURL(blob), download: fileName(extension) });
+function download(blob, extension, name = fileName(extension)) {
+  const link = h('a', { href: URL.createObjectURL(blob), download: name });
   link.click();
   setTimeout(() => URL.revokeObjectURL(link.href), 1000);
 }
@@ -1497,7 +1710,9 @@ picker.addEventListener('change', async () => {
   if (!file) return;
   const text = await file.text();
   try {
-    openShared(/\.json$/i.test(file.name) ? text : fromMarkdown(text, file.name.replace(/\.[^.]+$/, '')));
+    const json = /\.json$/i.test(file.name), backup = json && JSON.parse(text);
+    if (backup?.ideatail && backup.maps && typeof backup.maps === 'object') return mergeBackup(backup.maps);
+    openShared(json ? text : fromMarkdown(text, file.name.replace(/\.[^.]+$/, '')));
   } catch {
     toast('No map found in this file');
   }
@@ -1519,7 +1734,15 @@ async function save() {
   commit();
   saveCurrent();
   markSaved();
-  toast(`Saved '${mapTitle || root.text}'`);
+  navigator.storage?.persist?.().catch(() => {});
+  const nudge = Object.keys(store.maps).length >= BACKUP_NUDGE_MAPS && Date.now() - (store.b ?? 0) > BACKUP_NUDGE_GAP;
+  if (nudge) {
+    store.b = Date.now();
+    persist();
+    toast('You have several maps now. Use Back up all in My maps to keep a file copy too.', 6000);
+  } else {
+    toast(`Saved '${mapTitle || root.text}'`);
+  }
   return true;
 }
 
@@ -1642,6 +1865,60 @@ for (let index = 0; index < LAYOUT_COUNT; index++) actions['layout' + index] = (
 
 langSelect.addEventListener('change', () => { location.href = langSelect.value; });
 themeToggle.addEventListener('mousedown', e => e.preventDefault());
+outlineToggle.addEventListener('mousedown', e => e.preventDefault());
+outlineToggle.addEventListener('click', () => {
+  const on = outlineEl.hidden;
+  try { localStorage.setItem(OUTLINE_KEY, on ? '1' : '0'); } catch {}
+  applyOutline(on);
+});
+brand.addEventListener('click', e => {
+  e.preventDefault();
+  document.activeElement.blur();
+  showHome();
+});
+outlineList.addEventListener('mousedown', e => { if (e.target !== outlineField || !outlineEditing) e.preventDefault(); });
+outlineList.addEventListener('click', e => {
+  const n = e.target.closest('.orow')?._node;
+  if (!n || n === outlineEditing) return;
+  document.activeElement.blur();
+  if (!all.includes(n)) return;
+  if (e.target.tagName === 'I') {
+    select(n);
+    toggleFold(n);
+  } else if (n === selected) {
+    startOutlineEdit(n);
+  } else {
+    toolsOpen = false;
+    select(n);
+  }
+});
+outlineList.addEventListener('input', () => {
+  const n = outlineEditing;
+  if (!n) return;
+  n.text = outlineField.innerText;
+  n.textEl.textContent = n.text;
+  render();
+});
+outlineList.addEventListener('focusout', () => { if (outlineEditing) finishOutlineEdit(); });
+outlineList.addEventListener('keydown', e => {
+  const n = outlineEditing;
+  if (!n || e.isComposing) return;
+  if (e.key === 'Enter' && !e.shiftKey || e.key === 'Tab') {
+    e.preventDefault();
+    e.stopPropagation();
+    outlineField.blur();
+    if (selected !== n) return;
+    viaOutline = true;
+    if (e.key === 'Tab') addChild(n);
+    else addSibling(n);
+    viaOutline = false;
+  } else if (e.key === 'Escape') {
+    e.preventDefault();
+    e.stopPropagation();
+    cancelEdit = true;
+    outlineField.blur();
+  }
+});
 themeToggle.addEventListener('click', () => {
   dark = !dark;
   try { localStorage.setItem(THEME_KEY, dark ? 'dark' : 'light'); } catch {}
@@ -1693,6 +1970,10 @@ customColor.addEventListener('change', commit);
 
 document.addEventListener('keydown', e => {
   if (dlg.open || !root) return;
+  if (!homeEl.hidden) {
+    if (e.key === 'Escape') hideHome();
+    return;
+  }
   if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 's') {
     e.preventDefault();
     document.activeElement.blur();
@@ -1705,7 +1986,7 @@ document.addEventListener('keydown', e => {
     findNode();
     return;
   }
-  if (e.target === titleInput || e.target === langSelect) return;
+  if (e.target === titleInput || e.target === langSelect || outlineEl.contains(e.target)) return;
   if (editing) {
     const n = editing;
     if (e.key === 'Enter' && !e.shiftKey) {
@@ -1747,7 +2028,7 @@ document.addEventListener('keydown', e => {
 });
 
 document.addEventListener('paste', e => {
-  if (dlg.open || !root || e.target === titleInput) return;
+  if (dlg.open || !root || !homeEl.hidden || e.target === titleInput || outlineEl.contains(e.target)) return;
   const text = e.clipboardData?.getData('text/plain') ?? '';
   if (editing) {
     if (text.split(/\r?\n/).filter(line => line.trim()).length < 2) return;
@@ -1872,8 +2153,13 @@ loadStore();
 addEventListener('hashchange', init);
 applyMinimap();
 applySide(readFlag(SIDE_KEY));
+applyOutline(readOutline());
 requestAnimationFrame(loop);
-init().then(() => { if (!readFlag(TOUR_KEY)) showTour(0); });
+const startAtHome = !location.hash && Object.keys(store.maps).length > 1;
+init().then(() => {
+  if (startAtHome) showHome();
+  if (!readFlag(TOUR_KEY)) showTour(0);
+});
 </script>
 </body>
 </html>
