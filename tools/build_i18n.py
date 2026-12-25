@@ -6,7 +6,7 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-BASE = 'https://taetaetae.github.io/ideatail/'
+BASE = 'https://taetaetae.github.io/mindmap/'
 DEFAULT_LANG = 'ko'
 KOREAN_FONTS = '"Apple SD Gothic Neo","Pretendard","Malgun Gothic",sans-serif'
 LANGS = {
