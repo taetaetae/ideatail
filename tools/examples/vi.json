@@ -1,366 +1,366 @@
 {
-  "brand": "Ideatail",
-  "start": "Bắt đầu với sơ đồ trống",
-  "guide": "Giới thiệu và cách dùng",
-  "examples": "Ví dụ mẫu",
-  "index_title": "Ví dụ sơ đồ tư duy — 8 mẫu sơ đồ tư duy miễn phí, mở ra sửa ngay",
-  "index_description": "Ghi chép đọc sách, biên bản họp, kế hoạch dự án, ôn thi, du lịch, brainstorming, phân tích SWOT, việc cần làm trong tuần. Tổng hợp ví dụ và mẫu sơ đồ tư duy miễn phí, mở ra là sửa được theo nội dung của bạn mà không cần đăng nhập.",
-  "index_h1": "Ví dụ sơ đồ tư duy mở ra là sửa được ngay",
-  "index_lead": "Chưa biết bắt đầu từ đâu với trang trống? Hãy xuất phát từ một ví dụ. Khi mở ví dụ bạn thích, một bản sao sẽ được tạo trong trình duyệt của bạn và bạn có thể sửa theo nội dung của mình ngay mà không cần đăng nhập.",
-  "open": "Mở và chỉnh sửa",
-  "more": "Xem toàn bộ cấu trúc",
-  "detail_title": "Mẫu sơ đồ tư duy {title} — Miễn phí, chỉnh sửa ngay",
-  "detail_h1": "Mẫu sơ đồ tư duy {title}",
-  "structure": "Cấu trúc của sơ đồ này",
-  "how": "Cách sử dụng",
-  "how_steps": [
-    "Bấm Mở và chỉnh sửa, ví dụ này sẽ mở ra dưới dạng bản sao trong trình duyệt của bạn. Không cần đăng ký hay đăng nhập.",
-    "Nhấp vào nút để thay bằng nội dung của bạn, nhấn Tab để thêm nhánh con và Enter để thêm nhánh cùng cấp.",
-    "Sơ đồ hoàn chỉnh có thể chia sẻ bằng một đường liên kết hoặc xuất ra hình ảnh, PDF, Markdown."
-  ],
-  "others": "Ví dụ khác",
-  "footer": "Ideatail là công cụ vẽ sơ đồ tư duy online miễn phí, không cần đăng nhập. Sơ đồ chỉ được lưu trong trình duyệt của bạn.",
-  "items": [
-    {
-      "slug": "reading-notes",
-      "title": "Ghi chép đọc sách",
-      "summary": "Gói gọn nội dung chính, câu văn ấn tượng, suy nghĩ của bạn và việc cần thực hành từ một cuốn sách vào một trang.",
-      "description": "Đọc xong một cuốn sách mà chỉ ghi lại cốt truyện thì rất nhanh quên. Sơ đồ tư duy ghi chép đọc sách này chia thành năm phần: thông tin sách, nội dung chính, câu văn ấn tượng, suy nghĩ của tôi và việc cần làm, nên khi xem lại bạn sẽ thấy ngay ý chính của sách và điều mình thu được. Bạn cũng có thể dùng làm dàn ý trước khi viết cảm nhận hay bài điểm sách.",
-      "tree": [
-        "Ghi chép đọc sách",
-        [
-          "Thông tin sách",
-          "Tên sách",
-          "Tác giả",
-          "Thời gian đọc"
-        ],
-        [
-          "Nội dung chính",
-          "Luận điểm 1",
-          "Luận điểm 2",
-          "Luận điểm 3"
-        ],
-        [
-          "Câu văn ấn tượng",
-          "Trích dẫn và số trang",
-          "Lý do đánh dấu"
-        ],
-        [
-          "Suy nghĩ của tôi",
-          "Điểm đồng tình",
-          "Điểm không đồng tình",
-          "Cần tìm hiểu thêm"
-        ],
-        [
-          "Việc cần làm",
-          "Thử ngay tuần này",
-          "Tạo thành thói quen"
-        ]
-      ]
-    },
-    {
-      "slug": "meeting-notes",
-      "title": "Biên bản họp",
-      "summary": "Cấu trúc giúp ghi ngay trong cuộc họp: chương trình, nội dung thảo luận, quyết định và việc cần làm.",
-      "description": "Họp xong mà vẫn mơ hồ đã quyết định gì, ai phải làm gì là chuyện thường gặp. Sơ đồ tư duy biên bản họp này chia nhánh theo thông tin cuộc họp, chương trình, nội dung thảo luận, quyết định và việc cần làm để bạn ghi lại ngay trong lúc họp. Họp xong, chỉ cần chia sẻ đường liên kết là đã có biên bản.",
-      "tree": [
-        "Biên bản họp",
-        [
-          "Thông tin cuộc họp",
-          "Thời gian",
-          "Người tham dự",
-          "Mục đích"
-        ],
-        [
-          "Chương trình họp",
-          "Vấn đề 1",
-          "Vấn đề 2",
-          "Vấn đề 3"
-        ],
-        [
-          "Nội dung thảo luận",
-          "Ý kiến đưa ra",
-          "Điểm tranh luận",
-          "Điều cần xác minh"
-        ],
-        [
-          "Quyết định",
-          "Quyết định 1",
-          "Quyết định 2"
-        ],
-        [
-          "Việc cần làm",
-          "Người phụ trách, hạn chót",
-          "Lịch họp tiếp theo"
-        ]
-      ]
-    },
-    {
-      "slug": "project-plan",
-      "title": "Kế hoạch dự án",
-      "summary": "Trải mục tiêu, phạm vi, tiến độ, vai trò và rủi ro trên một trang để nắm toàn cảnh dự án.",
-      "description": "Khi bắt đầu dự án, nếu mục tiêu, phạm vi và tiến độ nằm rải rác ở nhiều tài liệu thì khó thấy được bức tranh chung. Sơ đồ tư duy kế hoạch dự án này trải mục tiêu, phạm vi, tiến độ, vai trò, rủi ro và cách trao đổi trên một trang, giúp bạn dễ rà soát xem còn thiếu gì. Hãy dùng làm tài liệu họp khởi động hoặc bản nháp đề án.",
-      "tree": [
-        "Kế hoạch dự án",
-        [
-          "Mục tiêu",
-          "Vấn đề cần giải quyết",
-          "Tiêu chí thành công"
-        ],
-        [
-          "Phạm vi",
-          "Trong phạm vi",
-          "Ngoài phạm vi"
-        ],
-        [
-          "Tiến độ",
-          [
-            "GĐ 1: Chuẩn bị",
-            "Tổng hợp yêu cầu"
-          ],
-          [
-            "GĐ 2: Triển khai",
-            "Kiểm tra giữa kỳ"
-          ],
-          [
-            "GĐ 3: Hoàn tất",
-            "Rút kinh nghiệm"
-          ]
-        ],
-        [
-          "Vai trò",
-          "Người chịu trách nhiệm",
-          "Người thực hiện",
-          "Người duyệt"
-        ],
-        [
-          "Rủi ro",
-          "Chậm tiến độ",
-          "Thiếu nhân lực",
-          "Cách ứng phó"
-        ],
-        [
-          "Cách trao đổi",
-          "Họp định kỳ",
-          "Cập nhật tiến độ"
-        ]
-      ]
-    },
-    {
-      "slug": "study-plan",
-      "title": "Kế hoạch ôn thi",
-      "summary": "Quản lý toàn bộ việc ôn thi theo phạm vi từng môn, phần còn yếu và kế hoạch từng tuần.",
-      "description": "Phạm vi thi càng rộng càng khó quyết định nên học gì trước. Sơ đồ tư duy kế hoạch ôn thi này chia thành thông tin kỳ thi, phạm vi từng môn, phần còn yếu, kế hoạch theo tuần và phương pháp học, giúp bạn nhìn rõ toàn bộ quá trình chuẩn bị. Hãy thêm các chương vào nhánh môn học và đổi màu những chương đã ôn xong.",
-      "tree": [
-        "Kế hoạch ôn thi",
-        [
-          "Thông tin kỳ thi",
-          "Ngày thi",
-          "Phạm vi thi",
-          "Điểm mục tiêu"
-        ],
-        [
-          "Phạm vi từng môn",
-          [
-            "Môn 1",
-            "Chương 1",
-            "Chương 2"
-          ],
-          [
-            "Môn 2",
-            "Chương 1",
-            "Chương 2"
-          ],
-          [
-            "Môn 3",
-            "Chương 1",
-            "Chương 2"
-          ]
-        ],
-        [
-          "Phần còn yếu",
-          "Dạng bài hay sai",
-          "Khái niệm dễ nhầm"
-        ],
-        [
-          "Kế hoạch theo tuần",
-          "Còn 3 tuần: hệ thống lý thuyết",
-          "Còn 2 tuần: luyện đề",
-          "Còn 1 tuần: ôn câu sai",
-          "Hôm trước: xem tóm tắt"
-        ],
-        [
-          "Phương pháp học",
-          "Làm ghi chú tóm tắt",
-          "Giải đề các năm",
-          "Giảng lại thành tiếng"
-        ]
-      ]
-    },
-    {
-      "slug": "travel-plan",
-      "title": "Kế hoạch du lịch",
-      "summary": "Sắp xếp chuyến đi theo các nhánh lịch trình, di chuyển, chỗ ở, điểm tham quan, hành lý và ngân sách.",
-      "description": "Chuẩn bị đi du lịch có rất nhiều thứ phải lo, từ vé máy bay, chỗ ở, lịch trình đến hành lý. Sơ đồ tư duy kế hoạch du lịch này chia nhánh theo thông tin chung, di chuyển, chỗ ở, điểm tham quan, đồ mang theo và ngân sách để bạn kiểm tra không bỏ sót gì. Bạn cũng có thể gửi đường liên kết cho bạn đồng hành để cùng điền thêm.",
-      "tree": [
-        "Kế hoạch du lịch",
-        [
-          "Thông tin chung",
-          "Điểm đến",
-          "Ngày đi",
-          "Người đi cùng"
-        ],
-        [
-          "Di chuyển",
-          "Chiều đi",
-          "Chiều về",
-          "Đi lại tại chỗ"
-        ],
-        [
-          "Chỗ ở",
-          "Vị trí",
-          "Nhận và trả phòng",
-          "Mã đặt phòng"
-        ],
-        [
-          "Điểm tham quan",
-          [
-            "Ngày 1",
-            "Buổi sáng",
-            "Buổi chiều"
-          ],
-          [
-            "Ngày 2",
-            "Buổi sáng",
-            "Buổi chiều"
-          ],
-          "Phương án khi mưa"
-        ],
-        [
-          "Đồ mang theo",
-          "Hộ chiếu, CCCD",
-          "Sạc điện thoại",
-          "Thuốc dự phòng",
-          "Quần áo"
-        ],
-        [
-          "Ngân sách",
-          "Chi phí đi lại",
-          "Tiền phòng",
-          "Tiền ăn",
-          "Tiền dự phòng"
-        ]
-      ]
-    },
-    {
-      "slug": "brainstorming",
-      "title": "Brainstorming",
-      "summary": "Đặt chủ đề ở giữa rồi mở rộng suy nghĩ sang vấn đề, đối tượng, ý tưởng, đánh giá và bước tiếp theo.",
-      "description": "Khi họp tìm ý tưởng, nếu nghĩ gì ghi nấy thì rất dễ bị rời rạc. Sơ đồ tư duy brainstorming (động não) này được thiết kế để bạn ghi vấn đề cần giải quyết và đối tượng trước, sau đó tự do liệt kê ý tưởng, rồi lọc theo tiêu chí đánh giá và đi đến bước tiếp theo. Chỉ với Tab và Enter, bạn có thể thêm nhánh ý tưởng thật nhanh.",
-      "tree": [
-        "Brainstorming",
-        [
-          "Vấn đề cần giải quyết",
-          "Điều đang bất tiện",
-          "Vì sao quan trọng"
-        ],
-        [
-          "Đối tượng",
-          "Dành cho ai",
-          "Họ muốn gì"
-        ],
-        [
-          "Ý tưởng",
-          "Ý tưởng 1",
-          "Ý tưởng 2",
-          "Ý tưởng 3",
-          "Ý tưởng táo bạo"
-        ],
-        [
-          "Tiêu chí đánh giá",
-          "Hiệu quả",
-          "Công sức bỏ ra",
-          "Tính mới"
-        ],
-        [
-          "Bước tiếp theo",
-          "Chọn ý tưởng tốt nhất",
-          "Thử ở quy mô nhỏ",
-          "Lấy ý kiến"
-        ]
-      ]
-    },
-    {
-      "slug": "swot-analysis",
-      "title": "Phân tích SWOT",
-      "summary": "Khung phân tích chia thành điểm mạnh, điểm yếu, cơ hội, thách thức và nối sang chiến lược.",
-      "description": "Phân tích SWOT là phương pháp đánh giá tình hình hiện tại qua bốn yếu tố: điểm mạnh, điểm yếu, cơ hội và thách thức. Sơ đồ tư duy phân tích SWOT này đã đặt sẵn câu hỏi gợi ý cho từng phần, kèm theo nhánh chuyển kết quả phân tích thành chiến lược. Bạn có thể dùng cho kế hoạch kinh doanh, bài thuyết trình hay định hướng nghề nghiệp.",
-      "tree": [
-        "Phân tích SWOT",
-        [
-          "Điểm mạnh",
-          "Việc ta làm tốt",
-          "Điều khó bị bắt chước"
-        ],
-        [
-          "Điểm yếu",
-          "Nguồn lực còn thiếu",
-          "Điểm cần cải thiện"
-        ],
-        [
-          "Cơ hội",
-          "Thay đổi của thị trường",
-          "Nhu cầu mới"
-        ],
-        [
-          "Thách thức",
-          "Đối thủ cạnh tranh",
-          "Thay đổi quy định, môi trường"
-        ],
-        [
-          "Chiến lược",
-          "Dùng điểm mạnh nắm cơ hội",
-          "Khắc phục điểm yếu",
-          "Phòng ngừa thách thức"
-        ]
-      ]
-    },
-    {
-      "slug": "weekly-todo",
-      "title": "Việc cần làm trong tuần",
-      "summary": "Gom mục tiêu tuần, công việc, lịch cá nhân, việc đang trì hoãn và phần nhìn lại vào một trang.",
-      "description": "Danh sách việc cần làm càng dài càng khó thấy việc nào quan trọng. Sơ đồ tư duy việc cần làm trong tuần này để bạn ghi mục tiêu tuần trước, chia nhánh công việc, cá nhân, việc trì hoãn, rồi dành một nhánh để nhìn lại vào cuối tuần. Việc đã xong thì xóa hoặc đổi màu, và mỗi tuần hãy nhân bản sơ đồ để bắt đầu lại.",
-      "tree": [
-        "Việc cần làm trong tuần",
-        [
-          "Mục tiêu tuần này",
-          "Việc quan trọng nhất",
-          "Nên hoàn thành thêm"
-        ],
-        [
-          "Công việc",
-          "Việc có hạn chót",
-          "Họp",
-          "Cần phản hồi"
-        ],
-        [
-          "Cá nhân",
-          "Tập thể dục",
-          "Cuộc hẹn",
-          "Việc nhà"
-        ],
-        [
-          "Việc trì hoãn",
-          "Một việc hoãn lâu",
-          "Chuyển sang tuần sau"
-        ],
-        [
-          "Nhìn lại",
-          "Điều làm tốt",
-          "Điều chưa tốt",
-          "Thay đổi tuần sau"
-        ]
-      ]
-    }
-  ]
+ "brand": "Sơ đồ tư duy",
+ "start": "Bắt đầu với sơ đồ trống",
+ "guide": "Giới thiệu và cách dùng",
+ "examples": "Ví dụ mẫu",
+ "index_title": "Ví dụ sơ đồ tư duy — 8 mẫu sơ đồ tư duy miễn phí, mở ra sửa ngay",
+ "index_description": "Ghi chép đọc sách, biên bản họp, kế hoạch dự án, ôn thi, du lịch, brainstorming, phân tích SWOT, việc cần làm trong tuần. Tổng hợp ví dụ và mẫu sơ đồ tư duy miễn phí, mở ra là sửa được theo nội dung của bạn mà không cần đăng nhập.",
+ "index_h1": "Ví dụ sơ đồ tư duy mở ra là sửa được ngay",
+ "index_lead": "Chưa biết bắt đầu từ đâu với trang trống? Hãy xuất phát từ một ví dụ. Khi mở ví dụ bạn thích, một bản sao sẽ được tạo trong trình duyệt của bạn và bạn có thể sửa theo nội dung của mình ngay mà không cần đăng nhập.",
+ "open": "Mở và chỉnh sửa",
+ "more": "Xem toàn bộ cấu trúc",
+ "detail_title": "Mẫu sơ đồ tư duy {title} — Miễn phí, chỉnh sửa ngay",
+ "detail_h1": "Mẫu sơ đồ tư duy {title}",
+ "structure": "Cấu trúc của sơ đồ này",
+ "how": "Cách sử dụng",
+ "how_steps": [
+  "Bấm Mở và chỉnh sửa, ví dụ này sẽ mở ra dưới dạng bản sao trong trình duyệt của bạn. Không cần đăng ký hay đăng nhập.",
+  "Nhấp vào nút để thay bằng nội dung của bạn, nhấn Tab để thêm nhánh con và Enter để thêm nhánh cùng cấp.",
+  "Sơ đồ hoàn chỉnh có thể chia sẻ bằng một đường liên kết hoặc xuất ra hình ảnh, PDF, Markdown."
+ ],
+ "others": "Ví dụ khác",
+ "footer": "Sơ đồ tư duy là công cụ vẽ sơ đồ tư duy online miễn phí, không cần đăng nhập. Sơ đồ chỉ được lưu trong trình duyệt của bạn.",
+ "items": [
+  {
+   "slug": "reading-notes",
+   "title": "Ghi chép đọc sách",
+   "summary": "Gói gọn nội dung chính, câu văn ấn tượng, suy nghĩ của bạn và việc cần thực hành từ một cuốn sách vào một trang.",
+   "description": "Đọc xong một cuốn sách mà chỉ ghi lại cốt truyện thì rất nhanh quên. Sơ đồ tư duy ghi chép đọc sách này chia thành năm phần: thông tin sách, nội dung chính, câu văn ấn tượng, suy nghĩ của tôi và việc cần làm, nên khi xem lại bạn sẽ thấy ngay ý chính của sách và điều mình thu được. Bạn cũng có thể dùng làm dàn ý trước khi viết cảm nhận hay bài điểm sách.",
+   "tree": [
+    "Ghi chép đọc sách",
+    [
+     "Thông tin sách",
+     "Tên sách",
+     "Tác giả",
+     "Thời gian đọc"
+    ],
+    [
+     "Nội dung chính",
+     "Luận điểm 1",
+     "Luận điểm 2",
+     "Luận điểm 3"
+    ],
+    [
+     "Câu văn ấn tượng",
+     "Trích dẫn và số trang",
+     "Lý do đánh dấu"
+    ],
+    [
+     "Suy nghĩ của tôi",
+     "Điểm đồng tình",
+     "Điểm không đồng tình",
+     "Cần tìm hiểu thêm"
+    ],
+    [
+     "Việc cần làm",
+     "Thử ngay tuần này",
+     "Tạo thành thói quen"
+    ]
+   ]
+  },
+  {
+   "slug": "meeting-notes",
+   "title": "Biên bản họp",
+   "summary": "Cấu trúc giúp ghi ngay trong cuộc họp: chương trình, nội dung thảo luận, quyết định và việc cần làm.",
+   "description": "Họp xong mà vẫn mơ hồ đã quyết định gì, ai phải làm gì là chuyện thường gặp. Sơ đồ tư duy biên bản họp này chia nhánh theo thông tin cuộc họp, chương trình, nội dung thảo luận, quyết định và việc cần làm để bạn ghi lại ngay trong lúc họp. Họp xong, chỉ cần chia sẻ đường liên kết là đã có biên bản.",
+   "tree": [
+    "Biên bản họp",
+    [
+     "Thông tin cuộc họp",
+     "Thời gian",
+     "Người tham dự",
+     "Mục đích"
+    ],
+    [
+     "Chương trình họp",
+     "Vấn đề 1",
+     "Vấn đề 2",
+     "Vấn đề 3"
+    ],
+    [
+     "Nội dung thảo luận",
+     "Ý kiến đưa ra",
+     "Điểm tranh luận",
+     "Điều cần xác minh"
+    ],
+    [
+     "Quyết định",
+     "Quyết định 1",
+     "Quyết định 2"
+    ],
+    [
+     "Việc cần làm",
+     "Người phụ trách, hạn chót",
+     "Lịch họp tiếp theo"
+    ]
+   ]
+  },
+  {
+   "slug": "project-plan",
+   "title": "Kế hoạch dự án",
+   "summary": "Trải mục tiêu, phạm vi, tiến độ, vai trò và rủi ro trên một trang để nắm toàn cảnh dự án.",
+   "description": "Khi bắt đầu dự án, nếu mục tiêu, phạm vi và tiến độ nằm rải rác ở nhiều tài liệu thì khó thấy được bức tranh chung. Sơ đồ tư duy kế hoạch dự án này trải mục tiêu, phạm vi, tiến độ, vai trò, rủi ro và cách trao đổi trên một trang, giúp bạn dễ rà soát xem còn thiếu gì. Hãy dùng làm tài liệu họp khởi động hoặc bản nháp đề án.",
+   "tree": [
+    "Kế hoạch dự án",
+    [
+     "Mục tiêu",
+     "Vấn đề cần giải quyết",
+     "Tiêu chí thành công"
+    ],
+    [
+     "Phạm vi",
+     "Trong phạm vi",
+     "Ngoài phạm vi"
+    ],
+    [
+     "Tiến độ",
+     [
+      "GĐ 1: Chuẩn bị",
+      "Tổng hợp yêu cầu"
+     ],
+     [
+      "GĐ 2: Triển khai",
+      "Kiểm tra giữa kỳ"
+     ],
+     [
+      "GĐ 3: Hoàn tất",
+      "Rút kinh nghiệm"
+     ]
+    ],
+    [
+     "Vai trò",
+     "Người chịu trách nhiệm",
+     "Người thực hiện",
+     "Người duyệt"
+    ],
+    [
+     "Rủi ro",
+     "Chậm tiến độ",
+     "Thiếu nhân lực",
+     "Cách ứng phó"
+    ],
+    [
+     "Cách trao đổi",
+     "Họp định kỳ",
+     "Cập nhật tiến độ"
+    ]
+   ]
+  },
+  {
+   "slug": "study-plan",
+   "title": "Kế hoạch ôn thi",
+   "summary": "Quản lý toàn bộ việc ôn thi theo phạm vi từng môn, phần còn yếu và kế hoạch từng tuần.",
+   "description": "Phạm vi thi càng rộng càng khó quyết định nên học gì trước. Sơ đồ tư duy kế hoạch ôn thi này chia thành thông tin kỳ thi, phạm vi từng môn, phần còn yếu, kế hoạch theo tuần và phương pháp học, giúp bạn nhìn rõ toàn bộ quá trình chuẩn bị. Hãy thêm các chương vào nhánh môn học và đổi màu những chương đã ôn xong.",
+   "tree": [
+    "Kế hoạch ôn thi",
+    [
+     "Thông tin kỳ thi",
+     "Ngày thi",
+     "Phạm vi thi",
+     "Điểm mục tiêu"
+    ],
+    [
+     "Phạm vi từng môn",
+     [
+      "Môn 1",
+      "Chương 1",
+      "Chương 2"
+     ],
+     [
+      "Môn 2",
+      "Chương 1",
+      "Chương 2"
+     ],
+     [
+      "Môn 3",
+      "Chương 1",
+      "Chương 2"
+     ]
+    ],
+    [
+     "Phần còn yếu",
+     "Dạng bài hay sai",
+     "Khái niệm dễ nhầm"
+    ],
+    [
+     "Kế hoạch theo tuần",
+     "Còn 3 tuần: hệ thống lý thuyết",
+     "Còn 2 tuần: luyện đề",
+     "Còn 1 tuần: ôn câu sai",
+     "Hôm trước: xem tóm tắt"
+    ],
+    [
+     "Phương pháp học",
+     "Làm ghi chú tóm tắt",
+     "Giải đề các năm",
+     "Giảng lại thành tiếng"
+    ]
+   ]
+  },
+  {
+   "slug": "travel-plan",
+   "title": "Kế hoạch du lịch",
+   "summary": "Sắp xếp chuyến đi theo các nhánh lịch trình, di chuyển, chỗ ở, điểm tham quan, hành lý và ngân sách.",
+   "description": "Chuẩn bị đi du lịch có rất nhiều thứ phải lo, từ vé máy bay, chỗ ở, lịch trình đến hành lý. Sơ đồ tư duy kế hoạch du lịch này chia nhánh theo thông tin chung, di chuyển, chỗ ở, điểm tham quan, đồ mang theo và ngân sách để bạn kiểm tra không bỏ sót gì. Bạn cũng có thể gửi đường liên kết cho bạn đồng hành để cùng điền thêm.",
+   "tree": [
+    "Kế hoạch du lịch",
+    [
+     "Thông tin chung",
+     "Điểm đến",
+     "Ngày đi",
+     "Người đi cùng"
+    ],
+    [
+     "Di chuyển",
+     "Chiều đi",
+     "Chiều về",
+     "Đi lại tại chỗ"
+    ],
+    [
+     "Chỗ ở",
+     "Vị trí",
+     "Nhận và trả phòng",
+     "Mã đặt phòng"
+    ],
+    [
+     "Điểm tham quan",
+     [
+      "Ngày 1",
+      "Buổi sáng",
+      "Buổi chiều"
+     ],
+     [
+      "Ngày 2",
+      "Buổi sáng",
+      "Buổi chiều"
+     ],
+     "Phương án khi mưa"
+    ],
+    [
+     "Đồ mang theo",
+     "Hộ chiếu, CCCD",
+     "Sạc điện thoại",
+     "Thuốc dự phòng",
+     "Quần áo"
+    ],
+    [
+     "Ngân sách",
+     "Chi phí đi lại",
+     "Tiền phòng",
+     "Tiền ăn",
+     "Tiền dự phòng"
+    ]
+   ]
+  },
+  {
+   "slug": "brainstorming",
+   "title": "Brainstorming",
+   "summary": "Đặt chủ đề ở giữa rồi mở rộng suy nghĩ sang vấn đề, đối tượng, ý tưởng, đánh giá và bước tiếp theo.",
+   "description": "Khi họp tìm ý tưởng, nếu nghĩ gì ghi nấy thì rất dễ bị rời rạc. Sơ đồ tư duy brainstorming (động não) này được thiết kế để bạn ghi vấn đề cần giải quyết và đối tượng trước, sau đó tự do liệt kê ý tưởng, rồi lọc theo tiêu chí đánh giá và đi đến bước tiếp theo. Chỉ với Tab và Enter, bạn có thể thêm nhánh ý tưởng thật nhanh.",
+   "tree": [
+    "Brainstorming",
+    [
+     "Vấn đề cần giải quyết",
+     "Điều đang bất tiện",
+     "Vì sao quan trọng"
+    ],
+    [
+     "Đối tượng",
+     "Dành cho ai",
+     "Họ muốn gì"
+    ],
+    [
+     "Ý tưởng",
+     "Ý tưởng 1",
+     "Ý tưởng 2",
+     "Ý tưởng 3",
+     "Ý tưởng táo bạo"
+    ],
+    [
+     "Tiêu chí đánh giá",
+     "Hiệu quả",
+     "Công sức bỏ ra",
+     "Tính mới"
+    ],
+    [
+     "Bước tiếp theo",
+     "Chọn ý tưởng tốt nhất",
+     "Thử ở quy mô nhỏ",
+     "Lấy ý kiến"
+    ]
+   ]
+  },
+  {
+   "slug": "swot-analysis",
+   "title": "Phân tích SWOT",
+   "summary": "Khung phân tích chia thành điểm mạnh, điểm yếu, cơ hội, thách thức và nối sang chiến lược.",
+   "description": "Phân tích SWOT là phương pháp đánh giá tình hình hiện tại qua bốn yếu tố: điểm mạnh, điểm yếu, cơ hội và thách thức. Sơ đồ tư duy phân tích SWOT này đã đặt sẵn câu hỏi gợi ý cho từng phần, kèm theo nhánh chuyển kết quả phân tích thành chiến lược. Bạn có thể dùng cho kế hoạch kinh doanh, bài thuyết trình hay định hướng nghề nghiệp.",
+   "tree": [
+    "Phân tích SWOT",
+    [
+     "Điểm mạnh",
+     "Việc ta làm tốt",
+     "Điều khó bị bắt chước"
+    ],
+    [
+     "Điểm yếu",
+     "Nguồn lực còn thiếu",
+     "Điểm cần cải thiện"
+    ],
+    [
+     "Cơ hội",
+     "Thay đổi của thị trường",
+     "Nhu cầu mới"
+    ],
+    [
+     "Thách thức",
+     "Đối thủ cạnh tranh",
+     "Thay đổi quy định, môi trường"
+    ],
+    [
+     "Chiến lược",
+     "Dùng điểm mạnh nắm cơ hội",
+     "Khắc phục điểm yếu",
+     "Phòng ngừa thách thức"
+    ]
+   ]
+  },
+  {
+   "slug": "weekly-todo",
+   "title": "Việc cần làm trong tuần",
+   "summary": "Gom mục tiêu tuần, công việc, lịch cá nhân, việc đang trì hoãn và phần nhìn lại vào một trang.",
+   "description": "Danh sách việc cần làm càng dài càng khó thấy việc nào quan trọng. Sơ đồ tư duy việc cần làm trong tuần này để bạn ghi mục tiêu tuần trước, chia nhánh công việc, cá nhân, việc trì hoãn, rồi dành một nhánh để nhìn lại vào cuối tuần. Việc đã xong thì xóa hoặc đổi màu, và mỗi tuần hãy nhân bản sơ đồ để bắt đầu lại.",
+   "tree": [
+    "Việc cần làm trong tuần",
+    [
+     "Mục tiêu tuần này",
+     "Việc quan trọng nhất",
+     "Nên hoàn thành thêm"
+    ],
+    [
+     "Công việc",
+     "Việc có hạn chót",
+     "Họp",
+     "Cần phản hồi"
+    ],
+    [
+     "Cá nhân",
+     "Tập thể dục",
+     "Cuộc hẹn",
+     "Việc nhà"
+    ],
+    [
+     "Việc trì hoãn",
+     "Một việc hoãn lâu",
+     "Chuyển sang tuần sau"
+    ],
+    [
+     "Nhìn lại",
+     "Điều làm tốt",
+     "Điều chưa tốt",
+     "Thay đổi tuần sau"
+    ]
+   ]
+  }
+ ]
 }

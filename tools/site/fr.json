@@ -4,14 +4,14 @@
  "nav_guide": "Guide",
  "privacy": "Politique de confidentialité",
  "contact": "Contact",
- "privacy_title": "Politique de confidentialité | Ideatail",
- "privacy_description": "Ideatail est un outil de cartes mentales sans compte ni stockage sur serveur. Cette page explique ce qui est enregistré, où, et ce qui est transmis.",
+ "privacy_title": "Politique de confidentialité — Carte Mentale",
+ "privacy_description": "Ce site est un outil de cartes mentales sans compte ni stockage sur serveur. Cette page explique ce qui est enregistré, où, et ce qui est transmis.",
  "privacy_updated": "Date d’entrée en vigueur : 26 décembre 2026",
- "privacy_lead": "Ideatail ne demande aucune inscription et n’envoie pas vos cartes mentales à un serveur. Cette page explique quelles informations sont conservées et où.",
+ "privacy_lead": "Ce site ne demande aucune inscription et n’envoie pas vos cartes mentales à un serveur. Cette page explique quelles informations sont conservées et où.",
  "sections": [
   [
    "Données personnelles collectées",
-   "Ideatail ne collecte aucune donnée personnelle telle que votre nom, votre adresse e-mail ou votre numéro de téléphone. Il n’y a pas de compte, donc pas d’identifiants de connexion non plus."
+   "Ce site ne collecte aucune donnée personnelle telle que votre nom, votre adresse e-mail ou votre numéro de téléphone. Il n’y a pas de compte, donc pas d’identifiants de connexion non plus."
   ],
   [
    "Où vos cartes sont enregistrées",
@@ -33,5 +33,8 @@
    "Contact et modifications",
    "Pour toute question, utilisez le lien Contact ci-dessous (tickets du dépôt GitHub). Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date d’entrée en vigueur."
   ]
- ]
+ ],
+ "menu": "Menu",
+ "theme_dark": "☀ Clair",
+ "theme_light": "☾ Sombre"
 }

@@ -4,14 +4,14 @@
  "nav_guide": "Panduan",
  "privacy": "Kebijakan Privasi",
  "contact": "Kontak",
- "privacy_title": "Kebijakan Privasi | Ideatail",
- "privacy_description": "Ideatail adalah alat peta pikiran tanpa akun dan tanpa penyimpanan di server. Halaman ini menjelaskan apa yang disimpan, di mana, dan apa yang dikirim.",
+ "privacy_title": "Kebijakan Privasi — Peta Pikiran",
+ "privacy_description": "Situs ini adalah alat peta pikiran tanpa akun dan tanpa penyimpanan di server. Halaman ini menjelaskan apa yang disimpan, di mana, dan apa yang dikirim.",
  "privacy_updated": "Tanggal berlaku: 26 Desember 2026",
- "privacy_lead": "Ideatail tidak memerlukan pendaftaran dan tidak mengirim peta pikiran yang Anda buat ke server. Halaman ini menjelaskan informasi apa yang tersimpan dan di mana.",
+ "privacy_lead": "Situs ini tidak memerlukan pendaftaran dan tidak mengirim peta pikiran yang Anda buat ke server. Halaman ini menjelaskan informasi apa yang tersimpan dan di mana.",
  "sections": [
   [
    "Data pribadi yang kami kumpulkan",
-   "Ideatail tidak mengumpulkan data pribadi seperti nama, alamat email, atau nomor telepon. Tidak ada akun, sehingga tidak ada data login juga."
+   "Situs ini tidak mengumpulkan data pribadi seperti nama, alamat email, atau nomor telepon. Tidak ada akun, sehingga tidak ada data login juga."
   ],
   [
    "Tempat peta pikiran disimpan",
@@ -33,5 +33,8 @@
    "Kontak dan perubahan",
    "Untuk pertanyaan, gunakan tautan Kontak di bawah (issue di repositori GitHub). Jika kebijakan ini berubah, versi barunya akan dimuat di halaman ini beserta tanggal berlakunya."
   ]
- ]
+ ],
+ "menu": "Menu",
+ "theme_dark": "☀ Terang",
+ "theme_light": "☾ Gelap"
 }

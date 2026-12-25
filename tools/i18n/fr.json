@@ -1,8 +1,5 @@
 {
- "마인드맵 — 로그인 없이 바로 그리고 링크 하나로 공유하는 무료 온라인 마인드맵 | Ideatail": "Carte Mentale — Créer une carte mentale en ligne gratuite, sans inscription, à partager par un lien | Ideatail",
  "백지 한가운데 주제에서 Tab 한 번으로 가지를 뻗는 무료 온라인 마인드맵. 로그인 없이 바로 쓰고, 링크 하나로 공유하며 비밀번호로 잠글 수 있습니다. 이미지·PDF·마크다운 내보내기와 다크 모드를 지원합니다.": "Un outil gratuit de carte mentale en ligne qui part d’un seul sujet sur une page blanche. Appuyez sur Tab pour créer des branches, partagez par un simple lien et protégez-le par mot de passe. Sans inscription. Export en PNG, PDF et Markdown, avec mode sombre.",
- "<h1>Ideatail 마인드맵</h1>": "<h1>Ideatail — Carte Mentale</h1>",
- "소개와 사용법": "Présentation et guide",
  "제목 없는 맵": "Carte sans titre",
  "맵 제목": "Titre de la carte",
  "밝은 화면과 어두운 화면을 바꿉니다": "Basculer entre clair et sombre",
@@ -133,13 +130,6 @@
  "☰ 목록": "☰ Plan",
  "<b>목록</b>": "<b>Plan</b>",
  "목록에서 글자를 고치면 맵도 함께 바뀝니다. Enter 옆 가지 · Tab 아래 가지": "Modifiez le texte ici et la carte change aussi. Entrée : frère · Tab : enfant",
- "생각이 꼬리를 무는 마인드맵": "Une carte mentale où une idée en appelle une autre",
- "가입도 설치도 없이 바로 시작하세요. 맵은 이 브라우저에 자동으로 저장됩니다.": "Commencez tout de suite, sans inscription ni installation. Vos cartes sont enregistrées automatiquement dans ce navigateur.",
- "그리던 맵으로 돌아가기": "Revenir à ma carte",
- "'최근 맵'": "'Cartes récentes'",
- "`노드 ${count}개`": "`${count} nœuds`",
- "예시 더 보기": "Plus d’exemples",
- "'사용법'": "'Mode d’emploi'",
  "'이전 기록'": "'Historique des versions'",
  "되돌릴 시점을 고르세요": "Choisissez un moment à restaurer",
  "이전 기록으로 되돌렸어요. 실행 취소로 돌아갈 수 있습니다.": "Version précédente restaurée. Utilisez Annuler pour revenir.",
@@ -151,6 +141,10 @@
  ">예시<": ">Exemples<",
  ">가이드<": ">Guide<",
  "aria-label=\"메뉴\"": "aria-label=\"Menu\"",
- "'개인정보처리방침'": "'Politique de confidentialité'",
- "'문의'": "'Contact'"
+ "마인드맵 — 로그인 없이 바로 그리고 링크 하나로 공유하는 무료 온라인 마인드맵": "Carte Mentale — Créer une carte mentale en ligne gratuite, sans inscription, à partager par un lien",
+ "content=\"마인드맵\"": "content=\"Carte Mentale\"",
+ "\"name\":\"마인드맵\"": "\"name\":\"Carte Mentale\"",
+ "title=\"마인드맵\"": "title=\"Carte Mentale\"",
+ "<h1>마인드맵</h1>": "<h1>Carte Mentale</h1>",
+ "' · 마인드맵'": "' · Carte Mentale'"
 }

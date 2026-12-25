@@ -4,14 +4,14 @@
  "nav_guide": "Guía",
  "privacy": "Política de privacidad",
  "contact": "Contacto",
- "privacy_title": "Política de privacidad | Ideatail",
- "privacy_description": "Ideatail es una herramienta de mapas mentales sin cuentas ni almacenamiento en servidor. Esta página explica qué se guarda, dónde y qué se transmite.",
+ "privacy_title": "Política de privacidad — Mapa Mental",
+ "privacy_description": "Este sitio es una herramienta de mapas mentales sin cuentas ni almacenamiento en servidor. Esta página explica qué se guarda, dónde y qué se transmite.",
  "privacy_updated": "Fecha de entrada en vigor: 26 de diciembre de 2026",
- "privacy_lead": "Ideatail no tiene registro y no envía a ningún servidor los mapas mentales que creas. Esta página explica qué información queda y dónde.",
+ "privacy_lead": "Este sitio no tiene registro y no envía a ningún servidor los mapas mentales que creas. Esta página explica qué información queda y dónde.",
  "sections": [
   [
    "Datos personales que recopilamos",
-   "Ideatail no recopila datos personales como tu nombre, correo electrónico o teléfono. No hay cuentas, así que tampoco hay datos de inicio de sesión."
+   "Este sitio no recopila datos personales como tu nombre, correo electrónico o teléfono. No hay cuentas, así que tampoco hay datos de inicio de sesión."
   ],
   [
    "Dónde se guardan tus mapas",
@@ -33,5 +33,8 @@
    "Contacto y cambios",
    "Para consultas, usa el enlace Contacto de abajo (incidencias del repositorio de GitHub). Si esta política cambia, la nueva versión se publicará en esta página con su fecha de entrada en vigor."
   ]
- ]
+ ],
+ "menu": "Menú",
+ "theme_dark": "☀ Claro",
+ "theme_light": "☾ Oscuro"
 }

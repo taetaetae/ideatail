@@ -4,14 +4,14 @@
  "nav_guide": "Hướng dẫn",
  "privacy": "Chính sách quyền riêng tư",
  "contact": "Liên hệ",
- "privacy_title": "Chính sách quyền riêng tư | Ideatail",
- "privacy_description": "Ideatail là công cụ sơ đồ tư duy không cần tài khoản và không lưu dữ liệu trên máy chủ. Trang này giải thích thông tin nào được lưu ở đâu và những gì được truyền đi.",
+ "privacy_title": "Chính sách quyền riêng tư — Sơ đồ tư duy",
+ "privacy_description": "Trang web này là công cụ sơ đồ tư duy không cần tài khoản và không lưu dữ liệu trên máy chủ. Trang này giải thích thông tin nào được lưu ở đâu và những gì được truyền đi.",
  "privacy_updated": "Ngày có hiệu lực: 26 tháng 12 năm 2026",
- "privacy_lead": "Ideatail không yêu cầu đăng ký và không gửi các sơ đồ tư duy bạn tạo lên máy chủ. Trang này giải thích thông tin nào được lưu lại ở đâu.",
+ "privacy_lead": "Trang web này không yêu cầu đăng ký và không gửi các sơ đồ tư duy bạn tạo lên máy chủ. Trang này giải thích thông tin nào được lưu lại ở đâu.",
  "sections": [
   [
    "Thông tin cá nhân chúng tôi thu thập",
-   "Ideatail không thu thập thông tin cá nhân như họ tên, địa chỉ email hay số điện thoại. Không có tài khoản nên cũng không có thông tin đăng nhập."
+   "Trang web này không thu thập thông tin cá nhân như họ tên, địa chỉ email hay số điện thoại. Không có tài khoản nên cũng không có thông tin đăng nhập."
   ],
   [
    "Nơi lưu sơ đồ tư duy",
@@ -33,5 +33,8 @@
    "Liên hệ và thay đổi",
    "Nếu có thắc mắc, hãy dùng liên kết Liên hệ bên dưới (mục issue của kho GitHub). Nếu chính sách này thay đổi, phiên bản mới sẽ được đăng trên trang này cùng ngày có hiệu lực."
   ]
- ]
+ ],
+ "menu": "Menu",
+ "theme_dark": "☀ Sáng",
+ "theme_light": "☾ Tối"
 }

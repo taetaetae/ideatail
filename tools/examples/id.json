@@ -1,366 +1,366 @@
 {
-  "brand": "Ideatail",
-  "start": "Mulai dari peta kosong",
-  "guide": "Tentang dan cara pakai",
-  "examples": "Contoh",
-  "index_title": "Contoh Mind Map — 8 Template Peta Pikiran Gratis Siap Edit",
-  "index_description": "Catatan buku, notulen rapat, rencana proyek, belajar ujian, rencana liburan, brainstorming, analisis SWOT, hingga to-do list mingguan. Kumpulan contoh mind map dan template peta pikiran gratis yang bisa langsung dibuka dan diedit tanpa login.",
-  "index_h1": "Contoh mind map yang bisa langsung diedit",
-  "index_lead": "Bingung mulai dari halaman kosong? Mulailah dari contoh. Saat Anda membuka contoh yang disukai, salinannya dibuat di browser Anda dan bisa langsung diubah sesuai kebutuhan tanpa login.",
-  "open": "Buka dan edit",
-  "more": "Lihat struktur lengkap",
-  "detail_title": "Contoh Mind Map {title} — Template Gratis Siap Edit",
-  "detail_h1": "Contoh Mind Map {title}",
-  "structure": "Struktur peta ini",
-  "how": "Cara menggunakannya",
-  "how_steps": [
-    "Klik Buka dan edit untuk membuka salinan contoh ini di browser Anda. Tidak perlu daftar atau login.",
-    "Klik node untuk mengganti isinya, lalu tekan Tab untuk menambah cabang anak dan Enter untuk menambah cabang sejajar.",
-    "Peta yang sudah jadi bisa dibagikan lewat satu tautan atau diekspor sebagai gambar, PDF, atau Markdown."
-  ],
-  "others": "Contoh lainnya",
-  "footer": "Ideatail adalah aplikasi mind map online gratis tanpa login. Peta Anda hanya tersimpan di browser Anda.",
-  "items": [
-    {
-      "slug": "reading-notes",
-      "title": "Catatan Buku",
-      "summary": "Rangkum isi pokok, kutipan berkesan, pendapat Anda, dan rencana tindakan dari satu buku dalam satu halaman.",
-      "description": "Kalau setelah membaca buku Anda hanya mencatat alur ceritanya, isinya cepat terlupa. Mind map catatan buku ini membaginya menjadi lima bagian, yaitu info buku, isi pokok, kutipan berkesan, pendapat saya, dan rencana tindakan, sehingga inti buku dan manfaat yang Anda dapat tetap terlihat sekilas saat dibuka lagi. Bisa juga dipakai sebagai kerangka sebelum menulis resensi buku.",
-      "tree": [
-        "Catatan Buku",
-        [
-          "Info buku",
-          "Judul",
-          "Penulis",
-          "Waktu membaca"
-        ],
-        [
-          "Isi pokok",
-          "Gagasan 1",
-          "Gagasan 2",
-          "Gagasan 3"
-        ],
-        [
-          "Kutipan berkesan",
-          "Kutipan dan halaman",
-          "Alasan digarisbawahi"
-        ],
-        [
-          "Pendapat saya",
-          "Yang saya setujui",
-          "Yang tidak disetujui",
-          "Perlu digali lagi"
-        ],
-        [
-          "Rencana tindakan",
-          "Dicoba minggu ini",
-          "Dijadikan kebiasaan"
-        ]
-      ]
-    },
-    {
-      "slug": "meeting-notes",
-      "title": "Notulen Rapat",
-      "summary": "Struktur untuk langsung mencatat agenda, pembahasan, keputusan, dan tugas selama rapat.",
-      "description": "Sering kali setelah rapat selesai, tidak jelas apa yang diputuskan dan siapa mengerjakan apa. Mind map notulen rapat ini terbagi menjadi info rapat, agenda, pembahasan, keputusan, dan tindak lanjut agar bisa langsung diisi selama rapat berlangsung. Bagikan tautannya setelah selesai, dan notulen pun siap.",
-      "tree": [
-        "Notulen Rapat",
-        [
-          "Info rapat",
-          "Waktu",
-          "Peserta",
-          "Tujuan"
-        ],
-        [
-          "Agenda",
-          "Agenda 1",
-          "Agenda 2",
-          "Agenda 3"
-        ],
-        [
-          "Pembahasan",
-          "Pendapat peserta",
-          "Poin perdebatan",
-          "Perlu dicek"
-        ],
-        [
-          "Keputusan",
-          "Keputusan 1",
-          "Keputusan 2"
-        ],
-        [
-          "Tindak lanjut",
-          "PIC dan tenggat",
-          "Jadwal rapat berikutnya"
-        ]
-      ]
-    },
-    {
-      "slug": "project-plan",
-      "title": "Rencana Proyek",
-      "summary": "Bentangkan tujuan, ruang lingkup, jadwal, peran, dan risiko dalam satu halaman untuk melihat proyek secara utuh.",
-      "description": "Saat memulai proyek, gambaran besarnya sulit terlihat jika tujuan, ruang lingkup, dan jadwal tersebar di banyak dokumen. Mind map rencana proyek ini menampilkan tujuan, ruang lingkup, jadwal, peran, risiko, dan komunikasi dalam satu halaman sehingga mudah memeriksa apakah ada yang terlewat. Gunakan sebagai bahan rapat kickoff atau draf proposal.",
-      "tree": [
-        "Rencana Proyek",
-        [
-          "Tujuan",
-          "Masalah yang dipecahkan",
-          "Kriteria keberhasilan"
-        ],
-        [
-          "Ruang lingkup",
-          "Yang termasuk",
-          "Yang tidak termasuk"
-        ],
-        [
-          "Jadwal",
-          [
-            "Tahap 1: Persiapan",
-            "Analisis kebutuhan"
-          ],
-          [
-            "Tahap 2: Pelaksanaan",
-            "Evaluasi tengah"
-          ],
-          [
-            "Tahap 3: Penutupan",
-            "Retrospektif"
-          ]
-        ],
-        [
-          "Peran",
-          "Penanggung jawab",
-          "Pelaksana",
-          "Peninjau"
-        ],
-        [
-          "Risiko",
-          "Jadwal molor",
-          "Kekurangan orang",
-          "Cara mengatasi"
-        ],
-        [
-          "Komunikasi",
-          "Rapat rutin",
-          "Update progres"
-        ]
-      ]
-    },
-    {
-      "slug": "study-plan",
-      "title": "Rencana Belajar Ujian",
-      "summary": "Kelola seluruh persiapan ujian dengan membagi materi tiap mata pelajaran, kelemahan, dan rencana mingguan.",
-      "description": "Semakin luas materi ujian, semakin sulit menentukan harus mulai dari mana. Mind map rencana belajar ini memperlihatkan seluruh persiapan sekilas lewat info ujian, materi per mapel, titik lemah, jadwal mingguan, dan cara belajar. Tambahkan bab pada cabang mata pelajaran, lalu ubah warna bab yang sudah selesai.",
-      "tree": [
-        "Rencana Belajar Ujian",
-        [
-          "Info ujian",
-          "Tanggal ujian",
-          "Cakupan materi",
-          "Target nilai"
-        ],
-        [
-          "Materi per mapel",
-          [
-            "Mapel 1",
-            "Bab 1",
-            "Bab 2"
-          ],
-          [
-            "Mapel 2",
-            "Bab 1",
-            "Bab 2"
-          ],
-          [
-            "Mapel 3",
-            "Bab 1",
-            "Bab 2"
-          ]
-        ],
-        [
-          "Titik lemah",
-          "Soal sering salah",
-          "Konsep membingungkan"
-        ],
-        [
-          "Jadwal mingguan",
-          "H-3 minggu: konsep",
-          "H-2 minggu: latihan soal",
-          "H-1 minggu: ulas kesalahan",
-          "H-1: baca rangkuman"
-        ],
-        [
-          "Cara belajar",
-          "Buat rangkuman",
-          "Kerjakan soal lama",
-          "Jelaskan dengan bersuara"
-        ]
-      ]
-    },
-    {
-      "slug": "travel-plan",
-      "title": "Rencana Liburan",
-      "summary": "Tata persiapan perjalanan dalam cabang itinerary, transportasi, penginapan, tempat wisata, barang bawaan, dan anggaran.",
-      "description": "Persiapan liburan bercabang ke banyak hal, mulai dari tiket pesawat, penginapan, itinerary, hingga barang bawaan. Mind map rencana liburan ini membaginya menjadi info dasar, transportasi, penginapan, tempat wisata, barang bawaan, dan anggaran agar tidak ada yang terlewat. Kirim tautannya ke teman seperjalanan untuk diisi bersama.",
-      "tree": [
-        "Rencana Liburan",
-        [
-          "Info dasar",
-          "Destinasi",
-          "Tanggal",
-          "Teman perjalanan"
-        ],
-        [
-          "Transportasi",
-          "Berangkat",
-          "Pulang",
-          "Transportasi lokal"
-        ],
-        [
-          "Penginapan",
-          "Lokasi",
-          "Check-in & check-out",
-          "Kode booking"
-        ],
-        [
-          "Tempat wisata",
-          [
-            "Hari 1",
-            "Pagi",
-            "Sore"
-          ],
-          [
-            "Hari 2",
-            "Pagi",
-            "Sore"
-          ],
-          "Alternatif saat hujan"
-        ],
-        [
-          "Barang bawaan",
-          "Paspor/KTP",
-          "Pengisi daya",
-          "Obat-obatan",
-          "Pakaian"
-        ],
-        [
-          "Anggaran",
-          "Transportasi",
-          "Penginapan",
-          "Makan",
-          "Dana cadangan"
-        ]
-      ]
-    },
-    {
-      "slug": "brainstorming",
-      "title": "Brainstorming",
-      "summary": "Taruh topik di tengah, lalu kembangkan pikiran ke masalah, sasaran, ide, penilaian, dan langkah berikutnya.",
-      "description": "Dalam sesi mencari ide, catatan mudah berantakan kalau semua ditulis begitu saja. Mind map brainstorming ini dimulai dari masalah dan sasaran, lalu menampung ide secara bebas, menyaringnya dengan kriteria penilaian, dan berlanjut ke langkah berikutnya. Cabang ide bisa ditambah dengan cepat hanya dengan Tab dan Enter.",
-      "tree": [
-        "Brainstorming",
-        [
-          "Masalah",
-          "Kendala saat ini",
-          "Mengapa penting"
-        ],
-        [
-          "Sasaran",
-          "Untuk siapa",
-          "Apa yang diinginkan"
-        ],
-        [
-          "Ide",
-          "Ide 1",
-          "Ide 2",
-          "Ide 3",
-          "Ide nyeleneh"
-        ],
-        [
-          "Kriteria penilaian",
-          "Dampak",
-          "Usaha",
-          "Kebaruan"
-        ],
-        [
-          "Langkah berikutnya",
-          "Pilih ide terbaik",
-          "Uji coba kecil",
-          "Minta masukan"
-        ]
-      ]
-    },
-    {
-      "slug": "swot-analysis",
-      "title": "Analisis SWOT",
-      "summary": "Kerangka analisis yang membagi kekuatan, kelemahan, peluang, dan ancaman, lalu menghubungkannya ke strategi.",
-      "description": "Analisis SWOT adalah cara memetakan situasi saat ini ke dalam empat hal: kekuatan, kelemahan, peluang, dan ancaman. Mind map analisis SWOT ini sudah berisi pertanyaan pemandu di tiap bagian, serta cabang untuk mengubah hasil analisis menjadi strategi. Cocok untuk rencana bisnis, presentasi tugas, hingga menimbang pilihan karier.",
-      "tree": [
-        "Analisis SWOT",
-        [
-          "Kekuatan",
-          "Keunggulan kita",
-          "Sulit ditiru"
-        ],
-        [
-          "Kelemahan",
-          "Sumber daya kurang",
-          "Perlu diperbaiki"
-        ],
-        [
-          "Peluang",
-          "Perubahan pasar",
-          "Permintaan baru"
-        ],
-        [
-          "Ancaman",
-          "Pesaing",
-          "Perubahan regulasi/lingkungan"
-        ],
-        [
-          "Strategi",
-          "Raih peluang",
-          "Tutupi kelemahan",
-          "Antisipasi ancaman"
-        ]
-      ]
-    },
-    {
-      "slug": "weekly-todo",
-      "title": "To-Do List Mingguan",
-      "summary": "Kumpulkan target, pekerjaan, urusan pribadi, tugas tertunda, dan evaluasi minggu ini dalam satu halaman.",
-      "description": "Daftar tugas yang terlalu panjang membuat hal penting tidak terlihat. Mind map to-do list mingguan ini dimulai dari target minggu ini, lalu bercabang ke pekerjaan, pribadi, dan tugas tertunda, dengan cabang evaluasi untuk akhir pekan. Hapus atau ubah warna tugas yang selesai, lalu duplikat tiap minggu untuk memulai yang baru.",
-      "tree": [
-        "To-Do List Mingguan",
-        [
-          "Target minggu ini",
-          "Satu prioritas utama",
-          "Bagus jika selesai"
-        ],
-        [
-          "Pekerjaan",
-          "Ada tenggat",
-          "Rapat",
-          "Perlu dibalas"
-        ],
-        [
-          "Pribadi",
-          "Olahraga",
-          "Janji temu",
-          "Urusan rumah"
-        ],
-        [
-          "Tugas tertunda",
-          "Satu tunggakan lama",
-          "Geser ke minggu depan"
-        ],
-        [
-          "Evaluasi",
-          "Yang berjalan baik",
-          "Yang kurang",
-          "Ubah minggu depan"
-        ]
-      ]
-    }
-  ]
+ "brand": "Peta Pikiran",
+ "start": "Mulai dari peta kosong",
+ "guide": "Tentang dan cara pakai",
+ "examples": "Contoh",
+ "index_title": "Contoh Mind Map — 8 Template Peta Pikiran Gratis Siap Edit",
+ "index_description": "Catatan buku, notulen rapat, rencana proyek, belajar ujian, rencana liburan, brainstorming, analisis SWOT, hingga to-do list mingguan. Kumpulan contoh mind map dan template peta pikiran gratis yang bisa langsung dibuka dan diedit tanpa login.",
+ "index_h1": "Contoh mind map yang bisa langsung diedit",
+ "index_lead": "Bingung mulai dari halaman kosong? Mulailah dari contoh. Saat Anda membuka contoh yang disukai, salinannya dibuat di browser Anda dan bisa langsung diubah sesuai kebutuhan tanpa login.",
+ "open": "Buka dan edit",
+ "more": "Lihat struktur lengkap",
+ "detail_title": "Contoh Mind Map {title} — Template Gratis Siap Edit",
+ "detail_h1": "Contoh Mind Map {title}",
+ "structure": "Struktur peta ini",
+ "how": "Cara menggunakannya",
+ "how_steps": [
+  "Klik Buka dan edit untuk membuka salinan contoh ini di browser Anda. Tidak perlu daftar atau login.",
+  "Klik node untuk mengganti isinya, lalu tekan Tab untuk menambah cabang anak dan Enter untuk menambah cabang sejajar.",
+  "Peta yang sudah jadi bisa dibagikan lewat satu tautan atau diekspor sebagai gambar, PDF, atau Markdown."
+ ],
+ "others": "Contoh lainnya",
+ "footer": "Peta Pikiran adalah aplikasi mind map online gratis tanpa login. Peta Anda hanya tersimpan di browser Anda.",
+ "items": [
+  {
+   "slug": "reading-notes",
+   "title": "Catatan Buku",
+   "summary": "Rangkum isi pokok, kutipan berkesan, pendapat Anda, dan rencana tindakan dari satu buku dalam satu halaman.",
+   "description": "Kalau setelah membaca buku Anda hanya mencatat alur ceritanya, isinya cepat terlupa. Mind map catatan buku ini membaginya menjadi lima bagian, yaitu info buku, isi pokok, kutipan berkesan, pendapat saya, dan rencana tindakan, sehingga inti buku dan manfaat yang Anda dapat tetap terlihat sekilas saat dibuka lagi. Bisa juga dipakai sebagai kerangka sebelum menulis resensi buku.",
+   "tree": [
+    "Catatan Buku",
+    [
+     "Info buku",
+     "Judul",
+     "Penulis",
+     "Waktu membaca"
+    ],
+    [
+     "Isi pokok",
+     "Gagasan 1",
+     "Gagasan 2",
+     "Gagasan 3"
+    ],
+    [
+     "Kutipan berkesan",
+     "Kutipan dan halaman",
+     "Alasan digarisbawahi"
+    ],
+    [
+     "Pendapat saya",
+     "Yang saya setujui",
+     "Yang tidak disetujui",
+     "Perlu digali lagi"
+    ],
+    [
+     "Rencana tindakan",
+     "Dicoba minggu ini",
+     "Dijadikan kebiasaan"
+    ]
+   ]
+  },
+  {
+   "slug": "meeting-notes",
+   "title": "Notulen Rapat",
+   "summary": "Struktur untuk langsung mencatat agenda, pembahasan, keputusan, dan tugas selama rapat.",
+   "description": "Sering kali setelah rapat selesai, tidak jelas apa yang diputuskan dan siapa mengerjakan apa. Mind map notulen rapat ini terbagi menjadi info rapat, agenda, pembahasan, keputusan, dan tindak lanjut agar bisa langsung diisi selama rapat berlangsung. Bagikan tautannya setelah selesai, dan notulen pun siap.",
+   "tree": [
+    "Notulen Rapat",
+    [
+     "Info rapat",
+     "Waktu",
+     "Peserta",
+     "Tujuan"
+    ],
+    [
+     "Agenda",
+     "Agenda 1",
+     "Agenda 2",
+     "Agenda 3"
+    ],
+    [
+     "Pembahasan",
+     "Pendapat peserta",
+     "Poin perdebatan",
+     "Perlu dicek"
+    ],
+    [
+     "Keputusan",
+     "Keputusan 1",
+     "Keputusan 2"
+    ],
+    [
+     "Tindak lanjut",
+     "PIC dan tenggat",
+     "Jadwal rapat berikutnya"
+    ]
+   ]
+  },
+  {
+   "slug": "project-plan",
+   "title": "Rencana Proyek",
+   "summary": "Bentangkan tujuan, ruang lingkup, jadwal, peran, dan risiko dalam satu halaman untuk melihat proyek secara utuh.",
+   "description": "Saat memulai proyek, gambaran besarnya sulit terlihat jika tujuan, ruang lingkup, dan jadwal tersebar di banyak dokumen. Mind map rencana proyek ini menampilkan tujuan, ruang lingkup, jadwal, peran, risiko, dan komunikasi dalam satu halaman sehingga mudah memeriksa apakah ada yang terlewat. Gunakan sebagai bahan rapat kickoff atau draf proposal.",
+   "tree": [
+    "Rencana Proyek",
+    [
+     "Tujuan",
+     "Masalah yang dipecahkan",
+     "Kriteria keberhasilan"
+    ],
+    [
+     "Ruang lingkup",
+     "Yang termasuk",
+     "Yang tidak termasuk"
+    ],
+    [
+     "Jadwal",
+     [
+      "Tahap 1: Persiapan",
+      "Analisis kebutuhan"
+     ],
+     [
+      "Tahap 2: Pelaksanaan",
+      "Evaluasi tengah"
+     ],
+     [
+      "Tahap 3: Penutupan",
+      "Retrospektif"
+     ]
+    ],
+    [
+     "Peran",
+     "Penanggung jawab",
+     "Pelaksana",
+     "Peninjau"
+    ],
+    [
+     "Risiko",
+     "Jadwal molor",
+     "Kekurangan orang",
+     "Cara mengatasi"
+    ],
+    [
+     "Komunikasi",
+     "Rapat rutin",
+     "Update progres"
+    ]
+   ]
+  },
+  {
+   "slug": "study-plan",
+   "title": "Rencana Belajar Ujian",
+   "summary": "Kelola seluruh persiapan ujian dengan membagi materi tiap mata pelajaran, kelemahan, dan rencana mingguan.",
+   "description": "Semakin luas materi ujian, semakin sulit menentukan harus mulai dari mana. Mind map rencana belajar ini memperlihatkan seluruh persiapan sekilas lewat info ujian, materi per mapel, titik lemah, jadwal mingguan, dan cara belajar. Tambahkan bab pada cabang mata pelajaran, lalu ubah warna bab yang sudah selesai.",
+   "tree": [
+    "Rencana Belajar Ujian",
+    [
+     "Info ujian",
+     "Tanggal ujian",
+     "Cakupan materi",
+     "Target nilai"
+    ],
+    [
+     "Materi per mapel",
+     [
+      "Mapel 1",
+      "Bab 1",
+      "Bab 2"
+     ],
+     [
+      "Mapel 2",
+      "Bab 1",
+      "Bab 2"
+     ],
+     [
+      "Mapel 3",
+      "Bab 1",
+      "Bab 2"
+     ]
+    ],
+    [
+     "Titik lemah",
+     "Soal sering salah",
+     "Konsep membingungkan"
+    ],
+    [
+     "Jadwal mingguan",
+     "H-3 minggu: konsep",
+     "H-2 minggu: latihan soal",
+     "H-1 minggu: ulas kesalahan",
+     "H-1: baca rangkuman"
+    ],
+    [
+     "Cara belajar",
+     "Buat rangkuman",
+     "Kerjakan soal lama",
+     "Jelaskan dengan bersuara"
+    ]
+   ]
+  },
+  {
+   "slug": "travel-plan",
+   "title": "Rencana Liburan",
+   "summary": "Tata persiapan perjalanan dalam cabang itinerary, transportasi, penginapan, tempat wisata, barang bawaan, dan anggaran.",
+   "description": "Persiapan liburan bercabang ke banyak hal, mulai dari tiket pesawat, penginapan, itinerary, hingga barang bawaan. Mind map rencana liburan ini membaginya menjadi info dasar, transportasi, penginapan, tempat wisata, barang bawaan, dan anggaran agar tidak ada yang terlewat. Kirim tautannya ke teman seperjalanan untuk diisi bersama.",
+   "tree": [
+    "Rencana Liburan",
+    [
+     "Info dasar",
+     "Destinasi",
+     "Tanggal",
+     "Teman perjalanan"
+    ],
+    [
+     "Transportasi",
+     "Berangkat",
+     "Pulang",
+     "Transportasi lokal"
+    ],
+    [
+     "Penginapan",
+     "Lokasi",
+     "Check-in & check-out",
+     "Kode booking"
+    ],
+    [
+     "Tempat wisata",
+     [
+      "Hari 1",
+      "Pagi",
+      "Sore"
+     ],
+     [
+      "Hari 2",
+      "Pagi",
+      "Sore"
+     ],
+     "Alternatif saat hujan"
+    ],
+    [
+     "Barang bawaan",
+     "Paspor/KTP",
+     "Pengisi daya",
+     "Obat-obatan",
+     "Pakaian"
+    ],
+    [
+     "Anggaran",
+     "Transportasi",
+     "Penginapan",
+     "Makan",
+     "Dana cadangan"
+    ]
+   ]
+  },
+  {
+   "slug": "brainstorming",
+   "title": "Brainstorming",
+   "summary": "Taruh topik di tengah, lalu kembangkan pikiran ke masalah, sasaran, ide, penilaian, dan langkah berikutnya.",
+   "description": "Dalam sesi mencari ide, catatan mudah berantakan kalau semua ditulis begitu saja. Mind map brainstorming ini dimulai dari masalah dan sasaran, lalu menampung ide secara bebas, menyaringnya dengan kriteria penilaian, dan berlanjut ke langkah berikutnya. Cabang ide bisa ditambah dengan cepat hanya dengan Tab dan Enter.",
+   "tree": [
+    "Brainstorming",
+    [
+     "Masalah",
+     "Kendala saat ini",
+     "Mengapa penting"
+    ],
+    [
+     "Sasaran",
+     "Untuk siapa",
+     "Apa yang diinginkan"
+    ],
+    [
+     "Ide",
+     "Ide 1",
+     "Ide 2",
+     "Ide 3",
+     "Ide nyeleneh"
+    ],
+    [
+     "Kriteria penilaian",
+     "Dampak",
+     "Usaha",
+     "Kebaruan"
+    ],
+    [
+     "Langkah berikutnya",
+     "Pilih ide terbaik",
+     "Uji coba kecil",
+     "Minta masukan"
+    ]
+   ]
+  },
+  {
+   "slug": "swot-analysis",
+   "title": "Analisis SWOT",
+   "summary": "Kerangka analisis yang membagi kekuatan, kelemahan, peluang, dan ancaman, lalu menghubungkannya ke strategi.",
+   "description": "Analisis SWOT adalah cara memetakan situasi saat ini ke dalam empat hal: kekuatan, kelemahan, peluang, dan ancaman. Mind map analisis SWOT ini sudah berisi pertanyaan pemandu di tiap bagian, serta cabang untuk mengubah hasil analisis menjadi strategi. Cocok untuk rencana bisnis, presentasi tugas, hingga menimbang pilihan karier.",
+   "tree": [
+    "Analisis SWOT",
+    [
+     "Kekuatan",
+     "Keunggulan kita",
+     "Sulit ditiru"
+    ],
+    [
+     "Kelemahan",
+     "Sumber daya kurang",
+     "Perlu diperbaiki"
+    ],
+    [
+     "Peluang",
+     "Perubahan pasar",
+     "Permintaan baru"
+    ],
+    [
+     "Ancaman",
+     "Pesaing",
+     "Perubahan regulasi/lingkungan"
+    ],
+    [
+     "Strategi",
+     "Raih peluang",
+     "Tutupi kelemahan",
+     "Antisipasi ancaman"
+    ]
+   ]
+  },
+  {
+   "slug": "weekly-todo",
+   "title": "To-Do List Mingguan",
+   "summary": "Kumpulkan target, pekerjaan, urusan pribadi, tugas tertunda, dan evaluasi minggu ini dalam satu halaman.",
+   "description": "Daftar tugas yang terlalu panjang membuat hal penting tidak terlihat. Mind map to-do list mingguan ini dimulai dari target minggu ini, lalu bercabang ke pekerjaan, pribadi, dan tugas tertunda, dengan cabang evaluasi untuk akhir pekan. Hapus atau ubah warna tugas yang selesai, lalu duplikat tiap minggu untuk memulai yang baru.",
+   "tree": [
+    "To-Do List Mingguan",
+    [
+     "Target minggu ini",
+     "Satu prioritas utama",
+     "Bagus jika selesai"
+    ],
+    [
+     "Pekerjaan",
+     "Ada tenggat",
+     "Rapat",
+     "Perlu dibalas"
+    ],
+    [
+     "Pribadi",
+     "Olahraga",
+     "Janji temu",
+     "Urusan rumah"
+    ],
+    [
+     "Tugas tertunda",
+     "Satu tunggakan lama",
+     "Geser ke minggu depan"
+    ],
+    [
+     "Evaluasi",
+     "Yang berjalan baik",
+     "Yang kurang",
+     "Ubah minggu depan"
+    ]
+   ]
+  }
+ ]
 }

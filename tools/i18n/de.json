@@ -1,8 +1,5 @@
 {
- "마인드맵 — 로그인 없이 바로 그리고 링크 하나로 공유하는 무료 온라인 마인드맵 | Ideatail": "Mindmap online erstellen – kostenlos, ohne Anmeldung, per Link teilen | Ideatail",
  "백지 한가운데 주제에서 Tab 한 번으로 가지를 뻗는 무료 온라인 마인드맵. 로그인 없이 바로 쓰고, 링크 하나로 공유하며 비밀번호로 잠글 수 있습니다. 이미지·PDF·마크다운 내보내기와 다크 모드를 지원합니다.": "Kostenloses Online-Tool für Mindmaps, das mit einem Thema auf leerer Fläche beginnt. Mit Tab wachsen Äste, per Link teilst du sie und schützt sie mit Passwort. Ohne Anmeldung. Export als PNG, PDF und Markdown, mit Dunkelmodus.",
- "<h1>Ideatail 마인드맵</h1>": "<h1>Ideatail — Mindmap</h1>",
- "소개와 사용법": "Info und Anleitung",
  "제목 없는 맵": "Unbenannte Map",
  "맵 제목": "Map-Titel",
  "밝은 화면과 어두운 화면을 바꿉니다": "Zwischen hell und dunkel wechseln",
@@ -133,13 +130,6 @@
  "☰ 목록": "☰ Gliederung",
  "<b>목록</b>": "<b>Gliederung</b>",
  "목록에서 글자를 고치면 맵도 함께 바뀝니다. Enter 옆 가지 · Tab 아래 가지": "Text hier ändern – die Map ändert sich mit. Enter: Nebenzweig · Tab: Unterzweig",
- "생각이 꼬리를 무는 마인드맵": "Eine Mindmap, in der ein Gedanke zum nächsten führt",
- "가입도 설치도 없이 바로 시작하세요. 맵은 이 브라우저에 자동으로 저장됩니다.": "Sofort loslegen – ohne Anmeldung, ohne Installation. Deine Maps werden automatisch in diesem Browser gespeichert.",
- "그리던 맵으로 돌아가기": "Zurück zu meiner Map",
- "'최근 맵'": "'Zuletzt bearbeitet'",
- "`노드 ${count}개`": "`${count} Knoten`",
- "예시 더 보기": "Weitere Beispiele",
- "'사용법'": "'So funktioniert es'",
  "'이전 기록'": "'Versionsverlauf'",
  "되돌릴 시점을 고르세요": "Zeitpunkt zum Wiederherstellen wählen",
  "이전 기록으로 되돌렸어요. 실행 취소로 돌아갈 수 있습니다.": "Frühere Version wiederhergestellt. Mit Rückgängig kommst du zurück.",
@@ -151,6 +141,10 @@
  ">예시<": ">Beispiele<",
  ">가이드<": ">Anleitung<",
  "aria-label=\"메뉴\"": "aria-label=\"Menü\"",
- "'개인정보처리방침'": "'Datenschutz'",
- "'문의'": "'Kontakt'"
+ "마인드맵 — 로그인 없이 바로 그리고 링크 하나로 공유하는 무료 온라인 마인드맵": "Mindmap online erstellen – kostenlos, ohne Anmeldung, per Link teilen",
+ "content=\"마인드맵\"": "content=\"Mindmap\"",
+ "\"name\":\"마인드맵\"": "\"name\":\"Mindmap\"",
+ "title=\"마인드맵\"": "title=\"Mindmap\"",
+ "<h1>마인드맵</h1>": "<h1>Mindmap</h1>",
+ "' · 마인드맵'": "' · Mindmap'"
 }

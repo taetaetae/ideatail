@@ -1,366 +1,366 @@
 {
-  "brand": "Ideatail",
-  "start": "Começar com um mapa em branco",
-  "guide": "Sobre e como usar",
-  "examples": "Exemplos",
-  "index_title": "Exemplos de mapa mental — 8 modelos grátis para abrir e editar",
-  "index_description": "Fichamento de livro, ata de reunião, plano de projeto, estudos para prova, viagem, brainstorming, análise SWOT e tarefas da semana. Exemplos e modelos de mapa mental grátis para abrir sem login e editar com o seu conteúdo.",
-  "index_h1": "Exemplos de mapa mental para abrir e editar",
-  "index_lead": "Se começar do zero parece difícil, parta de um exemplo. Ao abrir o que você gostar, uma cópia é criada no seu navegador e dá para adaptá-la ao seu conteúdo na hora, sem login.",
-  "open": "Abrir e editar",
-  "more": "Ver estrutura completa",
-  "detail_title": "Exemplo de mapa mental: {title} — modelo grátis para editar",
-  "detail_h1": "Exemplo de mapa mental: {title}",
-  "structure": "Estrutura deste mapa",
-  "how": "Como usar",
-  "how_steps": [
-    "Clique em Abrir e editar para abrir uma cópia deste exemplo no seu navegador. Não precisa de cadastro nem login.",
-    "Clique em um nó para colocar o seu conteúdo. Use Tab para criar um sub-ramo e Enter para criar um ramo irmão.",
-    "Depois de pronto, compartilhe o mapa com um único link ou exporte como imagem, PDF ou Markdown."
-  ],
-  "others": "Outros exemplos",
-  "footer": "O Ideatail é uma ferramenta online e grátis para criar mapas mentais sem login. Os mapas ficam salvos apenas no seu navegador.",
-  "items": [
-    {
-      "slug": "reading-notes",
-      "title": "Fichamento de livro",
-      "summary": "Organize em uma página as ideias principais, as frases marcantes, suas reflexões e o que colocar em prática.",
-      "description": "Quem anota só o enredo depois de ler um livro logo esquece. Este mapa mental de fichamento divide o conteúdo em cinco partes: dados do livro, ideias principais, frases marcantes, minhas reflexões e ações práticas. Assim, ao revisitar, você vê de cara a essência da obra e o que aprendeu com ela. Também serve como roteiro antes de escrever uma resenha.",
-      "tree": [
-        "Fichamento de livro",
-        [
-          "Dados do livro",
-          "Título",
-          "Autor",
-          "Período de leitura"
-        ],
-        [
-          "Ideias principais",
-          "Argumento 1",
-          "Argumento 2",
-          "Argumento 3"
-        ],
-        [
-          "Frases marcantes",
-          "Trecho e página",
-          "Por que marquei"
-        ],
-        [
-          "Minhas reflexões",
-          "Concordo",
-          "Discordo",
-          "Pesquisar mais"
-        ],
-        [
-          "Ações práticas",
-          "Testar nesta semana",
-          "Transformar em hábito"
-        ]
-      ]
-    },
-    {
-      "slug": "meeting-notes",
-      "title": "Ata de reunião",
-      "summary": "Uma estrutura para anotar pauta, discussões, decisões e tarefas durante a própria reunião.",
-      "description": "Muitas vezes a reunião acaba e não fica claro o que foi decidido nem quem ficou de fazer o quê. Este mapa mental de ata de reunião se divide em informações da reunião, pauta, discussões, decisões e tarefas, para você registrar tudo na hora. No final, compartilhe o link e a ata está pronta.",
-      "tree": [
-        "Ata de reunião",
-        [
-          "Informações",
-          "Data e hora",
-          "Participantes",
-          "Objetivo"
-        ],
-        [
-          "Pauta",
-          "Item 1",
-          "Item 2",
-          "Item 3"
-        ],
-        [
-          "Discussões",
-          "Opiniões",
-          "Pontos de divergência",
-          "A confirmar"
-        ],
-        [
-          "Decisões",
-          "Decisão 1",
-          "Decisão 2"
-        ],
-        [
-          "Tarefas",
-          "Responsável e prazo",
-          "Próxima reunião"
-        ]
-      ]
-    },
-    {
-      "slug": "project-plan",
-      "title": "Plano de projeto",
-      "summary": "Tenha uma visão geral do projeto com objetivos, escopo, cronograma, papéis e riscos em uma só página.",
-      "description": "Quando objetivos, escopo e cronograma ficam espalhados em vários documentos no início de um projeto, não dá para enxergar o todo. Este mapa mental de plano de projeto reúne em uma página objetivos, escopo, cronograma, papéis, riscos e comunicação, facilitando conferir se não falta nada. Use na reunião de kickoff ou como rascunho da proposta.",
-      "tree": [
-        "Plano de projeto",
-        [
-          "Objetivos",
-          "Problema a resolver",
-          "Critérios de sucesso"
-        ],
-        [
-          "Escopo",
-          "O que inclui",
-          "O que não inclui"
-        ],
-        [
-          "Cronograma",
-          [
-            "Fase 1: preparação",
-            "Levantar requisitos"
-          ],
-          [
-            "Fase 2: execução",
-            "Revisão parcial"
-          ],
-          [
-            "Fase 3: encerramento",
-            "Retrospectiva"
-          ]
-        ],
-        [
-          "Papéis",
-          "Líder",
-          "Equipe de execução",
-          "Revisor"
-        ],
-        [
-          "Riscos",
-          "Atrasos",
-          "Falta de pessoal",
-          "Plano de resposta"
-        ],
-        [
-          "Comunicação",
-          "Reuniões periódicas",
-          "Status do andamento"
-        ]
-      ]
-    },
-    {
-      "slug": "study-plan",
-      "title": "Plano de estudos",
-      "summary": "Gerencie a preparação para a prova separando conteúdo por matéria, pontos fracos e plano semanal.",
-      "description": "Quanto maior o conteúdo da prova, mais difícil decidir por onde começar. Este mapa mental de plano de estudos mostra toda a preparação de uma vez: informações da prova, conteúdo por matéria, pontos fracos, plano semanal e métodos de estudo. Acrescente unidades aos ramos das matérias e mude a cor das que já concluiu.",
-      "tree": [
-        "Plano de estudos",
-        [
-          "Sobre a prova",
-          "Data",
-          "Conteúdo",
-          "Nota desejada"
-        ],
-        [
-          "Matérias",
-          [
-            "Matéria 1",
-            "Unidade 1",
-            "Unidade 2"
-          ],
-          [
-            "Matéria 2",
-            "Unidade 1",
-            "Unidade 2"
-          ],
-          [
-            "Matéria 3",
-            "Unidade 1",
-            "Unidade 2"
-          ]
-        ],
-        [
-          "Pontos fracos",
-          "Erros frequentes",
-          "Conceitos confusos"
-        ],
-        [
-          "Plano semanal",
-          "3 semanas antes: teoria",
-          "2 semanas antes: exercícios",
-          "1 semana antes: erros",
-          "Véspera: revisar resumos"
-        ],
-        [
-          "Métodos de estudo",
-          "Fazer resumos",
-          "Resolver provas anteriores",
-          "Explicar em voz alta"
-        ]
-      ]
-    },
-    {
-      "slug": "travel-plan",
-      "title": "Planejamento de viagem",
-      "summary": "Organize a viagem em ramos: roteiro, transporte, hospedagem, passeios, o que levar e orçamento.",
-      "description": "Preparar uma viagem envolve muitas frentes: passagens, hospedagem, roteiro e bagagem. Este mapa mental de planejamento de viagem se divide em informações básicas, transporte, hospedagem, passeios, o que levar e orçamento, para você conferir se nada ficou para trás. Envie o link para quem vai junto e preencham o mapa em conjunto.",
-      "tree": [
-        "Planejamento de viagem",
-        [
-          "Informações básicas",
-          "Destino",
-          "Datas",
-          "Quem vai"
-        ],
-        [
-          "Transporte",
-          "Ida",
-          "Volta",
-          "Deslocamento local"
-        ],
-        [
-          "Hospedagem",
-          "Localização",
-          "Check-in e check-out",
-          "Código da reserva"
-        ],
-        [
-          "Passeios",
-          [
-            "Dia 1",
-            "Manhã",
-            "Tarde"
-          ],
-          [
-            "Dia 2",
-            "Manhã",
-            "Tarde"
-          ],
-          "Plano B para chuva"
-        ],
-        [
-          "O que levar",
-          "Passaporte e RG",
-          "Carregador",
-          "Remédios",
-          "Roupas"
-        ],
-        [
-          "Orçamento",
-          "Transporte",
-          "Hospedagem",
-          "Alimentação",
-          "Reserva extra"
-        ]
-      ]
-    },
-    {
-      "slug": "brainstorming",
-      "title": "Brainstorming",
-      "summary": "Com o tema no centro, expanda o raciocínio por problema, público, ideias, avaliação e próximos passos.",
-      "description": "Em uma sessão de ideias, anotar tudo o que vem à cabeça costuma virar bagunça. Neste mapa mental de brainstorming, você primeiro registra o problema a resolver e o público, depois lista ideias livremente, filtra por critérios de avaliação e chega aos próximos passos. Os ramos de ideias crescem rapidinho usando só Tab e Enter.",
-      "tree": [
-        "Brainstorming",
-        [
-          "Problema",
-          "Dores atuais",
-          "Por que importa"
-        ],
-        [
-          "Público",
-          "Para quem é",
-          "O que essa pessoa quer"
-        ],
-        [
-          "Ideias",
-          "Ideia 1",
-          "Ideia 2",
-          "Ideia 3",
-          "Ideia maluca"
-        ],
-        [
-          "Critérios de avaliação",
-          "Impacto",
-          "Esforço",
-          "Originalidade"
-        ],
-        [
-          "Próximos passos",
-          "Escolher a melhor ideia",
-          "Testar em pequena escala",
-          "Ouvir opiniões"
-        ]
-      ]
-    },
-    {
-      "slug": "swot-analysis",
-      "title": "Análise SWOT",
-      "summary": "Um modelo que separa forças, fraquezas, oportunidades e ameaças e as conecta a estratégias.",
-      "description": "A análise SWOT, também chamada de análise FOFA, organiza o cenário atual em forças, fraquezas, oportunidades e ameaças. Este mapa mental de análise SWOT já traz perguntas para refletir em cada um dos quatro quadrantes, além de um ramo para transformar o resultado em estratégias. Vale para plano de negócios, trabalhos acadêmicos, decisões de carreira e muito mais.",
-      "tree": [
-        "Análise SWOT",
-        [
-          "Forças",
-          "O que fazemos bem",
-          "Difícil de copiar"
-        ],
-        [
-          "Fraquezas",
-          "Recursos em falta",
-          "Pontos a melhorar"
-        ],
-        [
-          "Oportunidades",
-          "Mudanças no mercado",
-          "Novas demandas"
-        ],
-        [
-          "Ameaças",
-          "Concorrentes",
-          "Mudanças nas regras"
-        ],
-        [
-          "Estratégias",
-          "Usar forças nas oportunidades",
-          "Compensar fraquezas",
-          "Prevenir ameaças"
-        ]
-      ]
-    },
-    {
-      "slug": "weekly-todo",
-      "title": "Planejamento semanal",
-      "summary": "Reúna em uma página as metas da semana, trabalho, compromissos pessoais, pendências e um balanço final.",
-      "description": "Quando a lista de tarefas cresce demais, fica difícil ver o que é importante. Neste mapa mental de planejamento semanal, você começa pelas metas da semana, separa trabalho, vida pessoal e pendências e, no fim de semana, faz um balanço no último ramo. Apague ou mude a cor do que já concluiu e duplique o mapa para começar uma nova semana.",
-      "tree": [
-        "Planejamento semanal",
-        [
-          "Metas da semana",
-          "Prioridade número 1",
-          "Seria bom concluir"
-        ],
-        [
-          "Trabalho",
-          "Tarefas com prazo",
-          "Reuniões",
-          "Respostas pendentes"
-        ],
-        [
-          "Pessoal",
-          "Exercícios",
-          "Compromissos",
-          "Tarefas de casa"
-        ],
-        [
-          "Pendências",
-          "Uma pendência antiga",
-          "Deixar para depois"
-        ],
-        [
-          "Balanço",
-          "O que foi bem",
-          "O que faltou",
-          "O que mudar"
-        ]
-      ]
-    }
-  ]
+ "brand": "Mapa Mental",
+ "start": "Começar com um mapa em branco",
+ "guide": "Sobre e como usar",
+ "examples": "Exemplos",
+ "index_title": "Exemplos de mapa mental — 8 modelos grátis para abrir e editar",
+ "index_description": "Fichamento de livro, ata de reunião, plano de projeto, estudos para prova, viagem, brainstorming, análise SWOT e tarefas da semana. Exemplos e modelos de mapa mental grátis para abrir sem login e editar com o seu conteúdo.",
+ "index_h1": "Exemplos de mapa mental para abrir e editar",
+ "index_lead": "Se começar do zero parece difícil, parta de um exemplo. Ao abrir o que você gostar, uma cópia é criada no seu navegador e dá para adaptá-la ao seu conteúdo na hora, sem login.",
+ "open": "Abrir e editar",
+ "more": "Ver estrutura completa",
+ "detail_title": "Exemplo de mapa mental: {title} — modelo grátis para editar",
+ "detail_h1": "Exemplo de mapa mental: {title}",
+ "structure": "Estrutura deste mapa",
+ "how": "Como usar",
+ "how_steps": [
+  "Clique em Abrir e editar para abrir uma cópia deste exemplo no seu navegador. Não precisa de cadastro nem login.",
+  "Clique em um nó para colocar o seu conteúdo. Use Tab para criar um sub-ramo e Enter para criar um ramo irmão.",
+  "Depois de pronto, compartilhe o mapa com um único link ou exporte como imagem, PDF ou Markdown."
+ ],
+ "others": "Outros exemplos",
+ "footer": "O Mapa Mental é uma ferramenta online e grátis para criar mapas mentais sem login. Os mapas ficam salvos apenas no seu navegador.",
+ "items": [
+  {
+   "slug": "reading-notes",
+   "title": "Fichamento de livro",
+   "summary": "Organize em uma página as ideias principais, as frases marcantes, suas reflexões e o que colocar em prática.",
+   "description": "Quem anota só o enredo depois de ler um livro logo esquece. Este mapa mental de fichamento divide o conteúdo em cinco partes: dados do livro, ideias principais, frases marcantes, minhas reflexões e ações práticas. Assim, ao revisitar, você vê de cara a essência da obra e o que aprendeu com ela. Também serve como roteiro antes de escrever uma resenha.",
+   "tree": [
+    "Fichamento de livro",
+    [
+     "Dados do livro",
+     "Título",
+     "Autor",
+     "Período de leitura"
+    ],
+    [
+     "Ideias principais",
+     "Argumento 1",
+     "Argumento 2",
+     "Argumento 3"
+    ],
+    [
+     "Frases marcantes",
+     "Trecho e página",
+     "Por que marquei"
+    ],
+    [
+     "Minhas reflexões",
+     "Concordo",
+     "Discordo",
+     "Pesquisar mais"
+    ],
+    [
+     "Ações práticas",
+     "Testar nesta semana",
+     "Transformar em hábito"
+    ]
+   ]
+  },
+  {
+   "slug": "meeting-notes",
+   "title": "Ata de reunião",
+   "summary": "Uma estrutura para anotar pauta, discussões, decisões e tarefas durante a própria reunião.",
+   "description": "Muitas vezes a reunião acaba e não fica claro o que foi decidido nem quem ficou de fazer o quê. Este mapa mental de ata de reunião se divide em informações da reunião, pauta, discussões, decisões e tarefas, para você registrar tudo na hora. No final, compartilhe o link e a ata está pronta.",
+   "tree": [
+    "Ata de reunião",
+    [
+     "Informações",
+     "Data e hora",
+     "Participantes",
+     "Objetivo"
+    ],
+    [
+     "Pauta",
+     "Item 1",
+     "Item 2",
+     "Item 3"
+    ],
+    [
+     "Discussões",
+     "Opiniões",
+     "Pontos de divergência",
+     "A confirmar"
+    ],
+    [
+     "Decisões",
+     "Decisão 1",
+     "Decisão 2"
+    ],
+    [
+     "Tarefas",
+     "Responsável e prazo",
+     "Próxima reunião"
+    ]
+   ]
+  },
+  {
+   "slug": "project-plan",
+   "title": "Plano de projeto",
+   "summary": "Tenha uma visão geral do projeto com objetivos, escopo, cronograma, papéis e riscos em uma só página.",
+   "description": "Quando objetivos, escopo e cronograma ficam espalhados em vários documentos no início de um projeto, não dá para enxergar o todo. Este mapa mental de plano de projeto reúne em uma página objetivos, escopo, cronograma, papéis, riscos e comunicação, facilitando conferir se não falta nada. Use na reunião de kickoff ou como rascunho da proposta.",
+   "tree": [
+    "Plano de projeto",
+    [
+     "Objetivos",
+     "Problema a resolver",
+     "Critérios de sucesso"
+    ],
+    [
+     "Escopo",
+     "O que inclui",
+     "O que não inclui"
+    ],
+    [
+     "Cronograma",
+     [
+      "Fase 1: preparação",
+      "Levantar requisitos"
+     ],
+     [
+      "Fase 2: execução",
+      "Revisão parcial"
+     ],
+     [
+      "Fase 3: encerramento",
+      "Retrospectiva"
+     ]
+    ],
+    [
+     "Papéis",
+     "Líder",
+     "Equipe de execução",
+     "Revisor"
+    ],
+    [
+     "Riscos",
+     "Atrasos",
+     "Falta de pessoal",
+     "Plano de resposta"
+    ],
+    [
+     "Comunicação",
+     "Reuniões periódicas",
+     "Status do andamento"
+    ]
+   ]
+  },
+  {
+   "slug": "study-plan",
+   "title": "Plano de estudos",
+   "summary": "Gerencie a preparação para a prova separando conteúdo por matéria, pontos fracos e plano semanal.",
+   "description": "Quanto maior o conteúdo da prova, mais difícil decidir por onde começar. Este mapa mental de plano de estudos mostra toda a preparação de uma vez: informações da prova, conteúdo por matéria, pontos fracos, plano semanal e métodos de estudo. Acrescente unidades aos ramos das matérias e mude a cor das que já concluiu.",
+   "tree": [
+    "Plano de estudos",
+    [
+     "Sobre a prova",
+     "Data",
+     "Conteúdo",
+     "Nota desejada"
+    ],
+    [
+     "Matérias",
+     [
+      "Matéria 1",
+      "Unidade 1",
+      "Unidade 2"
+     ],
+     [
+      "Matéria 2",
+      "Unidade 1",
+      "Unidade 2"
+     ],
+     [
+      "Matéria 3",
+      "Unidade 1",
+      "Unidade 2"
+     ]
+    ],
+    [
+     "Pontos fracos",
+     "Erros frequentes",
+     "Conceitos confusos"
+    ],
+    [
+     "Plano semanal",
+     "3 semanas antes: teoria",
+     "2 semanas antes: exercícios",
+     "1 semana antes: erros",
+     "Véspera: revisar resumos"
+    ],
+    [
+     "Métodos de estudo",
+     "Fazer resumos",
+     "Resolver provas anteriores",
+     "Explicar em voz alta"
+    ]
+   ]
+  },
+  {
+   "slug": "travel-plan",
+   "title": "Planejamento de viagem",
+   "summary": "Organize a viagem em ramos: roteiro, transporte, hospedagem, passeios, o que levar e orçamento.",
+   "description": "Preparar uma viagem envolve muitas frentes: passagens, hospedagem, roteiro e bagagem. Este mapa mental de planejamento de viagem se divide em informações básicas, transporte, hospedagem, passeios, o que levar e orçamento, para você conferir se nada ficou para trás. Envie o link para quem vai junto e preencham o mapa em conjunto.",
+   "tree": [
+    "Planejamento de viagem",
+    [
+     "Informações básicas",
+     "Destino",
+     "Datas",
+     "Quem vai"
+    ],
+    [
+     "Transporte",
+     "Ida",
+     "Volta",
+     "Deslocamento local"
+    ],
+    [
+     "Hospedagem",
+     "Localização",
+     "Check-in e check-out",
+     "Código da reserva"
+    ],
+    [
+     "Passeios",
+     [
+      "Dia 1",
+      "Manhã",
+      "Tarde"
+     ],
+     [
+      "Dia 2",
+      "Manhã",
+      "Tarde"
+     ],
+     "Plano B para chuva"
+    ],
+    [
+     "O que levar",
+     "Passaporte e RG",
+     "Carregador",
+     "Remédios",
+     "Roupas"
+    ],
+    [
+     "Orçamento",
+     "Transporte",
+     "Hospedagem",
+     "Alimentação",
+     "Reserva extra"
+    ]
+   ]
+  },
+  {
+   "slug": "brainstorming",
+   "title": "Brainstorming",
+   "summary": "Com o tema no centro, expanda o raciocínio por problema, público, ideias, avaliação e próximos passos.",
+   "description": "Em uma sessão de ideias, anotar tudo o que vem à cabeça costuma virar bagunça. Neste mapa mental de brainstorming, você primeiro registra o problema a resolver e o público, depois lista ideias livremente, filtra por critérios de avaliação e chega aos próximos passos. Os ramos de ideias crescem rapidinho usando só Tab e Enter.",
+   "tree": [
+    "Brainstorming",
+    [
+     "Problema",
+     "Dores atuais",
+     "Por que importa"
+    ],
+    [
+     "Público",
+     "Para quem é",
+     "O que essa pessoa quer"
+    ],
+    [
+     "Ideias",
+     "Ideia 1",
+     "Ideia 2",
+     "Ideia 3",
+     "Ideia maluca"
+    ],
+    [
+     "Critérios de avaliação",
+     "Impacto",
+     "Esforço",
+     "Originalidade"
+    ],
+    [
+     "Próximos passos",
+     "Escolher a melhor ideia",
+     "Testar em pequena escala",
+     "Ouvir opiniões"
+    ]
+   ]
+  },
+  {
+   "slug": "swot-analysis",
+   "title": "Análise SWOT",
+   "summary": "Um modelo que separa forças, fraquezas, oportunidades e ameaças e as conecta a estratégias.",
+   "description": "A análise SWOT, também chamada de análise FOFA, organiza o cenário atual em forças, fraquezas, oportunidades e ameaças. Este mapa mental de análise SWOT já traz perguntas para refletir em cada um dos quatro quadrantes, além de um ramo para transformar o resultado em estratégias. Vale para plano de negócios, trabalhos acadêmicos, decisões de carreira e muito mais.",
+   "tree": [
+    "Análise SWOT",
+    [
+     "Forças",
+     "O que fazemos bem",
+     "Difícil de copiar"
+    ],
+    [
+     "Fraquezas",
+     "Recursos em falta",
+     "Pontos a melhorar"
+    ],
+    [
+     "Oportunidades",
+     "Mudanças no mercado",
+     "Novas demandas"
+    ],
+    [
+     "Ameaças",
+     "Concorrentes",
+     "Mudanças nas regras"
+    ],
+    [
+     "Estratégias",
+     "Usar forças nas oportunidades",
+     "Compensar fraquezas",
+     "Prevenir ameaças"
+    ]
+   ]
+  },
+  {
+   "slug": "weekly-todo",
+   "title": "Planejamento semanal",
+   "summary": "Reúna em uma página as metas da semana, trabalho, compromissos pessoais, pendências e um balanço final.",
+   "description": "Quando a lista de tarefas cresce demais, fica difícil ver o que é importante. Neste mapa mental de planejamento semanal, você começa pelas metas da semana, separa trabalho, vida pessoal e pendências e, no fim de semana, faz um balanço no último ramo. Apague ou mude a cor do que já concluiu e duplique o mapa para começar uma nova semana.",
+   "tree": [
+    "Planejamento semanal",
+    [
+     "Metas da semana",
+     "Prioridade número 1",
+     "Seria bom concluir"
+    ],
+    [
+     "Trabalho",
+     "Tarefas com prazo",
+     "Reuniões",
+     "Respostas pendentes"
+    ],
+    [
+     "Pessoal",
+     "Exercícios",
+     "Compromissos",
+     "Tarefas de casa"
+    ],
+    [
+     "Pendências",
+     "Uma pendência antiga",
+     "Deixar para depois"
+    ],
+    [
+     "Balanço",
+     "O que foi bem",
+     "O que faltou",
+     "O que mudar"
+    ]
+   ]
+  }
+ ]
 }

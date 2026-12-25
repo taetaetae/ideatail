@@ -1,8 +1,5 @@
 {
- "마인드맵 — 로그인 없이 바로 그리고 링크 하나로 공유하는 무료 온라인 마인드맵 | Ideatail": "Peta Pikiran — Mind Map Online Gratis, Tanpa Daftar, Bagikan lewat Satu Tautan | Ideatail",
  "백지 한가운데 주제에서 Tab 한 번으로 가지를 뻗는 무료 온라인 마인드맵. 로그인 없이 바로 쓰고, 링크 하나로 공유하며 비밀번호로 잠글 수 있습니다. 이미지·PDF·마크다운 내보내기와 다크 모드를 지원합니다.": "Pembuat peta pikiran (mind map) online gratis yang dimulai dari satu topik di kanvas kosong. Tekan Tab untuk menumbuhkan cabang, bagikan lewat satu tautan, dan kunci dengan kata sandi. Tanpa daftar. Ekspor ke PNG, PDF, dan Markdown, dengan mode gelap.",
- "<h1>Ideatail 마인드맵</h1>": "<h1>Ideatail — Peta Pikiran</h1>",
- "소개와 사용법": "Tentang dan panduan",
  "제목 없는 맵": "Peta tanpa judul",
  "맵 제목": "Judul peta",
  "밝은 화면과 어두운 화면을 바꿉니다": "Beralih antara mode terang dan gelap",
@@ -133,13 +130,6 @@
  "☰ 목록": "☰ Kerangka",
  "<b>목록</b>": "<b>Kerangka</b>",
  "목록에서 글자를 고치면 맵도 함께 바뀝니다. Enter 옆 가지 · Tab 아래 가지": "Ubah teks di sini dan peta ikut berubah. Enter: saudara · Tab: anak",
- "생각이 꼬리를 무는 마인드맵": "Peta pikiran tempat satu ide memunculkan ide berikutnya",
- "가입도 설치도 없이 바로 시작하세요. 맵은 이 브라우저에 자동으로 저장됩니다.": "Mulai sekarang juga tanpa daftar dan tanpa instal. Peta tersimpan otomatis di browser ini.",
- "그리던 맵으로 돌아가기": "Kembali ke peta saya",
- "'최근 맵'": "'Peta terbaru'",
- "`노드 ${count}개`": "`${count} simpul`",
- "예시 더 보기": "Contoh lainnya",
- "'사용법'": "'Cara pakai'",
  "'이전 기록'": "'Riwayat versi'",
  "되돌릴 시점을 고르세요": "Pilih waktu yang ingin dipulihkan",
  "이전 기록으로 되돌렸어요. 실행 취소로 돌아갈 수 있습니다.": "Versi sebelumnya dipulihkan. Gunakan Urungkan untuk kembali.",
@@ -151,6 +141,10 @@
  ">예시<": ">Contoh<",
  ">가이드<": ">Panduan<",
  "aria-label=\"메뉴\"": "aria-label=\"Menu\"",
- "'개인정보처리방침'": "'Kebijakan Privasi'",
- "'문의'": "'Kontak'"
+ "마인드맵 — 로그인 없이 바로 그리고 링크 하나로 공유하는 무료 온라인 마인드맵": "Peta Pikiran — Mind Map Online Gratis, Tanpa Daftar, Bagikan lewat Satu Tautan",
+ "content=\"마인드맵\"": "content=\"Peta Pikiran\"",
+ "\"name\":\"마인드맵\"": "\"name\":\"Peta Pikiran\"",
+ "title=\"마인드맵\"": "title=\"Peta Pikiran\"",
+ "<h1>마인드맵</h1>": "<h1>Peta Pikiran</h1>",
+ "' · 마인드맵'": "' · Peta Pikiran'"
 }

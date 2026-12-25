@@ -35,23 +35,35 @@ BRAND_SVG = re.compile(r'<svg viewBox="0 0 47 32".*?</svg>', re.S)
 CONTACT_URL = 'https://github.com/taetaetae/ideatail/issues'
 GUIDE_HEADER = re.compile(r'<header>.*?</header>\n\n?', re.S)
 GUIDE_FOOTER = re.compile(r'<footer>.*?</footer>\n', re.S)
-SITE_STYLE_BLOCK = re.compile(r'(<style id="site">.*?</style>\n)?</head>', re.S)
-GNB_BLOCK = re.compile(r'<body>\n(<div class="gnb">.*?</div>\n)?', re.S)
-SITE_STYLE = '''<style id="site">
-.gnb{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;height:52px;padding:0 16px;border-bottom:1px solid var(--line);background:var(--bg)}
-.gnb .brand{display:flex;align-items:center;gap:8px;margin-right:auto;color:inherit;font-weight:800;text-decoration:none}
-.gnb svg{width:44px;height:30px}
+SITE_HEAD_BLOCK = re.compile(r'(<style id="site">.*?</style>\n(<script id="theme">.*?</script>\n)?)?</head>', re.S)
+GNB_BLOCK = re.compile(r'<body>\n(<div class="gnb">.*?</div>\n|<header class="gnb">.*?</header>\n<script>.*?</script>\n)?', re.S)
+SITE_HEAD = '''<style id="site">
+:root,:root[data-theme="light"]{color-scheme:light;--bg:#fff;--ink:#212529;--soft:#495057;--line:#dee2e6;--panel:#f8f9fa;--strong:#212529;--strong-ink:#fff;--gnb:#fff;--hover:#f1f3f5}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#16181c;--ink:#e9ecef;--soft:#adb5bd;--line:#3a3f45;--panel:#23262b;--strong:#e9ecef;--strong-ink:#16181c;--gnb:#23262b;--hover:#30353b}
+main{max-width:860px}
+.gnb{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:8px;height:52px;margin:0;padding:0 12px;border-bottom:1px solid var(--line);background:var(--gnb);line-height:1.2}
+.gnb .brand{display:flex;align-items:center;margin-right:auto;padding:2px 4px;border-radius:10px;color:inherit}
+.gnb .brand:hover{background:var(--hover)}
+.gnb .brand svg{width:50px;height:34px}
+.gnb .corner{display:flex;align-items:center;gap:8px}
 .gnb nav{display:flex;gap:2px}
-.gnb nav a{padding:5px 10px;border-radius:9px;color:inherit;font-size:14px;text-decoration:none}
-.gnb nav a:hover,.gnb nav a[aria-current]{background:var(--panel)}
-.gnb .cta{padding:6px 14px;font-size:14px}
+.gnb nav a,.gnb .menu{height:36px;padding:0 10px;border:0;border-radius:9px;background:transparent;color:var(--ink);font:inherit;font-size:14px;line-height:36px;text-decoration:none;cursor:pointer}
+.gnb nav a:hover,.gnb nav a[aria-current],.gnb .menu:hover{background:var(--hover)}
+.gnb select,.gnb .theme{height:36px;border:1px solid var(--line);border-radius:18px;background:var(--gnb);color:var(--ink);font:inherit;font-size:13px;cursor:pointer}
+.gnb select{max-width:132px;padding:0 8px}
+.gnb .theme{padding:0 12px;font-weight:600}
+.gnb .theme:hover{background:var(--hover)}
+.gnb .menu{display:none;flex:none;font-size:18px}
 footer p{margin-bottom:10px}
 footer a{color:inherit}
 footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
 footer .links a{text-decoration:none}
 footer .links a:hover{text-decoration:underline}
-@media (max-width:600px){.gnb{padding:0 10px}.gnb .brand span,.gnb .cta{display:none}}
+@media (max-width:760px){.gnb .menu{display:block}.gnb .corner{position:absolute;right:8px;top:58px;display:none;flex-direction:column;align-items:stretch;padding:8px;border:1px solid var(--line);border-radius:14px;background:var(--gnb);box-shadow:0 4px 16px rgba(0,0,0,.12)}.gnb.open .corner{display:flex}.gnb nav{flex-direction:column}.gnb select{max-width:none}}
 </style>
+<script id="theme">try{var savedTheme=localStorage.getItem('mindmap.theme')}catch(e){}document.documentElement.dataset.theme=savedTheme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
+'''
+GNB_SCRIPT = '''<script>(function(){var root=document.documentElement,bar=document.querySelector('.gnb'),theme=bar.querySelector('.theme'),menu=bar.querySelector('.menu');function label(){theme.textContent=root.dataset.theme==='dark'?theme.dataset.dark:theme.dataset.light}theme.onclick=function(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('mindmap.theme',root.dataset.theme)}catch(e){}label()};bar.querySelector('select').onchange=function(){location.href=this.value};menu.onclick=function(){menu.setAttribute('aria-expanded',bar.classList.toggle('open'))};document.addEventListener('pointerdown',function(e){if(!bar.contains(e.target)){bar.classList.remove('open');menu.setAttribute('aria-expanded','false')}});label()})()</script>
 '''
 EXAMPLE_STYLE = '''
 :root{color-scheme:light dark;--bg:#fff;--ink:#212529;--soft:#495057;--line:#dee2e6;--panel:#f8f9fa;--strong:#212529;--strong-ink:#fff}
@@ -95,14 +107,22 @@ def load_site(code):
     return json.loads((ROOT / 'tools' / 'site' / f'{code}.json').read_text())
 
 
-def site_gnb(code, app, current, brand_svg):
+def site_gnb(code, app, current, brand_svg, urls):
     escape = html.escape
     site, strings = load_site(code), load_examples(code)
     links = ''.join(
         f'<a href="{app}{path}"{" aria-current=\"page\"" if key == current else ""}>{escape(site[label])}</a>'
         for key, path, label in [('home', '', 'nav_home'), ('examples', 'examples/', 'nav_examples'), ('guide', 'guide/', 'nav_guide')])
-    return (f'<div class="gnb"><a class="brand" href="{app}">{brand_svg}<span>{escape(strings["brand"])}</span></a>'
-            f'<nav>{links}</nav><a class="cta" href="{app}">{escape(strings["start"])}</a></div>\n')
+    options = ''.join(
+        f'<option value="{url}"{" selected" if other == code else ""}>{LANGS[other]["name"]}</option>' for other, url in urls.items())
+    return (f'<header class="gnb"><a class="brand" href="{app}" title="{escape(strings["brand"])}" aria-label="{escape(strings["brand"])}">{brand_svg}</a>'
+            f'<div class="corner"><nav>{links}</nav><select aria-label="Language">{options}</select>'
+            f'<button class="theme" type="button" data-dark="{escape(site["theme_dark"])}" data-light="{escape(site["theme_light"])}"></button></div>'
+            f'<button class="menu" type="button" aria-label="{escape(site["menu"])}" aria-expanded="false">☰</button></header>\n' + GNB_SCRIPT)
+
+
+def lang_links(urls):
+    return ' · '.join(f'<a href="{url}" hreflang="{other}" lang="{other}">{LANGS[other]["name"]}</a>' for other, url in urls.items())
 
 
 def site_footer(code, app, langs):
@@ -207,12 +227,10 @@ def build_guides(codes):
         text = GUIDE_HEADER.sub('', text, count=1)
         text = GUIDE_FOOTER.sub('', text, count=1)
         text = GUIDE_NAV.sub('', text)
-        links = ' · '.join(
-            f'<a href="../../{LANGS[other]["path"]}guide/" hreflang="{other}" lang="{other}">{LANGS[other]["name"]}</a>'
-            for other in built)
-        text = SITE_STYLE_BLOCK.sub(lambda match: SITE_STYLE + '</head>', text, count=1)
-        text = GNB_BLOCK.sub(lambda match: '<body>\n' + site_gnb(code, '../', 'guide', brand_svg), text, count=1)
-        text = text.replace('</main>', site_footer(code, '../', links) + '</main>', 1)
+        urls = {other: f'../../{LANGS[other]["path"]}guide/' for other in built}
+        text = SITE_HEAD_BLOCK.sub(lambda match: SITE_HEAD + '</head>', text, count=1)
+        text = GNB_BLOCK.sub(lambda match: '<body>\n' + site_gnb(code, '../', 'guide', brand_svg, urls), text, count=1)
+        text = text.replace('</main>', site_footer(code, '../', lang_links(urls)) + '</main>', 1)
         if code != 'ko':
             check_no_korean(text, f'{code}/guide/index.html')
         path.write_text(text)
@@ -241,9 +259,7 @@ def site_page(codes, code, strings, suffix, title, description, body, icon, bran
     home = '../' * depth
     app = home + LANGS[code]['path']
     url = f'{BASE}{LANGS[code]["path"]}{suffix}'
-    langs = ' · '.join(
-        f'<a href="{home}{LANGS[other]["path"]}{suffix}" hreflang="{other}" lang="{other}">{LANGS[other]["name"]}</a>'
-        for other in codes)
+    urls = {other: f'{home}{LANGS[other]["path"]}{suffix}' for other in codes}
     return f'''<!doctype html>
 <html lang="{code}">
 <head>
@@ -261,11 +277,11 @@ def site_page(codes, code, strings, suffix, title, description, body, icon, bran
 <meta name="twitter:card" content="summary_large_image">
 {icon}
 <style>{EXAMPLE_STYLE}</style>
-{SITE_STYLE}</head>
+{SITE_HEAD}</head>
 <body>
-{site_gnb(code, app, current, brand_svg)}<main>
+{site_gnb(code, app, current, brand_svg, urls)}<main>
 {body}
-{site_footer(code, app, langs)}</main>
+{site_footer(code, app, lang_links(urls))}</main>
 </body>
 </html>
 '''
@@ -353,7 +369,7 @@ def build_redirects(suffixes):
 <html lang="{DEFAULT_LANG}">
 <head>
 <meta charset="utf-8">
-<title>Ideatail</title>
+<title>마인드맵</title>
 <link rel="canonical" href="{url}">
 <script>location.replace('{target}' + location.search + location.hash);</script>
 <meta http-equiv="refresh" content="0;url={target}">

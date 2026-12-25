@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mindmap-Anleitung – Mindmaps kostenlos online erstellen | Ideatail</title>
+<title>Mindmap-Anleitung – Mindmaps kostenlos online erstellen</title>
 <meta name="description" content="So nutzt du ein kostenloses Online-Tool nur für Mindmaps. Äste mit Tab wachsen lassen, durch Gedrückthalten umhängen, per passwortgeschütztem Link teilen, dazu Tastenkürzel, Export und FAQ.">
 <link rel="canonical" href="https://taetaetae.github.io/ideatail/de/guide/">
 <link rel="alternate" hreflang="ko" href="https://taetaetae.github.io/ideatail/ko/guide/">
@@ -18,7 +18,7 @@
 <link rel="alternate" hreflang="vi" href="https://taetaetae.github.io/ideatail/vi/guide/">
 <link rel="alternate" hreflang="x-default" href="https://taetaetae.github.io/ideatail/ko/guide/">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Ideatail">
+<meta property="og:site_name" content="Mindmap">
 <meta property="og:title" content="Mindmap-Anleitung">
 <meta property="og:description" content="Äste mit einem Tab wachsen lassen und mit einem Link teilen. Die Anleitung zum kostenlosen Online-Tool für Mindmaps.">
 <meta property="og:url" content="https://taetaetae.github.io/ideatail/de/guide/">
@@ -56,23 +56,34 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-si
 .langs a{color:inherit}
 </style>
 <style id="site">
-.gnb{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;height:52px;padding:0 16px;border-bottom:1px solid var(--line);background:var(--bg)}
-.gnb .brand{display:flex;align-items:center;gap:8px;margin-right:auto;color:inherit;font-weight:800;text-decoration:none}
-.gnb svg{width:44px;height:30px}
+:root,:root[data-theme="light"]{color-scheme:light;--bg:#fff;--ink:#212529;--soft:#495057;--line:#dee2e6;--panel:#f8f9fa;--strong:#212529;--strong-ink:#fff;--gnb:#fff;--hover:#f1f3f5}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#16181c;--ink:#e9ecef;--soft:#adb5bd;--line:#3a3f45;--panel:#23262b;--strong:#e9ecef;--strong-ink:#16181c;--gnb:#23262b;--hover:#30353b}
+main{max-width:860px}
+.gnb{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:8px;height:52px;margin:0;padding:0 12px;border-bottom:1px solid var(--line);background:var(--gnb);line-height:1.2}
+.gnb .brand{display:flex;align-items:center;margin-right:auto;padding:2px 4px;border-radius:10px;color:inherit}
+.gnb .brand:hover{background:var(--hover)}
+.gnb .brand svg{width:50px;height:34px}
+.gnb .corner{display:flex;align-items:center;gap:8px}
 .gnb nav{display:flex;gap:2px}
-.gnb nav a{padding:5px 10px;border-radius:9px;color:inherit;font-size:14px;text-decoration:none}
-.gnb nav a:hover,.gnb nav a[aria-current]{background:var(--panel)}
-.gnb .cta{padding:6px 14px;font-size:14px}
+.gnb nav a,.gnb .menu{height:36px;padding:0 10px;border:0;border-radius:9px;background:transparent;color:var(--ink);font:inherit;font-size:14px;line-height:36px;text-decoration:none;cursor:pointer}
+.gnb nav a:hover,.gnb nav a[aria-current],.gnb .menu:hover{background:var(--hover)}
+.gnb select,.gnb .theme{height:36px;border:1px solid var(--line);border-radius:18px;background:var(--gnb);color:var(--ink);font:inherit;font-size:13px;cursor:pointer}
+.gnb select{max-width:132px;padding:0 8px}
+.gnb .theme{padding:0 12px;font-weight:600}
+.gnb .theme:hover{background:var(--hover)}
+.gnb .menu{display:none;flex:none;font-size:18px}
 footer p{margin-bottom:10px}
 footer a{color:inherit}
 footer .links{display:flex;flex-wrap:wrap;gap:4px 18px}
 footer .links a{text-decoration:none}
 footer .links a:hover{text-decoration:underline}
-@media (max-width:600px){.gnb{padding:0 10px}.gnb .brand span,.gnb .cta{display:none}}
+@media (max-width:760px){.gnb .menu{display:block}.gnb .corner{position:absolute;right:8px;top:58px;display:none;flex-direction:column;align-items:stretch;padding:8px;border:1px solid var(--line);border-radius:14px;background:var(--gnb);box-shadow:0 4px 16px rgba(0,0,0,.12)}.gnb.open .corner{display:flex}.gnb nav{flex-direction:column}.gnb select{max-width:none}}
 </style>
+<script id="theme">try{var savedTheme=localStorage.getItem('mindmap.theme')}catch(e){}document.documentElement.dataset.theme=savedTheme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
 </head>
 <body>
-<div class="gnb"><a class="brand" href="../"><svg viewBox="0 0 47 32" aria-hidden="true"><g fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M23.5 16C31 16 29 6 36 6" stroke="#e8590c"/><path d="M23.5 16C31 16 29 26 36 26" stroke="#1c7ed6"/><path d="M23.5 16C16 16 18 8 11 8" stroke="#2f9e44"/><path d="M23.5 16C16 16 18 24 11 24" stroke="#ae3ec9"/></g><rect x="36" y="2.5" width="10" height="7" rx="3.5" fill="#e8590c"/><rect x="36" y="22.5" width="10" height="7" rx="3.5" fill="#1c7ed6"/><rect x="1" y="4.5" width="10" height="7" rx="3.5" fill="#2f9e44"/><rect x="1" y="20.5" width="10" height="7" rx="3.5" fill="#ae3ec9"/><rect x="14.5" y="10" width="18" height="12" rx="6" fill="currentColor"/></svg><span>Ideatail</span></a><nav><a href="../">Start</a><a href="../examples/">Beispiele</a><a href="../guide/" aria-current="page">Anleitung</a></nav><a class="cta" href="../">Mit leerer Mindmap starten</a></div>
+<header class="gnb"><a class="brand" href="../" title="Mindmap" aria-label="Mindmap"><svg viewBox="0 0 47 32" aria-hidden="true"><g fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M23.5 16C31 16 29 6 36 6" stroke="#e8590c"/><path d="M23.5 16C31 16 29 26 36 26" stroke="#1c7ed6"/><path d="M23.5 16C16 16 18 8 11 8" stroke="#2f9e44"/><path d="M23.5 16C16 16 18 24 11 24" stroke="#ae3ec9"/></g><rect x="36" y="2.5" width="10" height="7" rx="3.5" fill="#e8590c"/><rect x="36" y="22.5" width="10" height="7" rx="3.5" fill="#1c7ed6"/><rect x="1" y="4.5" width="10" height="7" rx="3.5" fill="#2f9e44"/><rect x="1" y="20.5" width="10" height="7" rx="3.5" fill="#ae3ec9"/><rect x="14.5" y="10" width="18" height="12" rx="6" fill="currentColor"/></svg></a><div class="corner"><nav><a href="../">Start</a><a href="../examples/">Beispiele</a><a href="../guide/" aria-current="page">Anleitung</a></nav><select aria-label="Language"><option value="../../ko/guide/">한국어</option><option value="../../en/guide/">English</option><option value="../../es/guide/">Español</option><option value="../../pt/guide/">Português</option><option value="../../ja/guide/">日本語</option><option value="../../zh/guide/">中文</option><option value="../../fr/guide/">Français</option><option value="../../de/guide/" selected>Deutsch</option><option value="../../id/guide/">Bahasa Indonesia</option><option value="../../vi/guide/">Tiếng Việt</option></select><button class="theme" type="button" data-dark="☀ Hell" data-light="☾ Dunkel"></button></div><button class="menu" type="button" aria-label="Menü" aria-expanded="false">☰</button></header>
+<script>(function(){var root=document.documentElement,bar=document.querySelector('.gnb'),theme=bar.querySelector('.theme'),menu=bar.querySelector('.menu');function label(){theme.textContent=root.dataset.theme==='dark'?theme.dataset.dark:theme.dataset.light}theme.onclick=function(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('mindmap.theme',root.dataset.theme)}catch(e){}label()};bar.querySelector('select').onchange=function(){location.href=this.value};menu.onclick=function(){menu.setAttribute('aria-expanded',bar.classList.toggle('open'))};document.addEventListener('pointerdown',function(e){if(!bar.contains(e.target)){bar.classList.remove('open');menu.setAttribute('aria-expanded','false')}});label()})()</script>
 <main>
 <h1>Kostenlose Online-Mindmap, die mitten auf einem leeren Blatt beginnt</h1>
 <p class="lead">Das ist keine Mindmap-Vorlage, die in einem allgemeinen Diagramm-Tool steckt. Dieses Tool ist nur für Mindmaps gemacht. Du öffnest die Seite, und in der Mitte steht ein Thema; drücke <kbd>Tab</kbd>, und ein Ast wächst. Ohne Anmeldung und ohne Installation.</p>
@@ -144,7 +155,7 @@ footer .links a:hover{text-decoration:underline}
 
 <p style="margin-top:40px"><a class="cta" href="../">Mindmap erstellen</a></p>
 <footer>
-  <p>Ideatail ist ein kostenloses Online-Tool zum Erstellen von Mindmaps ohne Anmeldung. Deine Mindmaps werden nur in deinem Browser gespeichert.</p>
+  <p>Mindmap ist ein kostenloses Online-Tool zum Erstellen von Mindmaps ohne Anmeldung. Deine Mindmaps werden nur in deinem Browser gespeichert.</p>
   <nav class="links"><a href="../examples/">Beispiele</a><a href="../guide/">Über das Tool und Anleitung</a><a href="../privacy/">Datenschutz</a><a href="https://github.com/taetaetae/ideatail/issues" rel="noopener noreferrer">Kontakt</a></nav>
   <nav class="langs"><a href="../../ko/guide/" hreflang="ko" lang="ko">한국어</a> · <a href="../../en/guide/" hreflang="en" lang="en">English</a> · <a href="../../es/guide/" hreflang="es" lang="es">Español</a> · <a href="../../pt/guide/" hreflang="pt" lang="pt">Português</a> · <a href="../../ja/guide/" hreflang="ja" lang="ja">日本語</a> · <a href="../../zh/guide/" hreflang="zh" lang="zh">中文</a> · <a href="../../fr/guide/" hreflang="fr" lang="fr">Français</a> · <a href="../../de/guide/" hreflang="de" lang="de">Deutsch</a> · <a href="../../id/guide/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../vi/guide/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
 </footer>

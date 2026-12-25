@@ -1,8 +1,5 @@
 {
- "마인드맵 — 로그인 없이 바로 그리고 링크 하나로 공유하는 무료 온라인 마인드맵 | Ideatail": "Mapa Mental — Criar mapa mental online grátis, sem cadastro, com link para compartilhar | Ideatail",
  "백지 한가운데 주제에서 Tab 한 번으로 가지를 뻗는 무료 온라인 마인드맵. 로그인 없이 바로 쓰고, 링크 하나로 공유하며 비밀번호로 잠글 수 있습니다. 이미지·PDF·마크다운 내보내기와 다크 모드를 지원합니다.": "Criador de mapa mental online grátis que começa com um tema numa tela em branco. Pressione Tab para criar ramos, compartilhe com um único link e proteja-o com senha. Sem cadastro. Exporte para PNG, PDF e Markdown, com modo escuro.",
- "<h1>Ideatail 마인드맵</h1>": "<h1>Ideatail — Mapa Mental</h1>",
- "소개와 사용법": "Sobre e guia",
  "제목 없는 맵": "Mapa sem título",
  "맵 제목": "Título do mapa",
  "밝은 화면과 어두운 화면을 바꿉니다": "Alternar entre claro e escuro",
@@ -133,13 +130,6 @@
  "☰ 목록": "☰ Tópicos",
  "<b>목록</b>": "<b>Tópicos</b>",
  "목록에서 글자를 고치면 맵도 함께 바뀝니다. Enter 옆 가지 · Tab 아래 가지": "Edite o texto aqui e o mapa muda junto. Enter: irmão · Tab: filho",
- "생각이 꼬리를 무는 마인드맵": "Um mapa mental em que uma ideia puxa a outra",
- "가입도 설치도 없이 바로 시작하세요. 맵은 이 브라우저에 자동으로 저장됩니다.": "Comece na hora, sem cadastro nem instalação. Seus mapas são salvos automaticamente neste navegador.",
- "그리던 맵으로 돌아가기": "Voltar ao meu mapa",
- "'최근 맵'": "'Mapas recentes'",
- "`노드 ${count}개`": "`${count} nós`",
- "예시 더 보기": "Mais exemplos",
- "'사용법'": "'Como usar'",
  "'이전 기록'": "'Histórico de versões'",
  "되돌릴 시점을 고르세요": "Escolha um momento para restaurar",
  "이전 기록으로 되돌렸어요. 실행 취소로 돌아갈 수 있습니다.": "Versão anterior restaurada. Use Desfazer para voltar.",
@@ -151,6 +141,10 @@
  ">예시<": ">Exemplos<",
  ">가이드<": ">Guia<",
  "aria-label=\"메뉴\"": "aria-label=\"Menu\"",
- "'개인정보처리방침'": "'Política de Privacidade'",
- "'문의'": "'Contato'"
+ "마인드맵 — 로그인 없이 바로 그리고 링크 하나로 공유하는 무료 온라인 마인드맵": "Mapa Mental — Criar mapa mental online grátis, sem cadastro, com link para compartilhar",
+ "content=\"마인드맵\"": "content=\"Mapa Mental\"",
+ "\"name\":\"마인드맵\"": "\"name\":\"Mapa Mental\"",
+ "title=\"마인드맵\"": "title=\"Mapa Mental\"",
+ "<h1>마인드맵</h1>": "<h1>Mapa Mental</h1>",
+ "' · 마인드맵'": "' · Mapa Mental'"
 }

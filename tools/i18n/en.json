@@ -1,8 +1,5 @@
 {
- "마인드맵 — 로그인 없이 바로 그리고 링크 하나로 공유하는 무료 온라인 마인드맵 | Ideatail": "Mind Map — Free Online Mind Map Maker, No Sign-up, Share with One Link | Ideatail",
  "백지 한가운데 주제에서 Tab 한 번으로 가지를 뻗는 무료 온라인 마인드맵. 로그인 없이 바로 쓰고, 링크 하나로 공유하며 비밀번호로 잠글 수 있습니다. 이미지·PDF·마크다운 내보내기와 다크 모드를 지원합니다.": "A free online mind map maker that starts from one topic on a blank canvas. Press Tab to grow branches, share with a single link and lock it with a password. No sign-up. Export to PNG, PDF and Markdown, with dark mode.",
- "<h1>Ideatail 마인드맵</h1>": "<h1>Ideatail — Mind Map</h1>",
- "소개와 사용법": "About and guide",
  "제목 없는 맵": "Untitled map",
  "맵 제목": "Map title",
  "밝은 화면과 어두운 화면을 바꿉니다": "Switch between light and dark",
@@ -133,13 +130,6 @@
  "☰ 목록": "☰ Outline",
  "<b>목록</b>": "<b>Outline</b>",
  "목록에서 글자를 고치면 맵도 함께 바뀝니다. Enter 옆 가지 · Tab 아래 가지": "Edit text here and the map changes too. Enter: sibling · Tab: child",
- "생각이 꼬리를 무는 마인드맵": "A mind map where one idea leads to the next",
- "가입도 설치도 없이 바로 시작하세요. 맵은 이 브라우저에 자동으로 저장됩니다.": "Start right away — no sign-up, no install. Your maps are saved automatically in this browser.",
- "그리던 맵으로 돌아가기": "Back to my map",
- "'최근 맵'": "'Recent maps'",
- "`노드 ${count}개`": "`${count} nodes`",
- "예시 더 보기": "More examples",
- "'사용법'": "'How to use'",
  "'이전 기록'": "'Version history'",
  "되돌릴 시점을 고르세요": "Choose a point to restore",
  "이전 기록으로 되돌렸어요. 실행 취소로 돌아갈 수 있습니다.": "Restored the earlier version. Use Undo to go back.",
@@ -151,6 +141,10 @@
  ">예시<": ">Examples<",
  ">가이드<": ">Guide<",
  "aria-label=\"메뉴\"": "aria-label=\"Menu\"",
- "'개인정보처리방침'": "'Privacy Policy'",
- "'문의'": "'Contact'"
+ "마인드맵 — 로그인 없이 바로 그리고 링크 하나로 공유하는 무료 온라인 마인드맵": "Mind Map — Free Online Mind Map Maker, No Sign-up, Share with One Link",
+ "content=\"마인드맵\"": "content=\"Mind Map\"",
+ "\"name\":\"마인드맵\"": "\"name\":\"Mind Map\"",
+ "title=\"마인드맵\"": "title=\"Mind Map\"",
+ "<h1>마인드맵</h1>": "<h1>Mind Map</h1>",
+ "' · 마인드맵'": "' · Mind Map'"
 }
