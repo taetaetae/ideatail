@@ -154,5 +154,14 @@
  "주제\\n  가지 1\\n    세부 내용\\n  가지 2": "Tema\\n  Rama 1\\n    Detalle\\n  Rama 2",
  "맵으로 만들기": "Crear mapa",
  "붙여 넣을 내용을 찾지 못했어요": "No se encontró nada que pegar",
- "레이아웃 바꾸기": "Cambiar diseño"
+ "레이아웃 바꾸기": "Cambiar diseño",
+ ">빈칸<": ">Hueco<",
+ "이 가지를 빈칸 문제로 내거나 되돌립니다": "Convierte esta rama en una pregunta de completar, o deshazlo",
+ ">암기 모드<": ">Modo estudio<",
+ "빈칸으로 고른 가지를 가리고, 누르면 정답을 보여 줍니다": "Oculta las ramas marcadas como huecos; pulsa una para ver la respuesta",
+ "PDF (A4 한 장에 맞춤)": "PDF (ajustado a una página A4)",
+ "빈칸 문제지 + 정답지 (A4 PDF)": "Ficha + solucionario (PDF A4)",
+ "먼저 노드를 고르고 빈칸을 눌러 문제로 낼 가지를 정하세요": "Primero selecciona un nodo y pulsa Hueco para elegir las ramas a preguntar",
+ "'문제지'": "'Ficha'",
+ "'정답지'": "'Solucionario'"
 }

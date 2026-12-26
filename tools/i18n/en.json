@@ -154,5 +154,14 @@
  "주제\\n  가지 1\\n    세부 내용\\n  가지 2": "Topic\\n  Branch 1\\n    Detail\\n  Branch 2",
  "맵으로 만들기": "Create map",
  "붙여 넣을 내용을 찾지 못했어요": "Nothing to paste was found",
- "레이아웃 바꾸기": "Change layout"
+ "레이아웃 바꾸기": "Change layout",
+ ">빈칸<": ">Blank<",
+ "이 가지를 빈칸 문제로 내거나 되돌립니다": "Turn this branch into a fill-in-the-blank question, or undo it",
+ ">암기 모드<": ">Study mode<",
+ "빈칸으로 고른 가지를 가리고, 누르면 정답을 보여 줍니다": "Hides the branches you marked as blanks; click one to reveal the answer",
+ "PDF (A4 한 장에 맞춤)": "PDF (fit to one A4 page)",
+ "빈칸 문제지 + 정답지 (A4 PDF)": "Worksheet + answer key (A4 PDF)",
+ "먼저 노드를 고르고 빈칸을 눌러 문제로 낼 가지를 정하세요": "First select a node and press Blank to choose the branches to quiz",
+ "'문제지'": "'Worksheet'",
+ "'정답지'": "'Answer key'"
 }

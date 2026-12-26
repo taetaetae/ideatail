@@ -50,6 +50,9 @@ html,body{margin:0;height:100%;overflow:hidden;touch-action:pan-x pan-y;backgrou
 .node[data-shape="1"]{border-radius:4px}
 .node[data-shape="2"]{border-radius:999px}
 .node[data-shape="3"]{padding:.7em 1.3em;border-radius:50%}
+.node[data-quiz] .text{text-decoration:underline dotted;text-underline-offset:.25em}
+.node[data-quiz]::before{content:attr(data-quiz);position:absolute;left:-.7em;top:-.7em;min-width:1.6em;height:1.6em;border-radius:.8em;background:#f08c00;color:#fff;font-size:11px;font-weight:700;line-height:1.6em;text-align:center}
+#world.study .node[data-quiz]:not(.shown) .text{visibility:hidden}
 .node.selected{box-shadow:0 0 0 3px var(--bg),0 0 0 6px #4dabf7}
 .node.lifted{z-index:5;opacity:.88;pointer-events:none;box-shadow:0 14px 30px rgba(0,0,0,.3)}
 .node.drop{box-shadow:0 0 0 3px var(--bg),0 0 0 7px #2f9e44}
@@ -213,6 +216,7 @@ dialog button.primary{border-color:var(--strong);background:var(--strong);color:
     <span class="sep"></span>
     <button tabindex="-1" data-act="note">Note</button>
     <button tabindex="-1" data-act="link">Link</button>
+    <button tabindex="-1" data-act="quiz" title="Turn this branch into a fill-in-the-blank question, or undo it">Blank</button>
     <button tabindex="-1" data-act="ai" title="Copy this branch as text for AI">AI copy</button>
   </div>
   <div id="swatches" hidden></div>
@@ -249,6 +253,7 @@ dialog button.primary{border-color:var(--strong);background:var(--strong);color:
   <button tabindex="-1" data-act="layout3" title="Spread down">↓</button>
   <button tabindex="-1" data-act="layout4" title="Spread up">↑</button>
   <button tabindex="-1" data-act="layout5" title="Spread in a circle">◎</button>
+  <button tabindex="-1" data-act="study" title="Hides the branches you marked as blanks; click one to reveal the answer" aria-pressed="false" hidden>Study mode</button>
   <button tabindex="-1" data-act="tidy" title="Move manually placed nodes back to the automatic layout" hidden>Reset positions</button>
   <span class="sep"></span>
   <button tabindex="-1" data-act="import">Import</button>
@@ -281,6 +286,7 @@ const TOUR_STEPS = [
   ['Save and share', 'Changes are saved automatically in this browser. Use Save to name the map and My maps to open it again.\nShare creates a link (password optional), and Export creates PNG, PDF, JSON or Markdown files.'],
   ['Bottom-left tools', 'Zoom, fit to screen, minimap, find a node and full screen live here.\nYou can replay this tour any time with the ? button.'],
 ];
+const SHEET_BLANK = 1, SHEET_ANSWER = 2, A4_SHORT = 595.28, A4_LONG = 841.89, A4_MARGIN = 28, A4_MAX_SCALE = 1.5;
 const LAYOUT_COUNT = 6, RADIAL = 5, RING_GAP = 44;
 const EXAMPLE_SLUG = /^[a-z0-9-]+$/;
 const CROSS_GAP_VERTICAL = 24, LIFT_DELAY = 450, EXPORT_PADDING = 40, EXPORT_MAX_PIXELS = 8000;
@@ -301,6 +307,7 @@ const side = document.getElementById('side');
 const zoomLabel = document.getElementById('zoomLabel');
 const tourEl = document.getElementById('tour');
 const startEl = document.getElementById('start');
+const studyButton = bar.querySelector('[data-act="study"]');
 const sharedEl = document.getElementById('shared');
 const gnb = document.getElementById('gnb');
 const menuToggle = document.getElementById('menuToggle');
@@ -385,6 +392,7 @@ function cleanAttrs(raw) {
   if (raw.w === 0 || raw.w === 1) a.w = raw.w;
   if (raw.i === 1) a.i = 1;
   if (raw.f === 1) a.f = 1;
+  if (raw.q === 1) a.q = 1;
   if (Number.isInteger(raw.z) && raw.z && Math.abs(raw.z) <= 6) a.z = raw.z;
   if (typeof raw.n === 'string' && raw.n) a.n = raw.n;
   const link = typeof raw.l === 'string' && safeUrl(raw.l);
@@ -396,6 +404,12 @@ function cleanAttrs(raw) {
 
 function makeNode(text, parent) {
   return { id: ++seq, text, parent, children: [], a: {}, el: null, phase: Math.random() * 6.28, speed: 0.6 + Math.random() * 0.6 };
+}
+
+function setStudy(on) {
+  world.classList.toggle('study', on);
+  studyButton.setAttribute('aria-pressed', on);
+  if (!on) world.querySelectorAll('.node.shown').forEach(el => el.classList.remove('shown'));
 }
 
 function isUntouched() {
@@ -1135,6 +1149,13 @@ function render() {
     el._node.cx = undefined;
   }
 
+  let quizCount = 0;
+  for (const n of all) {
+    if (n.a.q && n.parent) n.el.dataset.quiz = ++quizCount;
+    else delete n.el.dataset.quiz;
+  }
+  studyButton.hidden = !quizCount;
+  if (!quizCount) setStudy(false);
   startEl.hidden = !isUntouched();
   startEl.style.top = root.el.offsetHeight / 2 + 22 + 'px';
   for (const n of all) {
@@ -1467,7 +1488,7 @@ function textLines(n) {
   return lines;
 }
 
-function buildSvg() {
+function buildSvg(sheet) {
   const minX = Math.min(...all.map(n => n.x)) - EXPORT_PADDING, minY = Math.min(...all.map(n => n.y)) - EXPORT_PADDING;
   const width = Math.max(...all.map(n => n.x + n.w)) + EXPORT_PADDING - minX, height = Math.max(...all.map(n => n.y + n.h)) + EXPORT_PADDING - minY;
   const parts = [
@@ -1483,16 +1504,23 @@ function buildSvg() {
     const radiusX = corner.endsWith('%') ? n.w / 2 : Math.min(parseFloat(corner), n.h / 2);
     const radiusY = corner.endsWith('%') ? n.h / 2 : radiusX;
     parts.push(`<rect x="${n.x + 1}" y="${n.y + 1}" width="${n.w - 2}" height="${n.h - 2}" rx="${radiusX}" ry="${radiusY}" fill="${style.backgroundColor}" stroke="${style.borderTopColor}" stroke-width="2"/>`);
+    const quiz = sheet && n.el.dataset.quiz;
+    if (quiz) parts.push(`<circle cx="${n.x}" cy="${n.y}" r="10" fill="#f08c00"/><text x="${n.x}" y="${n.y}" text-anchor="middle" dominant-baseline="central" font-family="${escapeXml(style.fontFamily)}" font-size="11" font-weight="700" fill="#fff">${quiz}</text>`);
+    if (quiz && sheet === SHEET_BLANK) continue;
     for (const line of textLines(n)) {
       parts.push(`<text x="${n.x + line.left}" y="${n.y + line.top + line.height / 2}" dominant-baseline="central" font-family="${escapeXml(style.fontFamily)}" font-size="${style.fontSize}" font-weight="${style.fontWeight}" font-style="${style.fontStyle}" fill="${style.color}" xml:space="preserve">${escapeXml(line.text)}</text>`);
     }
+  }
+  if (sheet) {
+    const label = (mapTitle || root.text) + ' · ' + (sheet === SHEET_BLANK ? 'Worksheet' : 'Answer key');
+    parts.push(`<text x="${minX + 12}" y="${minY + 18}" font-family="${escapeXml(getComputedStyle(root.el).fontFamily)}" font-size="13" fill="${getComputedStyle(document.documentElement).getPropertyValue('--muted').trim()}">${escapeXml(label)}</text>`);
   }
   parts.push('</svg>');
   return { svg: parts.join(''), width, height };
 }
 
-async function rasterize(type) {
-  const { svg, width, height } = buildSvg();
+async function rasterize(type, sheet) {
+  const { svg, width, height } = buildSvg(sheet);
   const scale = Math.min(2, EXPORT_MAX_PIXELS / Math.max(width, height));
   const url = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
   try {
@@ -1508,11 +1536,7 @@ async function rasterize(type) {
   }
 }
 
-async function toPdf() {
-  const { blob, width, height, pixelWidth, pixelHeight } = await rasterize('image/jpeg');
-  const jpeg = new Uint8Array(await blob.arrayBuffer());
-  const pageWidth = (width * 0.75).toFixed(2), pageHeight = (height * 0.75).toFixed(2);
-  const content = `q ${pageWidth} 0 0 ${pageHeight} 0 0 cm /Im0 Do Q`;
+async function toPdf(sheets, a4) {
   const encoder = new TextEncoder(), chunks = [], offsets = [];
   let size = 0;
   const put = part => {
@@ -1528,12 +1552,25 @@ async function toPdf() {
   };
   put('%PDF-1.4\n');
   object('<</Type/Catalog/Pages 2 0 R>>');
-  object('<</Type/Pages/Kids[3 0 R]/Count 1>>');
-  object(`<</Type/Page/Parent 2 0 R/MediaBox[0 0 ${pageWidth} ${pageHeight}]/Resources<</XObject<</Im0 4 0 R>>>>/Contents 5 0 R>>`);
-  object(`<</Type/XObject/Subtype/Image/Width ${pixelWidth}/Height ${pixelHeight}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${jpeg.length}>>\nstream\n`, jpeg, '\nendstream');
-  object(`<</Length ${content.length}>>\nstream\n${content}\nendstream`);
+  object(`<</Type/Pages/Kids[${sheets.map((_, index) => `${3 + index * 3} 0 R`).join(' ')}]/Count ${sheets.length}>>`);
+  for (const sheet of sheets) {
+    const { blob, width, height, pixelWidth, pixelHeight } = await rasterize('image/jpeg', sheet);
+    const jpeg = new Uint8Array(await blob.arrayBuffer());
+    const drawWidth = width * 0.75, drawHeight = height * 0.75;
+    let pageWidth = drawWidth, pageHeight = drawHeight, scale = 1;
+    if (a4) {
+      [pageWidth, pageHeight] = width >= height ? [A4_LONG, A4_SHORT] : [A4_SHORT, A4_LONG];
+      scale = Math.min((pageWidth - A4_MARGIN * 2) / drawWidth, (pageHeight - A4_MARGIN * 2) / drawHeight, A4_MAX_SCALE);
+    }
+    const w = drawWidth * scale, ht = drawHeight * scale;
+    const content = `q ${w.toFixed(2)} 0 0 ${ht.toFixed(2)} ${((pageWidth - w) / 2).toFixed(2)} ${((pageHeight - ht) / 2).toFixed(2)} cm /Im0 Do Q`;
+    const first = offsets.length + 1;
+    object(`<</Type/Page/Parent 2 0 R/MediaBox[0 0 ${pageWidth.toFixed(2)} ${pageHeight.toFixed(2)}]/Resources<</XObject<</Im0 ${first + 1} 0 R>>>>/Contents ${first + 2} 0 R>>`);
+    object(`<</Type/XObject/Subtype/Image/Width ${pixelWidth}/Height ${pixelHeight}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${jpeg.length}>>\nstream\n`, jpeg, '\nendstream');
+    object(`<</Length ${content.length}>>\nstream\n${content}\nendstream`);
+  }
   const xrefStart = size;
-  put(`xref\n0 6\n0000000000 65535 f \n${offsets.map(offset => String(offset).padStart(10, '0') + ' 00000 n \n').join('')}trailer\n<</Size 6/Root 1 0 R>>\nstartxref\n${xrefStart}\n%%EOF\n`);
+  put(`xref\n0 ${offsets.length + 1}\n0000000000 65535 f \n${offsets.map(offset => String(offset).padStart(10, '0') + ' 00000 n \n').join('')}trailer\n<</Size ${offsets.length + 1}/Root 1 0 R>>\nstartxref\n${xrefStart}\n%%EOF\n`);
   return new Blob(chunks, { type: 'application/pdf' });
 }
 
@@ -1669,14 +1706,17 @@ async function showMore() {
 }
 
 async function exportMap() {
-  const format = await choose('Export', ['Image (PNG)', 'PDF', 'JSON (reopens with all styling)', 'Markdown (bullet list)', 'Copy as text for AI (paste into a chat)']);
+  const format = await choose('Export', ['Image (PNG)', 'PDF', 'JSON (reopens with all styling)', 'Markdown (bullet list)', 'Copy as text for AI (paste into a chat)', 'PDF (fit to one A4 page)', 'Worksheet + answer key (A4 PDF)']);
   if (format === null) return;
   try {
     if (format === 0) download((await rasterize('image/png')).blob, 'png');
-    else if (format === 1) download(await toPdf(), 'pdf');
+    else if (format === 1) download(await toPdf([0]), 'pdf');
     else if (format === 2) download(new Blob([snapshot()], { type: 'application/json' }), 'mindmap.json');
     else if (format === 3) download(new Blob([toMarkdown()], { type: 'text/markdown' }), 'md');
-    else await copyForAi(root);
+    else if (format === 4) await copyForAi(root);
+    else if (format === 5) download(await toPdf([0], true), 'pdf');
+    else if (!all.some(n => n.el.dataset.quiz)) toast('First select a node and press Blank to choose the branches to quiz', 5000);
+    else download(await toPdf([SHEET_BLANK, SHEET_ANSWER], true), 'pdf');
   } catch {
     toast('Export failed');
   }
@@ -1838,6 +1878,8 @@ const actions = {
   export: exportMap,
   share,
   paste: pasteText,
+  quiz: () => { if (selected.parent) setAttr(selected, 'q', selected.a.q ? null : 1); },
+  study: () => setStudy(!world.classList.contains('study')),
   more: showMore,
 };
 
@@ -2027,6 +2069,11 @@ function tap(n, wasEditing) {
     closeSwatches();
     placeTools();
     return;
+  }
+  if (world.classList.contains('study') && n.el.dataset.quiz) {
+    n.el.classList.toggle('shown');
+    toolsOpen = false;
+    return select(n);
   }
   if (n === selected && toolsOpen && !wasEditing) return startEdit(n);
   toolsOpen = true;

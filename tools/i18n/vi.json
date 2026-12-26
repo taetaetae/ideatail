@@ -154,5 +154,14 @@
  "주제\\n  가지 1\\n    세부 내용\\n  가지 2": "Chủ đề\\n  Nhánh 1\\n    Chi tiết\\n  Nhánh 2",
  "맵으로 만들기": "Tạo sơ đồ",
  "붙여 넣을 내용을 찾지 못했어요": "Không tìm thấy nội dung để dán",
- "레이아웃 바꾸기": "Đổi bố cục"
+ "레이아웃 바꾸기": "Đổi bố cục",
+ ">빈칸<": ">Ô trống<",
+ "이 가지를 빈칸 문제로 내거나 되돌립니다": "Biến nhánh này thành câu điền chỗ trống, hoặc hoàn tác",
+ ">암기 모드<": ">Chế độ ôn tập<",
+ "빈칸으로 고른 가지를 가리고, 누르면 정답을 보여 줍니다": "Ẩn các nhánh đã đánh dấu ô trống; bấm vào để xem đáp án",
+ "PDF (A4 한 장에 맞춤)": "PDF (vừa một trang A4)",
+ "빈칸 문제지 + 정답지 (A4 PDF)": "Phiếu bài tập + đáp án (PDF A4)",
+ "먼저 노드를 고르고 빈칸을 눌러 문제로 낼 가지를 정하세요": "Hãy chọn một nút rồi bấm Ô trống để chọn nhánh làm câu hỏi",
+ "'문제지'": "'Phiếu bài tập'",
+ "'정답지'": "'Đáp án'"
 }
