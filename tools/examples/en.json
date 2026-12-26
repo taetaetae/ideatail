@@ -3,7 +3,7 @@
  "start": "Start with a blank map",
  "guide": "About & how to use",
  "examples": "Examples",
- "index_title": "Mind Map Examples — 8 Free Mind Map Templates You Can Edit",
+ "index_title": "Mind Map Examples — 16 Free Mind Map Templates You Can Edit",
  "index_description": "Book notes, meeting minutes, project plans, exam study, travel planning, brainstorming, SWOT analysis, and weekly to-dos. Browse free mind map examples and templates you can open and make your own, no sign-in required.",
  "index_h1": "Mind map examples you can open and edit",
  "index_lead": "Not sure where to begin with a blank canvas? Start from an example. Open one you like and a copy is created in your browser, ready for your own content with no sign-in.",
@@ -359,6 +359,366 @@
      "What went well",
      "What didn't",
      "Change next week"
+    ]
+   ]
+  },
+  {
+   "slug": "about-me",
+   "title": "About Me",
+   "summary": "Introduce yourself on one page with branches for basics, family, favorites, strengths, personality, and goals.",
+   "description": "Not sure where to start with an \"all about me\" assignment? Begin with this example. You sit at the center, with six branches for the basics, family, favorite things, strengths, personality, and dreams and goals. Replace each branch with your own story, then print it or save it as an image to hand in.",
+   "tree": [
+    "Me",
+    [
+     "Basics",
+     "Name",
+     "Age and grade",
+     "Where I live"
+    ],
+    [
+     "Family",
+     "Family members",
+     "Pets"
+    ],
+    [
+     "Favorite things",
+     "Food",
+     "Color",
+     "Song",
+     "Game"
+    ],
+    [
+     "Strengths",
+     "Special skill",
+     "Best subject"
+    ],
+    [
+     "Personality",
+     "Good points",
+     "What I want to improve",
+     "How friends describe me"
+    ],
+    [
+     "Dreams and goals",
+     "Future job",
+     "Something to try this year"
+    ]
+   ]
+  },
+  {
+   "slug": "spring",
+   "title": "Spring",
+   "summary": "A seasonal topic map with branches for spring weather, plants, animals, food, clothes, and activities.",
+   "description": "Use this example when you draw a mind map about spring. It gathers what spring brings to mind under six branches: weather, plants, animals, food, clothes, and activities. It works as a classroom resource for a seasons unit, or as a starting point to add branches together with a child.",
+   "tree": [
+    "Spring",
+    [
+     "Weather",
+     "Warmer days",
+     "Spring showers",
+     "Longer daylight"
+    ],
+    [
+     "Plants",
+     "Cherry blossoms",
+     "Tulips",
+     "Daffodils",
+     "New buds"
+    ],
+    [
+     "Animals",
+     "Butterflies",
+     "Bees",
+     "Frogs",
+     "Baby birds"
+    ],
+    [
+     "Food",
+     "Strawberries",
+     "Asparagus",
+     "Peas"
+    ],
+    [
+     "Clothes",
+     "Light jacket",
+     "Rain boots"
+    ],
+    [
+     "Activities",
+     "Picnics",
+     "Planting seeds",
+     "Flying kites",
+     "Spring cleaning"
+    ]
+   ]
+  },
+  {
+   "slug": "summer",
+   "title": "Summer",
+   "summary": "A seasonal topic map with branches for summer weather, plants, animals, food, clothes, and activities.",
+   "description": "Use this example when you draw a mind map about summer. It gathers what summer brings to mind under six branches: weather, plants, animals, food, clothes, and activities. Use it for a seasons unit, or swap the branches to plan your summer break.",
+   "tree": [
+    "Summer",
+    [
+     "Weather",
+     "Hot days",
+     "Thunderstorms",
+     "Long daylight"
+    ],
+    [
+     "Plants",
+     "Sunflowers",
+     "Green leaves",
+     "Ripe berries"
+    ],
+    [
+     "Animals",
+     "Cicadas",
+     "Dragonflies",
+     "Mosquitoes",
+     "Fireflies"
+    ],
+    [
+     "Food",
+     "Watermelon",
+     "Corn",
+     "Ice cream",
+     "Lemonade"
+    ],
+    [
+     "Clothes",
+     "T-shirt",
+     "Shorts",
+     "Hat",
+     "Sandals"
+    ],
+    [
+     "Activities",
+     "Swimming",
+     "Summer break",
+     "Camping",
+     "Beach trips"
+    ]
+   ]
+  },
+  {
+   "slug": "autumn",
+   "title": "Autumn",
+   "summary": "A seasonal topic map with branches for autumn weather, plants, animals, food, clothes, and activities.",
+   "description": "Use this example when you draw a mind map about autumn. It gathers what fall brings to mind under six branches: weather, plants, animals, food, clothes, and activities. Use it for a seasons unit, or add your own harvest traditions and outings as new branches.",
+   "tree": [
+    "Autumn",
+    [
+     "Weather",
+     "Cool breeze",
+     "Clear skies",
+     "Shorter days"
+    ],
+    [
+     "Plants",
+     "Colorful leaves",
+     "Acorns",
+     "Pumpkins",
+     "Chrysanthemums"
+    ],
+    [
+     "Animals",
+     "Squirrels",
+     "Crickets",
+     "Migrating birds"
+    ],
+    [
+     "Food",
+     "Apples",
+     "Chestnuts",
+     "Sweet potatoes",
+     "Pumpkin soup"
+    ],
+    [
+     "Clothes",
+     "Long sleeves",
+     "Sweater"
+    ],
+    [
+     "Activities",
+     "Harvest",
+     "Leaf watching",
+     "Back to school",
+     "Harvest festivals"
+    ]
+   ]
+  },
+  {
+   "slug": "winter",
+   "title": "Winter",
+   "summary": "A seasonal topic map with branches for winter weather, plants, animals, food, clothes, and activities.",
+   "description": "Use this example when you draw a mind map about winter. It gathers what winter brings to mind under six branches: weather, plants, animals, food, clothes, and activities. Use it for a seasons unit, or swap the branches to plan your winter break.",
+   "tree": [
+    "Winter",
+    [
+     "Weather",
+     "Snow",
+     "Cold wind",
+     "Ice",
+     "Short days"
+    ],
+    [
+     "Plants",
+     "Bare branches",
+     "Evergreen trees",
+     "Winter buds"
+    ],
+    [
+     "Animals",
+     "Hibernation",
+     "Migrating birds",
+     "Thicker fur"
+    ],
+    [
+     "Food",
+     "Oranges",
+     "Hot chocolate",
+     "Soup",
+     "Roasted chestnuts"
+    ],
+    [
+     "Clothes",
+     "Coat",
+     "Scarf",
+     "Gloves",
+     "Wool hat"
+    ],
+    [
+     "Activities",
+     "Building a snowman",
+     "Sledding",
+     "Ice skating",
+     "Winter break"
+    ]
+   ]
+  },
+  {
+   "slug": "math",
+   "title": "Math",
+   "summary": "A unit summary for linear equations: key terms, properties of equality, solving steps, word problems, and common mistakes.",
+   "description": "Use this example to summarize a math unit as a mind map for a class project or test review. It breaks down linear equations in one variable into five branches: key terms, properties of equality, solving steps, word problems, and common mistakes. Change the center topic and the branches to summarize any other unit with the same structure.",
+   "tree": [
+    "Linear equations",
+    [
+     "Key terms",
+     "Equality",
+     "Equation",
+     "Variable",
+     "Solution"
+    ],
+    [
+     "Properties of equality",
+     "Add the same number to both sides",
+     "Subtract the same number from both sides",
+     "Multiply both sides by the same number",
+     "Divide both sides by the same nonzero number"
+    ],
+    [
+     "Solving steps",
+     "Remove parentheses",
+     "Move terms to the other side",
+     "Simplify to ax = b",
+     "Divide both sides by a",
+     "Check the answer"
+    ],
+    [
+     "Word problems",
+     "Let x be the unknown",
+     "Write the equation",
+     "Solve it",
+     "Check that the answer fits the problem"
+    ],
+    [
+     "Common mistakes",
+     "Forgetting to flip the sign when moving a term",
+     "A minus sign in front of parentheses",
+     "With fraction coefficients, multiply by the least common denominator"
+    ]
+   ]
+  },
+  {
+   "slug": "science",
+   "title": "Science",
+   "summary": "A unit summary for changes of state: three states of matter, types of change, heat energy, and everyday examples.",
+   "description": "Use this example to summarize a science unit as a mind map for a class project or test review. It breaks down changes of state into five branches: the three states, types of change, heat energy, what changes and what stays the same, and everyday examples. Change the center topic and the branches to summarize any other unit with the same structure.",
+   "tree": [
+    "Changes of state",
+    [
+     "Three states",
+     "Solid: fixed shape and volume",
+     "Liquid: shape changes, volume fixed",
+     "Gas: shape and volume both change"
+    ],
+    [
+     "Types of change",
+     "Melting: solid → liquid",
+     "Freezing: liquid → solid",
+     "Evaporation: liquid → gas",
+     "Condensation: gas → liquid",
+     "Sublimation: solid → gas",
+     "Deposition: gas → solid"
+    ],
+    [
+     "Heat energy",
+     "Absorbed: melting, evaporation, sublimation",
+     "Released: freezing, condensation, deposition"
+    ],
+    [
+     "What changes and what stays",
+     "Changes: particle arrangement and spacing",
+     "Stays the same: mass, kind and number of particles"
+    ],
+    [
+     "Everyday examples",
+     "Ice melts",
+     "Laundry dries",
+     "Droplets form on a cold glass",
+     "Dry ice shrinks"
+    ]
+   ]
+  },
+  {
+   "slug": "career",
+   "title": "Career",
+   "summary": "A career exploration map: know yourself, list fields of interest, plan what to prepare, find information, and set goals.",
+   "description": "Use this example for a career mind map assignment or to sort out your own career questions. Five branches cover knowing yourself, fields of interest, what to prepare, where to find information, and goals and plans, so you can separate what you already know from what you still need to find out. If several jobs interest you, copy the branch and compare them side by side.",
+   "tree": [
+    "My career",
+    [
+     "Knowing myself",
+     "What I enjoy",
+     "What I am good at",
+     "What matters to me",
+     "Personality"
+    ],
+    [
+     "Fields of interest",
+     "Job idea 1",
+     "Job idea 2",
+     "Related majors"
+    ],
+    [
+     "What to prepare",
+     "Studies and qualifications",
+     "Experiences to try",
+     "Books to read"
+    ],
+    [
+     "Finding information",
+     "Career information sites",
+     "Asking people in the field",
+     "Hands-on programs"
+    ],
+    [
+     "Goals and plans",
+     "This semester",
+     "In 1 year",
+     "In 5 years"
     ]
    ]
   }

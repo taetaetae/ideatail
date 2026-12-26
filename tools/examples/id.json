@@ -3,7 +3,7 @@
  "start": "Mulai dari peta kosong",
  "guide": "Tentang dan cara pakai",
  "examples": "Contoh",
- "index_title": "Contoh Mind Map — 8 Template Peta Pikiran Gratis Siap Edit",
+ "index_title": "Contoh Mind Map — 16 Template Peta Pikiran Gratis Siap Edit",
  "index_description": "Catatan buku, notulen rapat, rencana proyek, belajar ujian, rencana liburan, brainstorming, analisis SWOT, hingga to-do list mingguan. Kumpulan contoh mind map dan template peta pikiran gratis yang bisa langsung dibuka dan diedit tanpa login.",
  "index_h1": "Contoh mind map yang bisa langsung diedit",
  "index_lead": "Bingung mulai dari halaman kosong? Mulailah dari contoh. Saat Anda membuka contoh yang disukai, salinannya dibuat di browser Anda dan bisa langsung diubah sesuai kebutuhan tanpa login.",
@@ -359,6 +359,366 @@
      "Yang berjalan baik",
      "Yang kurang",
      "Ubah minggu depan"
+    ]
+   ]
+  },
+  {
+   "slug": "about-me",
+   "title": "Tentang Saya",
+   "summary": "Perkenalkan diri dalam satu halaman dengan cabang data diri, keluarga, kesukaan, kelebihan, sifat, dan cita-cita.",
+   "description": "Bingung mulai dari mana saat mengerjakan tugas perkenalan diri? Mulailah dari contoh ini. Kamu berada di tengah, dengan enam cabang: data diri, keluarga, hal yang disukai, kelebihan, sifat, serta cita-cita dan target. Ganti setiap cabang dengan ceritamu sendiri, lalu cetak atau simpan sebagai gambar untuk dikumpulkan.",
+   "tree": [
+    "Saya",
+    [
+     "Data diri",
+     "Nama",
+     "Umur dan kelas",
+     "Tempat tinggal"
+    ],
+    [
+     "Keluarga",
+     "Anggota keluarga",
+     "Hewan peliharaan"
+    ],
+    [
+     "Hal yang disukai",
+     "Makanan",
+     "Warna",
+     "Lagu",
+     "Permainan"
+    ],
+    [
+     "Kelebihan",
+     "Keahlian khusus",
+     "Pelajaran andalan"
+    ],
+    [
+     "Sifat",
+     "Sifat baik",
+     "Yang ingin diperbaiki",
+     "Kata teman tentang saya"
+    ],
+    [
+     "Cita-cita dan target",
+     "Pekerjaan impian",
+     "Yang ingin dicoba tahun ini"
+    ]
+   ]
+  },
+  {
+   "slug": "spring",
+   "title": "Musim Semi",
+   "summary": "Peta tema musim dengan cabang cuaca, tumbuhan, hewan, makanan, pakaian, dan kegiatan di musim semi.",
+   "description": "Gunakan contoh ini saat membuat mind map tentang musim semi. Contoh ini mengumpulkan hal-hal yang identik dengan musim semi dalam enam cabang: cuaca, tumbuhan, hewan, makanan, pakaian, dan kegiatan. Cocok sebagai bahan ajar tema empat musim atau sebagai titik awal untuk menambah cabang bersama anak.",
+   "tree": [
+    "Musim Semi",
+    [
+     "Cuaca",
+     "Hari mulai hangat",
+     "Hujan musim semi",
+     "Siang lebih panjang"
+    ],
+    [
+     "Tumbuhan",
+     "Bunga sakura",
+     "Tulip",
+     "Bunga narsis",
+     "Tunas baru"
+    ],
+    [
+     "Hewan",
+     "Kupu-kupu",
+     "Lebah",
+     "Katak",
+     "Anak burung"
+    ],
+    [
+     "Makanan",
+     "Stroberi",
+     "Asparagus",
+     "Kacang polong"
+    ],
+    [
+     "Pakaian",
+     "Jaket tipis",
+     "Sepatu bot hujan"
+    ],
+    [
+     "Kegiatan",
+     "Piknik",
+     "Menanam benih",
+     "Bermain layang-layang",
+     "Bersih-bersih rumah"
+    ]
+   ]
+  },
+  {
+   "slug": "summer",
+   "title": "Musim Panas",
+   "summary": "Peta tema musim dengan cabang cuaca, tumbuhan, hewan, makanan, pakaian, dan kegiatan di musim panas.",
+   "description": "Gunakan contoh ini saat membuat mind map tentang musim panas. Contoh ini mengumpulkan hal-hal yang identik dengan musim panas dalam enam cabang: cuaca, tumbuhan, hewan, makanan, pakaian, dan kegiatan. Pakai untuk tema empat musim, atau ganti cabangnya untuk menyusun rencana liburan.",
+   "tree": [
+    "Musim Panas",
+    [
+     "Cuaca",
+     "Hari yang terik",
+     "Hujan badai",
+     "Siang yang panjang"
+    ],
+    [
+     "Tumbuhan",
+     "Bunga matahari",
+     "Daun hijau lebat",
+     "Buah matang"
+    ],
+    [
+     "Hewan",
+     "Tonggeret",
+     "Capung",
+     "Nyamuk",
+     "Kunang-kunang"
+    ],
+    [
+     "Makanan",
+     "Semangka",
+     "Jagung",
+     "Es krim",
+     "Limun"
+    ],
+    [
+     "Pakaian",
+     "Kaus",
+     "Celana pendek",
+     "Topi",
+     "Sandal"
+    ],
+    [
+     "Kegiatan",
+     "Berenang",
+     "Liburan musim panas",
+     "Berkemah",
+     "Pergi ke pantai"
+    ]
+   ]
+  },
+  {
+   "slug": "autumn",
+   "title": "Musim Gugur",
+   "summary": "Peta tema musim dengan cabang cuaca, tumbuhan, hewan, makanan, pakaian, dan kegiatan di musim gugur.",
+   "description": "Gunakan contoh ini saat membuat mind map tentang musim gugur. Contoh ini mengumpulkan hal-hal yang identik dengan musim gugur dalam enam cabang: cuaca, tumbuhan, hewan, makanan, pakaian, dan kegiatan. Pakai untuk tema empat musim, atau tambahkan tradisi panen dan kegiatan jalan-jalan sebagai cabang baru.",
+   "tree": [
+    "Musim Gugur",
+    [
+     "Cuaca",
+     "Angin sejuk",
+     "Langit cerah",
+     "Siang lebih pendek"
+    ],
+    [
+     "Tumbuhan",
+     "Daun berwarna-warni",
+     "Biji ek",
+     "Labu",
+     "Bunga krisan"
+    ],
+    [
+     "Hewan",
+     "Tupai",
+     "Jangkrik",
+     "Burung migran"
+    ],
+    [
+     "Makanan",
+     "Apel",
+     "Kastanye",
+     "Ubi jalar",
+     "Sup labu"
+    ],
+    [
+     "Pakaian",
+     "Lengan panjang",
+     "Sweter"
+    ],
+    [
+     "Kegiatan",
+     "Panen",
+     "Melihat daun berguguran",
+     "Masuk sekolah",
+     "Festival panen"
+    ]
+   ]
+  },
+  {
+   "slug": "winter",
+   "title": "Musim Dingin",
+   "summary": "Peta tema musim dengan cabang cuaca, tumbuhan, hewan, makanan, pakaian, dan kegiatan di musim dingin.",
+   "description": "Gunakan contoh ini saat membuat mind map tentang musim dingin. Contoh ini mengumpulkan hal-hal yang identik dengan musim dingin dalam enam cabang: cuaca, tumbuhan, hewan, makanan, pakaian, dan kegiatan. Pakai untuk tema empat musim, atau ganti cabangnya untuk menyusun rencana liburan.",
+   "tree": [
+    "Musim Dingin",
+    [
+     "Cuaca",
+     "Salju",
+     "Angin dingin",
+     "Es",
+     "Siang yang pendek"
+    ],
+    [
+     "Tumbuhan",
+     "Ranting tanpa daun",
+     "Pohon cemara",
+     "Tunas musim dingin"
+    ],
+    [
+     "Hewan",
+     "Hibernasi",
+     "Burung migran",
+     "Bulu lebih tebal"
+    ],
+    [
+     "Makanan",
+     "Jeruk",
+     "Cokelat panas",
+     "Sup",
+     "Kastanye panggang"
+    ],
+    [
+     "Pakaian",
+     "Mantel",
+     "Syal",
+     "Sarung tangan",
+     "Topi wol"
+    ],
+    [
+     "Kegiatan",
+     "Membuat boneka salju",
+     "Bermain kereta luncur",
+     "Seluncur es",
+     "Liburan musim dingin"
+    ]
+   ]
+  },
+  {
+   "slug": "math",
+   "title": "Matematika",
+   "summary": "Rangkuman bab persamaan linear satu variabel: istilah, sifat kesamaan, langkah penyelesaian, soal cerita, dan kesalahan umum.",
+   "description": "Gunakan contoh ini untuk merangkum satu bab matematika menjadi mind map, baik untuk tugas sekolah maupun persiapan ulangan. Contoh ini membagi persamaan linear satu variabel menjadi lima cabang: istilah, sifat kesamaan, langkah penyelesaian, soal cerita, dan kesalahan umum. Ganti topik di tengah dan isi cabangnya untuk merangkum bab lain dengan struktur yang sama.",
+   "tree": [
+    "Persamaan linear satu variabel",
+    [
+     "Istilah",
+     "Kesamaan",
+     "Persamaan",
+     "Variabel",
+     "Penyelesaian"
+    ],
+    [
+     "Sifat kesamaan",
+     "Kedua ruas ditambah bilangan yang sama",
+     "Kedua ruas dikurangi bilangan yang sama",
+     "Kedua ruas dikali bilangan yang sama",
+     "Kedua ruas dibagi bilangan yang sama selain nol"
+    ],
+    [
+     "Langkah penyelesaian",
+     "Hilangkan tanda kurung",
+     "Pindahkan suku ke ruas lain",
+     "Sederhanakan menjadi ax = b",
+     "Bagi kedua ruas dengan a",
+     "Periksa jawaban"
+    ],
+    [
+     "Soal cerita",
+     "Misalkan yang dicari sebagai x",
+     "Susun persamaan",
+     "Selesaikan",
+     "Periksa apakah jawaban sesuai soal"
+    ],
+    [
+     "Kesalahan umum",
+     "Lupa mengubah tanda saat memindahkan suku",
+     "Tanda minus di depan kurung",
+     "Jika koefisien berupa pecahan, kalikan dengan KPK penyebut"
+    ]
+   ]
+  },
+  {
+   "slug": "science",
+   "title": "IPA",
+   "summary": "Rangkuman bab perubahan wujud zat: tiga wujud zat, jenis perubahan, energi panas, dan contoh sehari-hari.",
+   "description": "Gunakan contoh ini untuk merangkum satu bab IPA menjadi mind map, baik untuk tugas sekolah maupun persiapan ulangan. Contoh ini membagi perubahan wujud zat menjadi lima cabang: tiga wujud zat, jenis perubahan, energi panas, yang berubah dan yang tetap, serta contoh sehari-hari. Ganti topik di tengah dan isi cabangnya untuk merangkum bab lain dengan struktur yang sama.",
+   "tree": [
+    "Perubahan wujud zat",
+    [
+     "Tiga wujud zat",
+     "Padat: bentuk dan volume tetap",
+     "Cair: bentuk berubah, volume tetap",
+     "Gas: bentuk dan volume berubah"
+    ],
+    [
+     "Jenis perubahan",
+     "Mencair: padat → cair",
+     "Membeku: cair → padat",
+     "Menguap: cair → gas",
+     "Mengembun: gas → cair",
+     "Menyublim: padat → gas",
+     "Mengkristal: gas → padat"
+    ],
+    [
+     "Energi panas",
+     "Menyerap panas: mencair, menguap, menyublim",
+     "Melepas panas: membeku, mengembun, mengkristal"
+    ],
+    [
+     "Yang berubah dan yang tetap",
+     "Berubah: susunan dan jarak antarpartikel",
+     "Tetap: massa, jenis, dan jumlah partikel"
+    ],
+    [
+     "Contoh sehari-hari",
+     "Es mencair",
+     "Jemuran mengering",
+     "Titik air muncul di gelas dingin",
+     "Es kering mengecil"
+    ]
+   ]
+  },
+  {
+   "slug": "career",
+   "title": "Karier",
+   "summary": "Peta eksplorasi karier: mengenal diri, mendata bidang minat, merencanakan persiapan, mencari informasi, dan menetapkan target.",
+   "description": "Gunakan contoh ini untuk tugas mind map karier atau untuk merapikan pertanyaanmu sendiri tentang masa depan. Lima cabangnya mencakup mengenal diri, bidang minat, persiapan yang dibutuhkan, cara mencari informasi, serta target dan rencana, sehingga kamu bisa memisahkan apa yang sudah diketahui dan apa yang masih perlu dicari tahu. Jika ada beberapa pekerjaan yang menarik, salin cabangnya dan bandingkan berdampingan.",
+   "tree": [
+    "Karier saya",
+    [
+     "Mengenal diri",
+     "Hal yang saya sukai",
+     "Hal yang saya kuasai",
+     "Hal yang penting bagi saya",
+     "Kepribadian"
+    ],
+    [
+     "Bidang minat",
+     "Pekerjaan 1",
+     "Pekerjaan 2",
+     "Jurusan terkait"
+    ],
+    [
+     "Persiapan",
+     "Pendidikan dan sertifikasi",
+     "Pengalaman yang ingin dicoba",
+     "Buku yang perlu dibaca"
+    ],
+    [
+     "Mencari informasi",
+     "Situs informasi karier",
+     "Bertanya kepada yang sudah bekerja",
+     "Program magang dan kunjungan"
+    ],
+    [
+     "Target dan rencana",
+     "Semester ini",
+     "1 tahun lagi",
+     "5 tahun lagi"
     ]
    ]
   }

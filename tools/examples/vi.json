@@ -3,7 +3,7 @@
  "start": "Bắt đầu với sơ đồ trống",
  "guide": "Giới thiệu và cách dùng",
  "examples": "Ví dụ mẫu",
- "index_title": "Ví dụ sơ đồ tư duy — 8 mẫu sơ đồ tư duy miễn phí, mở ra sửa ngay",
+ "index_title": "Ví dụ sơ đồ tư duy — 16 mẫu sơ đồ tư duy miễn phí, mở ra sửa ngay",
  "index_description": "Ghi chép đọc sách, biên bản họp, kế hoạch dự án, ôn thi, du lịch, brainstorming, phân tích SWOT, việc cần làm trong tuần. Tổng hợp ví dụ và mẫu sơ đồ tư duy miễn phí, mở ra là sửa được theo nội dung của bạn mà không cần đăng nhập.",
  "index_h1": "Ví dụ sơ đồ tư duy mở ra là sửa được ngay",
  "index_lead": "Chưa biết bắt đầu từ đâu với trang trống? Hãy xuất phát từ một ví dụ. Khi mở ví dụ bạn thích, một bản sao sẽ được tạo trong trình duyệt của bạn và bạn có thể sửa theo nội dung của mình ngay mà không cần đăng nhập.",
@@ -359,6 +359,366 @@
      "Điều làm tốt",
      "Điều chưa tốt",
      "Thay đổi tuần sau"
+    ]
+   ]
+  },
+  {
+   "slug": "about-me",
+   "title": "Giới thiệu bản thân",
+   "summary": "Giới thiệu bản thân trên một trang với các nhánh thông tin cơ bản, gia đình, sở thích, điểm mạnh, tính cách và ước mơ.",
+   "description": "Chưa biết bắt đầu bài tập giới thiệu bản thân từ đâu? Hãy bắt đầu từ ví dụ này. Bạn ở trung tâm, với sáu nhánh: thông tin cơ bản, gia đình, những điều yêu thích, điểm mạnh, tính cách, ước mơ và mục tiêu. Thay từng nhánh bằng câu chuyện của riêng bạn rồi in ra hoặc lưu thành ảnh để nộp.",
+   "tree": [
+    "Tôi",
+    [
+     "Thông tin cơ bản",
+     "Họ tên",
+     "Tuổi và lớp",
+     "Nơi ở"
+    ],
+    [
+     "Gia đình",
+     "Các thành viên",
+     "Thú cưng"
+    ],
+    [
+     "Những điều yêu thích",
+     "Món ăn",
+     "Màu sắc",
+     "Bài hát",
+     "Trò chơi"
+    ],
+    [
+     "Điểm mạnh",
+     "Năng khiếu",
+     "Môn học giỏi nhất"
+    ],
+    [
+     "Tính cách",
+     "Ưu điểm",
+     "Điều muốn cải thiện",
+     "Bạn bè nhận xét về tôi"
+    ],
+    [
+     "Ước mơ và mục tiêu",
+     "Nghề nghiệp tương lai",
+     "Điều muốn thử trong năm nay"
+    ]
+   ]
+  },
+  {
+   "slug": "spring",
+   "title": "Mùa xuân",
+   "summary": "Sơ đồ chủ đề mùa với các nhánh thời tiết, cây cối, động vật, món ăn, trang phục và hoạt động của mùa xuân.",
+   "description": "Hãy dùng ví dụ này khi vẽ sơ đồ tư duy về mùa xuân. Ví dụ gom những điều gợi nhớ đến mùa xuân vào sáu nhánh: thời tiết, cây cối, động vật, món ăn, trang phục và hoạt động. Có thể dùng làm tài liệu cho bài học về bốn mùa, hoặc làm điểm khởi đầu để cùng trẻ thêm nhánh và trò chuyện.",
+   "tree": [
+    "Mùa xuân",
+    [
+     "Thời tiết",
+     "Trời ấm dần",
+     "Mưa xuân",
+     "Ngày dài hơn"
+    ],
+    [
+     "Cây cối",
+     "Hoa đào",
+     "Hoa mai",
+     "Chồi non"
+    ],
+    [
+     "Động vật",
+     "Bướm",
+     "Ong",
+     "Ếch",
+     "Chim én"
+    ],
+    [
+     "Món ăn",
+     "Dâu tây",
+     "Măng",
+     "Đậu Hà Lan"
+    ],
+    [
+     "Trang phục",
+     "Áo khoác mỏng",
+     "Áo dài tay"
+    ],
+    [
+     "Hoạt động",
+     "Dã ngoại",
+     "Ngắm hoa",
+     "Gieo hạt",
+     "Thả diều"
+    ]
+   ]
+  },
+  {
+   "slug": "summer",
+   "title": "Mùa hè",
+   "summary": "Sơ đồ chủ đề mùa với các nhánh thời tiết, cây cối, động vật, món ăn, trang phục và hoạt động của mùa hè.",
+   "description": "Hãy dùng ví dụ này khi vẽ sơ đồ tư duy về mùa hè. Ví dụ gom những điều gợi nhớ đến mùa hè vào sáu nhánh: thời tiết, cây cối, động vật, món ăn, trang phục và hoạt động. Có thể dùng cho bài học về bốn mùa, hoặc đổi các nhánh để lên kế hoạch nghỉ hè.",
+   "tree": [
+    "Mùa hè",
+    [
+     "Thời tiết",
+     "Nắng nóng",
+     "Mưa rào",
+     "Bão",
+     "Ngày dài"
+    ],
+    [
+     "Cây cối",
+     "Hoa hướng dương",
+     "Hoa phượng",
+     "Lá xanh um"
+    ],
+    [
+     "Động vật",
+     "Ve sầu",
+     "Chuồn chuồn",
+     "Muỗi",
+     "Đom đóm"
+    ],
+    [
+     "Món ăn",
+     "Dưa hấu",
+     "Ngô",
+     "Kem",
+     "Nước chanh"
+    ],
+    [
+     "Trang phục",
+     "Áo ngắn tay",
+     "Quần đùi",
+     "Mũ",
+     "Dép xăng đan"
+    ],
+    [
+     "Hoạt động",
+     "Bơi lội",
+     "Nghỉ hè",
+     "Cắm trại",
+     "Đi biển"
+    ]
+   ]
+  },
+  {
+   "slug": "autumn",
+   "title": "Mùa thu",
+   "summary": "Sơ đồ chủ đề mùa với các nhánh thời tiết, cây cối, động vật, món ăn, trang phục và hoạt động của mùa thu.",
+   "description": "Hãy dùng ví dụ này khi vẽ sơ đồ tư duy về mùa thu. Ví dụ gom những điều gợi nhớ đến mùa thu vào sáu nhánh: thời tiết, cây cối, động vật, món ăn, trang phục và hoạt động. Có thể dùng cho bài học về bốn mùa, hoặc thêm các lễ hội mùa gặt và chuyến đi chơi thu thành nhánh mới.",
+   "tree": [
+    "Mùa thu",
+    [
+     "Thời tiết",
+     "Gió mát",
+     "Trời trong xanh",
+     "Ngày ngắn dần"
+    ],
+    [
+     "Cây cối",
+     "Lá đổi màu",
+     "Hoa cúc",
+     "Bí ngô",
+     "Bông lau"
+    ],
+    [
+     "Động vật",
+     "Sóc",
+     "Dế",
+     "Chim di cư"
+    ],
+    [
+     "Món ăn",
+     "Táo",
+     "Hạt dẻ",
+     "Khoai lang",
+     "Hồng"
+    ],
+    [
+     "Trang phục",
+     "Áo dài tay",
+     "Áo len mỏng"
+    ],
+    [
+     "Hoạt động",
+     "Thu hoạch",
+     "Ngắm lá vàng",
+     "Khai giảng",
+     "Tết Trung thu"
+    ]
+   ]
+  },
+  {
+   "slug": "winter",
+   "title": "Mùa đông",
+   "summary": "Sơ đồ chủ đề mùa với các nhánh thời tiết, cây cối, động vật, món ăn, trang phục và hoạt động của mùa đông.",
+   "description": "Hãy dùng ví dụ này khi vẽ sơ đồ tư duy về mùa đông. Ví dụ gom những điều gợi nhớ đến mùa đông vào sáu nhánh: thời tiết, cây cối, động vật, món ăn, trang phục và hoạt động. Có thể dùng cho bài học về bốn mùa, hoặc đổi các nhánh để lên kế hoạch cho kỳ nghỉ đông.",
+   "tree": [
+    "Mùa đông",
+    [
+     "Thời tiết",
+     "Tuyết",
+     "Gió lạnh",
+     "Băng",
+     "Ngày ngắn"
+    ],
+    [
+     "Cây cối",
+     "Cành trụi lá",
+     "Cây thông",
+     "Chồi mùa đông"
+    ],
+    [
+     "Động vật",
+     "Ngủ đông",
+     "Chim di cư",
+     "Lông dày hơn"
+    ],
+    [
+     "Món ăn",
+     "Quýt",
+     "Khoai lang nướng",
+     "Lẩu",
+     "Sô cô la nóng"
+    ],
+    [
+     "Trang phục",
+     "Áo khoác dày",
+     "Khăn quàng",
+     "Găng tay",
+     "Mũ len"
+    ],
+    [
+     "Hoạt động",
+     "Đắp người tuyết",
+     "Trượt tuyết bằng xe trượt",
+     "Trượt băng",
+     "Nghỉ đông"
+    ]
+   ]
+  },
+  {
+   "slug": "math",
+   "title": "Toán",
+   "summary": "Tóm tắt chương phương trình bậc nhất một ẩn: khái niệm, tính chất đẳng thức, các bước giải, bài toán có lời văn và lỗi thường gặp.",
+   "description": "Hãy dùng ví dụ này để tóm tắt một chương toán bằng sơ đồ tư duy, cho bài tập trên lớp hoặc ôn kiểm tra. Ví dụ chia phương trình bậc nhất một ẩn thành năm nhánh: khái niệm, tính chất đẳng thức, các bước giải, bài toán có lời văn và lỗi thường gặp. Đổi chủ đề ở trung tâm và nội dung các nhánh để tóm tắt bất kỳ chương nào khác theo cùng cấu trúc.",
+   "tree": [
+    "Phương trình bậc nhất một ẩn",
+    [
+     "Khái niệm",
+     "Đẳng thức",
+     "Phương trình",
+     "Ẩn số",
+     "Nghiệm"
+    ],
+    [
+     "Tính chất đẳng thức",
+     "Cộng cùng một số vào hai vế",
+     "Trừ cùng một số ở hai vế",
+     "Nhân hai vế với cùng một số",
+     "Chia hai vế cho cùng một số khác 0"
+    ],
+    [
+     "Các bước giải",
+     "Bỏ dấu ngoặc",
+     "Chuyển vế",
+     "Thu gọn về dạng ax = b",
+     "Chia hai vế cho a",
+     "Thử lại"
+    ],
+    [
+     "Bài toán có lời văn",
+     "Gọi đại lượng cần tìm là x",
+     "Lập phương trình",
+     "Giải phương trình",
+     "Kiểm tra đáp số có phù hợp đề bài"
+    ],
+    [
+     "Lỗi thường gặp",
+     "Quên đổi dấu khi chuyển vế",
+     "Dấu trừ đứng trước ngoặc",
+     "Khi hệ số là phân số, nhân hai vế với mẫu số chung nhỏ nhất"
+    ]
+   ]
+  },
+  {
+   "slug": "science",
+   "title": "Khoa học",
+   "summary": "Tóm tắt chương sự chuyển thể của chất: ba thể của chất, các loại chuyển thể, nhiệt năng và ví dụ trong đời sống.",
+   "description": "Hãy dùng ví dụ này để tóm tắt một chương khoa học bằng sơ đồ tư duy, cho bài tập trên lớp hoặc ôn kiểm tra. Ví dụ chia sự chuyển thể của chất thành năm nhánh: ba thể, các loại chuyển thể, nhiệt năng, điều thay đổi và điều không đổi, ví dụ trong đời sống. Đổi chủ đề ở trung tâm và nội dung các nhánh để tóm tắt bất kỳ chương nào khác theo cùng cấu trúc.",
+   "tree": [
+    "Sự chuyển thể của chất",
+    [
+     "Ba thể",
+     "Rắn: hình dạng và thể tích xác định",
+     "Lỏng: hình dạng thay đổi, thể tích xác định",
+     "Khí: hình dạng và thể tích đều thay đổi"
+    ],
+    [
+     "Các loại chuyển thể",
+     "Nóng chảy: rắn → lỏng",
+     "Đông đặc: lỏng → rắn",
+     "Bay hơi: lỏng → khí",
+     "Ngưng tụ: khí → lỏng",
+     "Thăng hoa: rắn → khí",
+     "Ngưng kết: khí → rắn"
+    ],
+    [
+     "Nhiệt năng",
+     "Thu nhiệt: nóng chảy, bay hơi, thăng hoa",
+     "Tỏa nhiệt: đông đặc, ngưng tụ, ngưng kết"
+    ],
+    [
+     "Điều thay đổi và điều không đổi",
+     "Thay đổi: cách sắp xếp và khoảng cách giữa các hạt",
+     "Không đổi: khối lượng, loại hạt và số hạt"
+    ],
+    [
+     "Ví dụ trong đời sống",
+     "Nước đá tan",
+     "Quần áo phơi khô",
+     "Giọt nước đọng trên cốc lạnh",
+     "Đá khô nhỏ dần"
+    ]
+   ]
+  },
+  {
+   "slug": "career",
+   "title": "Hướng nghiệp",
+   "summary": "Sơ đồ khám phá nghề nghiệp: hiểu bản thân, liệt kê lĩnh vực quan tâm, lên kế hoạch chuẩn bị, tìm thông tin và đặt mục tiêu.",
+   "description": "Hãy dùng ví dụ này cho bài tập sơ đồ tư duy hướng nghiệp hoặc để sắp xếp những băn khoăn của bạn về tương lai. Năm nhánh gồm hiểu bản thân, lĩnh vực quan tâm, những điều cần chuẩn bị, nơi tìm thông tin, mục tiêu và kế hoạch, giúp bạn tách điều đã biết khỏi điều còn phải tìm hiểu. Nếu quan tâm nhiều nghề, hãy sao chép nhánh và đặt cạnh nhau để so sánh.",
+   "tree": [
+    "Nghề nghiệp của tôi",
+    [
+     "Hiểu bản thân",
+     "Điều tôi thích",
+     "Điều tôi làm tốt",
+     "Điều quan trọng với tôi",
+     "Tính cách"
+    ],
+    [
+     "Lĩnh vực quan tâm",
+     "Nghề quan tâm 1",
+     "Nghề quan tâm 2",
+     "Ngành học liên quan"
+    ],
+    [
+     "Cần chuẩn bị",
+     "Việc học và chứng chỉ",
+     "Trải nghiệm nên thử",
+     "Sách nên đọc"
+    ],
+    [
+     "Tìm thông tin",
+     "Trang thông tin nghề nghiệp",
+     "Hỏi người đang làm nghề",
+     "Hoạt động trải nghiệm"
+    ],
+    [
+     "Mục tiêu và kế hoạch",
+     "Học kỳ này",
+     "1 năm nữa",
+     "5 năm nữa"
     ]
    ]
   }

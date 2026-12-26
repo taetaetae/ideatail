@@ -3,7 +3,7 @@
  "start": "Começar com um mapa em branco",
  "guide": "Sobre e como usar",
  "examples": "Exemplos",
- "index_title": "Exemplos de mapa mental — 8 modelos grátis para abrir e editar",
+ "index_title": "Exemplos de mapa mental — 16 modelos grátis para abrir e editar",
  "index_description": "Fichamento de livro, ata de reunião, plano de projeto, estudos para prova, viagem, brainstorming, análise SWOT e tarefas da semana. Exemplos e modelos de mapa mental grátis para abrir sem login e editar com o seu conteúdo.",
  "index_h1": "Exemplos de mapa mental para abrir e editar",
  "index_lead": "Se começar do zero parece difícil, parta de um exemplo. Ao abrir o que você gostar, uma cópia é criada no seu navegador e dá para adaptá-la ao seu conteúdo na hora, sem login.",
@@ -359,6 +359,366 @@
      "O que foi bem",
      "O que faltou",
      "O que mudar"
+    ]
+   ]
+  },
+  {
+   "slug": "about-me",
+   "title": "Sobre mim",
+   "summary": "Apresente-se em uma página com ramos para dados básicos, família, coisas favoritas, habilidades, personalidade e metas.",
+   "description": "Não sabe por onde começar uma atividade de apresentação pessoal? Parta deste exemplo. Você fica no centro, com seis ramos: dados básicos, família, coisas favoritas, habilidades, personalidade e sonhos e metas. Troque cada ramo pela sua própria história e depois imprima ou salve como imagem para entregar.",
+   "tree": [
+    "Eu",
+    [
+     "Dados básicos",
+     "Nome",
+     "Idade e série",
+     "Onde moro"
+    ],
+    [
+     "Família",
+     "Pessoas da família",
+     "Animais de estimação"
+    ],
+    [
+     "Coisas favoritas",
+     "Comida",
+     "Cor",
+     "Música",
+     "Brincadeira"
+    ],
+    [
+     "Habilidades",
+     "Talento especial",
+     "Melhor matéria"
+    ],
+    [
+     "Personalidade",
+     "Pontos fortes",
+     "O que quero melhorar",
+     "Como meus amigos me descrevem"
+    ],
+    [
+     "Sonhos e metas",
+     "Profissão no futuro",
+     "Algo para experimentar este ano"
+    ]
+   ]
+  },
+  {
+   "slug": "spring",
+   "title": "Primavera",
+   "summary": "Um mapa temático da estação com ramos para o clima, as plantas, os animais, a comida, as roupas e as atividades da primavera.",
+   "description": "Use este exemplo ao desenhar um mapa mental sobre a primavera. Ele reúne o que a primavera faz lembrar em seis ramos: clima, plantas, animais, comida, roupas e atividades. Serve como material de aula para a unidade das estações ou como ponto de partida para acrescentar ramos junto com uma criança.",
+   "tree": [
+    "Primavera",
+    [
+     "Clima",
+     "Dias mais quentes",
+     "Chuvas de primavera",
+     "Dias mais longos"
+    ],
+    [
+     "Plantas",
+     "Cerejeiras em flor",
+     "Tulipas",
+     "Narcisos",
+     "Brotos novos"
+    ],
+    [
+     "Animais",
+     "Borboletas",
+     "Abelhas",
+     "Sapos",
+     "Filhotes de pássaros"
+    ],
+    [
+     "Comida",
+     "Morangos",
+     "Aspargos",
+     "Ervilhas"
+    ],
+    [
+     "Roupas",
+     "Casaco leve",
+     "Botas de chuva"
+    ],
+    [
+     "Atividades",
+     "Piqueniques",
+     "Plantar sementes",
+     "Soltar pipa",
+     "Faxina de primavera"
+    ]
+   ]
+  },
+  {
+   "slug": "summer",
+   "title": "Verão",
+   "summary": "Um mapa temático da estação com ramos para o clima, as plantas, os animais, a comida, as roupas e as atividades do verão.",
+   "description": "Use este exemplo ao desenhar um mapa mental sobre o verão. Ele reúne o que o verão faz lembrar em seis ramos: clima, plantas, animais, comida, roupas e atividades. Use na unidade das estações ou troque os ramos para planejar as férias de verão.",
+   "tree": [
+    "Verão",
+    [
+     "Clima",
+     "Dias quentes",
+     "Tempestades",
+     "Dias longos"
+    ],
+    [
+     "Plantas",
+     "Girassóis",
+     "Folhas verdes",
+     "Frutas maduras"
+    ],
+    [
+     "Animais",
+     "Cigarras",
+     "Libélulas",
+     "Mosquitos",
+     "Vaga-lumes"
+    ],
+    [
+     "Comida",
+     "Melancia",
+     "Milho",
+     "Sorvete",
+     "Limonada"
+    ],
+    [
+     "Roupas",
+     "Camiseta",
+     "Bermuda",
+     "Boné",
+     "Sandálias"
+    ],
+    [
+     "Atividades",
+     "Nadar",
+     "Férias de verão",
+     "Acampar",
+     "Ir à praia"
+    ]
+   ]
+  },
+  {
+   "slug": "autumn",
+   "title": "Outono",
+   "summary": "Um mapa temático da estação com ramos para o clima, as plantas, os animais, a comida, as roupas e as atividades do outono.",
+   "description": "Use este exemplo ao desenhar um mapa mental sobre o outono. Ele reúne o que o outono faz lembrar em seis ramos: clima, plantas, animais, comida, roupas e atividades. Use na unidade das estações ou acrescente como novos ramos as suas próprias tradições e passeios da época da colheita.",
+   "tree": [
+    "Outono",
+    [
+     "Clima",
+     "Brisa fresca",
+     "Céu limpo",
+     "Dias mais curtos"
+    ],
+    [
+     "Plantas",
+     "Folhas coloridas",
+     "Bolotas",
+     "Abóboras",
+     "Crisântemos"
+    ],
+    [
+     "Animais",
+     "Esquilos",
+     "Grilos",
+     "Aves migratórias"
+    ],
+    [
+     "Comida",
+     "Maçãs",
+     "Castanhas",
+     "Batata-doce",
+     "Sopa de abóbora"
+    ],
+    [
+     "Roupas",
+     "Manga comprida",
+     "Suéter"
+    ],
+    [
+     "Atividades",
+     "Colheita",
+     "Ver as folhas",
+     "Volta às aulas",
+     "Festas da colheita"
+    ]
+   ]
+  },
+  {
+   "slug": "winter",
+   "title": "Inverno",
+   "summary": "Um mapa temático da estação com ramos para o clima, as plantas, os animais, a comida, as roupas e as atividades do inverno.",
+   "description": "Use este exemplo ao desenhar um mapa mental sobre o inverno. Ele reúne o que o inverno faz lembrar em seis ramos: clima, plantas, animais, comida, roupas e atividades. Use na unidade das estações ou troque os ramos para planejar as férias de inverno.",
+   "tree": [
+    "Inverno",
+    [
+     "Clima",
+     "Neve",
+     "Vento frio",
+     "Gelo",
+     "Dias curtos"
+    ],
+    [
+     "Plantas",
+     "Galhos sem folhas",
+     "Árvores sempre verdes",
+     "Gemas de inverno"
+    ],
+    [
+     "Animais",
+     "Hibernação",
+     "Aves migratórias",
+     "Pelagem mais grossa"
+    ],
+    [
+     "Comida",
+     "Laranjas",
+     "Chocolate quente",
+     "Sopa",
+     "Castanhas assadas"
+    ],
+    [
+     "Roupas",
+     "Casaco",
+     "Cachecol",
+     "Luvas",
+     "Gorro de lã"
+    ],
+    [
+     "Atividades",
+     "Fazer um boneco de neve",
+     "Andar de trenó",
+     "Patinação no gelo",
+     "Férias de inverno"
+    ]
+   ]
+  },
+  {
+   "slug": "math",
+   "title": "Matemática",
+   "summary": "Resumo da unidade de equações do 1º grau: termos principais, propriedades da igualdade, passos, problemas e erros comuns.",
+   "description": "Use este exemplo para resumir uma unidade de matemática em um mapa mental, seja para um trabalho escolar ou para revisar antes da prova. Ele divide as equações do 1º grau com uma incógnita em cinco ramos: termos principais, propriedades da igualdade, passos de resolução, problemas e erros comuns. Troque o tema central e os ramos para resumir qualquer outra unidade com a mesma estrutura.",
+   "tree": [
+    "Equações do 1º grau",
+    [
+     "Termos principais",
+     "Igualdade",
+     "Equação",
+     "Incógnita",
+     "Solução"
+    ],
+    [
+     "Propriedades da igualdade",
+     "Somar o mesmo número nos dois lados",
+     "Subtrair o mesmo número nos dois lados",
+     "Multiplicar os dois lados pelo mesmo número",
+     "Dividir os dois lados pelo mesmo número diferente de zero"
+    ],
+    [
+     "Passos de resolução",
+     "Eliminar parênteses",
+     "Passar termos para o outro lado",
+     "Reduzir à forma ax = b",
+     "Dividir os dois lados por a",
+     "Conferir a resposta"
+    ],
+    [
+     "Problemas",
+     "Chamar de x o que se procura",
+     "Montar a equação",
+     "Resolver",
+     "Conferir se a resposta faz sentido"
+    ],
+    [
+     "Erros comuns",
+     "Esquecer de trocar o sinal ao passar um termo",
+     "Sinal de menos antes dos parênteses",
+     "Com coeficientes fracionários, multiplicar pelo mínimo múltiplo comum dos denominadores"
+    ]
+   ]
+  },
+  {
+   "slug": "science",
+   "title": "Ciências",
+   "summary": "Resumo da unidade de mudanças de estado: três estados da matéria, tipos de mudança, energia térmica e exemplos do dia a dia.",
+   "description": "Use este exemplo para resumir uma unidade de ciências em um mapa mental, seja para um trabalho escolar ou para revisar antes da prova. Ele divide as mudanças de estado em cinco ramos: os três estados, os tipos de mudança, a energia térmica, o que muda e o que se conserva, e exemplos do dia a dia. Troque o tema central e os ramos para resumir qualquer outra unidade com a mesma estrutura.",
+   "tree": [
+    "Mudanças de estado",
+    [
+     "Três estados",
+     "Sólido: forma e volume fixos",
+     "Líquido: a forma muda, o volume é fixo",
+     "Gás: forma e volume mudam"
+    ],
+    [
+     "Tipos de mudança",
+     "Fusão: sólido → líquido",
+     "Solidificação: líquido → sólido",
+     "Vaporização: líquido → gás",
+     "Condensação: gás → líquido",
+     "Sublimação: sólido → gás",
+     "Ressublimação: gás → sólido"
+    ],
+    [
+     "Energia térmica",
+     "Absorvida: fusão, vaporização, sublimação",
+     "Liberada: solidificação, condensação, ressublimação"
+    ],
+    [
+     "O que muda e o que se conserva",
+     "Muda: a organização e a distância entre as partículas",
+     "Conserva-se: a massa, o tipo e o número de partículas"
+    ],
+    [
+     "Exemplos do dia a dia",
+     "O gelo derrete",
+     "A roupa seca",
+     "Gotas se formam em um copo gelado",
+     "O gelo seco diminui"
+    ]
+   ]
+  },
+  {
+   "slug": "career",
+   "title": "Orientação profissional",
+   "summary": "Um mapa de exploração profissional: conhecer a si mesmo, listar áreas de interesse, planejar a preparação, buscar informações e definir metas.",
+   "description": "Use este exemplo para uma atividade de orientação profissional ou para organizar suas próprias dúvidas sobre o futuro. Cinco ramos cobrem o autoconhecimento, as áreas de interesse, a preparação necessária, onde buscar informações e as metas e planos, para você separar o que já sabe do que ainda precisa descobrir. Se várias profissões interessam, copie o ramo e compare lado a lado.",
+   "tree": [
+    "Minha carreira",
+    [
+     "Autoconhecimento",
+     "O que eu gosto",
+     "O que faço bem",
+     "O que é importante para mim",
+     "Personalidade"
+    ],
+    [
+     "Áreas de interesse",
+     "Profissão 1",
+     "Profissão 2",
+     "Cursos relacionados"
+    ],
+    [
+     "Preparação necessária",
+     "Estudos e certificações",
+     "Experiências para tentar",
+     "Livros para ler"
+    ],
+    [
+     "Buscar informações",
+     "Sites de informação profissional",
+     "Perguntar a quem trabalha na área",
+     "Programas práticos"
+    ],
+    [
+     "Metas e planos",
+     "Este semestre",
+     "Daqui a 1 ano",
+     "Daqui a 5 anos"
     ]
    ]
   }

@@ -3,7 +3,7 @@
  "start": "Mit leerer Mindmap starten",
  "guide": "Über das Tool und Anleitung",
  "examples": "Beispiele",
- "index_title": "Mindmap Beispiele – 8 kostenlose Vorlagen zum direkten Bearbeiten",
+ "index_title": "Mindmap Beispiele – 16 kostenlose Vorlagen zum direkten Bearbeiten",
  "index_description": "Lesenotizen, Protokoll, Projektplan, Lernplan, Reiseplanung, Brainstorming, SWOT-Analyse und Wochenplan: kostenlose Mindmap Beispiele und Mindmap Vorlagen, die du ohne Anmeldung direkt öffnen und an deine Inhalte anpassen kannst.",
  "index_h1": "Mindmap Beispiele zum direkten Bearbeiten",
  "index_lead": "Wenn dir der Start auf der leeren Fläche schwerfällt, beginne mit einem Beispiel. Sobald du eines öffnest, wird eine Kopie in deinem Browser angelegt, die du ohne Anmeldung sofort mit deinen eigenen Inhalten füllen kannst.",
@@ -359,6 +359,366 @@
      "Gut gelaufen",
      "Nicht so gut",
      "Nächste Woche ändern"
+    ]
+   ]
+  },
+  {
+   "slug": "about-me",
+   "title": "Über mich",
+   "summary": "Stell dich auf einer Seite vor: mit Ästen für Grunddaten, Familie, Lieblingsdinge, Stärken, Persönlichkeit und Ziele.",
+   "description": "Du weißt nicht, womit du bei einer Steckbrief-Aufgabe anfangen sollst? Starte mit diesem Beispiel. Du stehst in der Mitte, mit sechs Ästen für Grunddaten, Familie, Lieblingsdinge, Stärken, Persönlichkeit sowie Träume und Ziele. Ersetze jeden Ast durch deine eigene Geschichte und drucke die Mindmap aus oder speichere sie als Bild zum Abgeben.",
+   "tree": [
+    "Ich",
+    [
+     "Grunddaten",
+     "Name",
+     "Alter und Klasse",
+     "Wohnort"
+    ],
+    [
+     "Familie",
+     "Familienmitglieder",
+     "Haustiere"
+    ],
+    [
+     "Lieblingsdinge",
+     "Essen",
+     "Farbe",
+     "Lied",
+     "Spiel"
+    ],
+    [
+     "Stärken",
+     "Besonderes Talent",
+     "Bestes Fach"
+    ],
+    [
+     "Persönlichkeit",
+     "Gute Seiten",
+     "Was ich verbessern möchte",
+     "Wie Freunde mich beschreiben"
+    ],
+    [
+     "Träume und Ziele",
+     "Berufswunsch",
+     "Was ich dieses Jahr ausprobieren will"
+    ]
+   ]
+  },
+  {
+   "slug": "spring",
+   "title": "Frühling",
+   "summary": "Eine Themen-Mindmap zur Jahreszeit mit Ästen für Wetter, Pflanzen, Tiere, Essen, Kleidung und Aktivitäten im Frühling.",
+   "description": "Nutze dieses Beispiel, wenn du eine Mindmap zum Frühling zeichnest. Es sammelt in sechs Ästen, was einem zum Frühling einfällt: Wetter, Pflanzen, Tiere, Essen, Kleidung und Aktivitäten. Es eignet sich als Unterrichtsmaterial zum Thema Jahreszeiten oder als Ausgangspunkt, um gemeinsam mit einem Kind Äste zu ergänzen.",
+   "tree": [
+    "Frühling",
+    [
+     "Wetter",
+     "Wärmere Tage",
+     "Frühlingsregen",
+     "Längere Tage"
+    ],
+    [
+     "Pflanzen",
+     "Kirschblüten",
+     "Tulpen",
+     "Narzissen",
+     "Knospen"
+    ],
+    [
+     "Tiere",
+     "Schmetterlinge",
+     "Bienen",
+     "Frösche",
+     "Vogelküken"
+    ],
+    [
+     "Essen",
+     "Erdbeeren",
+     "Spargel",
+     "Erbsen"
+    ],
+    [
+     "Kleidung",
+     "Leichte Jacke",
+     "Gummistiefel"
+    ],
+    [
+     "Aktivitäten",
+     "Picknick",
+     "Samen säen",
+     "Drachen steigen lassen",
+     "Frühjahrsputz"
+    ]
+   ]
+  },
+  {
+   "slug": "summer",
+   "title": "Sommer",
+   "summary": "Eine Themen-Mindmap zur Jahreszeit mit Ästen für Wetter, Pflanzen, Tiere, Essen, Kleidung und Aktivitäten im Sommer.",
+   "description": "Nutze dieses Beispiel, wenn du eine Mindmap zum Sommer zeichnest. Es sammelt in sechs Ästen, was einem zum Sommer einfällt: Wetter, Pflanzen, Tiere, Essen, Kleidung und Aktivitäten. Verwende es im Unterricht zum Thema Jahreszeiten oder tausche die Äste aus, um deine Sommerferien zu planen.",
+   "tree": [
+    "Sommer",
+    [
+     "Wetter",
+     "Heiße Tage",
+     "Gewitter",
+     "Lange Tage"
+    ],
+    [
+     "Pflanzen",
+     "Sonnenblumen",
+     "Grüne Blätter",
+     "Reife Beeren"
+    ],
+    [
+     "Tiere",
+     "Zikaden",
+     "Libellen",
+     "Mücken",
+     "Glühwürmchen"
+    ],
+    [
+     "Essen",
+     "Wassermelone",
+     "Mais",
+     "Eis",
+     "Limonade"
+    ],
+    [
+     "Kleidung",
+     "T-Shirt",
+     "Kurze Hose",
+     "Sonnenhut",
+     "Sandalen"
+    ],
+    [
+     "Aktivitäten",
+     "Schwimmen",
+     "Sommerferien",
+     "Zelten",
+     "Ausflug an den Strand"
+    ]
+   ]
+  },
+  {
+   "slug": "autumn",
+   "title": "Herbst",
+   "summary": "Eine Themen-Mindmap zur Jahreszeit mit Ästen für Wetter, Pflanzen, Tiere, Essen, Kleidung und Aktivitäten im Herbst.",
+   "description": "Nutze dieses Beispiel, wenn du eine Mindmap zum Herbst zeichnest. Es sammelt in sechs Ästen, was einem zum Herbst einfällt: Wetter, Pflanzen, Tiere, Essen, Kleidung und Aktivitäten. Verwende es im Unterricht zum Thema Jahreszeiten oder ergänze eigene Erntebräuche und Ausflüge als neue Äste.",
+   "tree": [
+    "Herbst",
+    [
+     "Wetter",
+     "Kühler Wind",
+     "Klarer Himmel",
+     "Kürzere Tage"
+    ],
+    [
+     "Pflanzen",
+     "Buntes Laub",
+     "Eicheln",
+     "Kürbisse",
+     "Chrysanthemen"
+    ],
+    [
+     "Tiere",
+     "Eichhörnchen",
+     "Grillen",
+     "Zugvögel"
+    ],
+    [
+     "Essen",
+     "Äpfel",
+     "Kastanien",
+     "Süßkartoffeln",
+     "Kürbissuppe"
+    ],
+    [
+     "Kleidung",
+     "Lange Ärmel",
+     "Pullover"
+    ],
+    [
+     "Aktivitäten",
+     "Ernte",
+     "Laub bestaunen",
+     "Schulbeginn",
+     "Erntefeste"
+    ]
+   ]
+  },
+  {
+   "slug": "winter",
+   "title": "Winter",
+   "summary": "Eine Themen-Mindmap zur Jahreszeit mit Ästen für Wetter, Pflanzen, Tiere, Essen, Kleidung und Aktivitäten im Winter.",
+   "description": "Nutze dieses Beispiel, wenn du eine Mindmap zum Winter zeichnest. Es sammelt in sechs Ästen, was einem zum Winter einfällt: Wetter, Pflanzen, Tiere, Essen, Kleidung und Aktivitäten. Verwende es im Unterricht zum Thema Jahreszeiten oder tausche die Äste aus, um deine Winterferien zu planen.",
+   "tree": [
+    "Winter",
+    [
+     "Wetter",
+     "Schnee",
+     "Kalter Wind",
+     "Eis",
+     "Kurze Tage"
+    ],
+    [
+     "Pflanzen",
+     "Kahle Äste",
+     "Immergrüne Bäume",
+     "Winterknospen"
+    ],
+    [
+     "Tiere",
+     "Winterschlaf",
+     "Zugvögel",
+     "Dichteres Fell"
+    ],
+    [
+     "Essen",
+     "Orangen",
+     "Heiße Schokolade",
+     "Suppe",
+     "Geröstete Kastanien"
+    ],
+    [
+     "Kleidung",
+     "Mantel",
+     "Schal",
+     "Handschuhe",
+     "Wollmütze"
+    ],
+    [
+     "Aktivitäten",
+     "Schneemann bauen",
+     "Schlitten fahren",
+     "Eislaufen",
+     "Winterferien"
+    ]
+   ]
+  },
+  {
+   "slug": "math",
+   "title": "Mathematik",
+   "summary": "Zusammenfassung zum Thema lineare Gleichungen: Begriffe, Äquivalenzumformungen, Lösungsschritte, Textaufgaben und typische Fehler.",
+   "description": "Nutze dieses Beispiel, um ein Mathematikthema als Mindmap zusammenzufassen, etwa für eine Schulaufgabe oder zur Vorbereitung auf eine Klassenarbeit. Es gliedert lineare Gleichungen mit einer Variablen in fünf Äste: Begriffe, Äquivalenzumformungen, Lösungsschritte, Textaufgaben und typische Fehler. Ändere das Thema in der Mitte und die Äste, um jedes andere Thema nach demselben Muster zusammenzufassen.",
+   "tree": [
+    "Lineare Gleichungen",
+    [
+     "Begriffe",
+     "Gleichheit",
+     "Gleichung",
+     "Variable",
+     "Lösung"
+    ],
+    [
+     "Äquivalenzumformungen",
+     "Auf beiden Seiten dieselbe Zahl addieren",
+     "Auf beiden Seiten dieselbe Zahl subtrahieren",
+     "Beide Seiten mit derselben Zahl multiplizieren",
+     "Beide Seiten durch dieselbe Zahl ungleich null dividieren"
+    ],
+    [
+     "Lösungsschritte",
+     "Klammern auflösen",
+     "Terme auf die andere Seite bringen",
+     "Auf die Form ax = b bringen",
+     "Beide Seiten durch a dividieren",
+     "Probe machen"
+    ],
+    [
+     "Textaufgaben",
+     "Das Gesuchte x nennen",
+     "Gleichung aufstellen",
+     "Gleichung lösen",
+     "Prüfen, ob die Antwort zur Aufgabe passt"
+    ],
+    [
+     "Typische Fehler",
+     "Vorzeichen beim Umstellen nicht gewechselt",
+     "Minuszeichen vor einer Klammer",
+     "Bei Brüchen als Koeffizienten mit dem Hauptnenner multiplizieren"
+    ]
+   ]
+  },
+  {
+   "slug": "science",
+   "title": "Naturwissenschaften",
+   "summary": "Zusammenfassung zum Thema Aggregatzustände: drei Zustände, Arten der Änderung, Wärmeenergie und Beispiele aus dem Alltag.",
+   "description": "Nutze dieses Beispiel, um ein naturwissenschaftliches Thema als Mindmap zusammenzufassen, etwa für eine Schulaufgabe oder zur Vorbereitung auf eine Klassenarbeit. Es gliedert die Änderungen des Aggregatzustands in fünf Äste: die drei Zustände, die Arten der Änderung, die Wärmeenergie, was sich ändert und was gleich bleibt, sowie Beispiele aus dem Alltag. Ändere das Thema in der Mitte und die Äste, um jedes andere Thema nach demselben Muster zusammenzufassen.",
+   "tree": [
+    "Änderungen des Aggregatzustands",
+    [
+     "Drei Zustände",
+     "Fest: Form und Volumen bleiben gleich",
+     "Flüssig: Form ändert sich, Volumen bleibt gleich",
+     "Gasförmig: Form und Volumen ändern sich"
+    ],
+    [
+     "Arten der Änderung",
+     "Schmelzen: fest → flüssig",
+     "Erstarren: flüssig → fest",
+     "Verdampfen: flüssig → gasförmig",
+     "Kondensieren: gasförmig → flüssig",
+     "Sublimieren: fest → gasförmig",
+     "Resublimieren: gasförmig → fest"
+    ],
+    [
+     "Wärmeenergie",
+     "Aufgenommen: Schmelzen, Verdampfen, Sublimieren",
+     "Abgegeben: Erstarren, Kondensieren, Resublimieren"
+    ],
+    [
+     "Was sich ändert und was gleich bleibt",
+     "Ändert sich: Anordnung und Abstand der Teilchen",
+     "Bleibt gleich: Masse, Art und Anzahl der Teilchen"
+    ],
+    [
+     "Beispiele aus dem Alltag",
+     "Eis schmilzt",
+     "Wäsche trocknet",
+     "Tropfen bilden sich an einem kalten Glas",
+     "Trockeneis wird kleiner"
+    ]
+   ]
+  },
+  {
+   "slug": "career",
+   "title": "Berufsorientierung",
+   "summary": "Eine Mindmap zur Berufsorientierung: dich selbst kennen, Interessengebiete sammeln, Vorbereitung planen, Informationen finden und Ziele setzen.",
+   "description": "Nutze dieses Beispiel für eine Aufgabe zur Berufsorientierung oder um deine eigenen Fragen zur Zukunft zu ordnen. Fünf Äste decken Selbsteinschätzung, Interessengebiete, nötige Vorbereitung, Informationsquellen sowie Ziele und Pläne ab, damit du trennen kannst, was du schon weißt und was du noch herausfinden musst. Wenn dich mehrere Berufe interessieren, kopiere den Ast und vergleiche sie nebeneinander.",
+   "tree": [
+    "Mein Berufsweg",
+    [
+     "Mich selbst kennen",
+     "Was mir Spaß macht",
+     "Was ich gut kann",
+     "Was mir wichtig ist",
+     "Persönlichkeit"
+    ],
+    [
+     "Interessengebiete",
+     "Berufsidee 1",
+     "Berufsidee 2",
+     "Passende Studiengänge"
+    ],
+    [
+     "Nötige Vorbereitung",
+     "Abschlüsse und Qualifikationen",
+     "Erfahrungen sammeln",
+     "Bücher zum Lesen"
+    ],
+    [
+     "Informationen finden",
+     "Portale zur Berufsinformation",
+     "Berufstätige fragen",
+     "Praktika und Schnuppertage"
+    ],
+    [
+     "Ziele und Pläne",
+     "Dieses Halbjahr",
+     "In 1 Jahr",
+     "In 5 Jahren"
     ]
    ]
   }
