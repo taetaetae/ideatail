@@ -610,16 +610,17 @@ async function localizeExample(id, slug) {
   fit();
 }
 
-function showSharedNotice() {
+function showSharedNotice(example) {
   const start = h('button', { type: 'button', tabIndex: -1, className: 'primary', textContent: 'Neue Mindmap erstellen' });
   start.onclick = newMap;
   const close = h('button', { type: 'button', tabIndex: -1, textContent: 'Schließen' });
   close.onclick = () => { sharedEl.hidden = true; };
-  sharedEl.replaceChildren(h('p', { textContent: 'Du hast eine Kopie einer geteilten Mindmap geöffnet. Bearbeite sie frei – das Original bleibt unverändert.' }), start, close);
+  const notice = example ? 'Du hast eine Kopie dieses Beispiels geöffnet. Bearbeite sie frei und mach sie zu deiner Map.' : 'Du hast eine Kopie einer geteilten Mindmap geöffnet. Bearbeite sie frei – das Original bleibt unverändert.';
+  sharedEl.replaceChildren(h('p', { textContent: notice }), ...(example ? [close] : [start, close]));
   sharedEl.hidden = false;
 }
 
-function openShared(data, fromLink) {
+function openShared(data, fromLink, example) {
   try {
     restore(data);
   } catch {
@@ -634,7 +635,7 @@ function openShared(data, fromLink) {
   saveCurrent();
   markSaved();
   fit();
-  if (fromLink && !existing) showSharedNotice();
+  if (fromLink && !existing) showSharedNotice(example);
   else toast(existing ? 'Bereits gespeicherte Map geöffnet' : 'Map geöffnet und in diesem Browser gespeichert');
   return true;
 }
@@ -1607,12 +1608,20 @@ function fromMarkdown(text, fallbackTitle) {
 function pasteOutline(text) {
   const found = parseOutline(text, true);
   if (!found.length) return;
-  const parent = selected;
-  delete parent.a.f;
-  const added = found.map(item => deser(outlineTree(item), parent, 0));
-  parent.children.push(...added);
-  const count = added.reduce((sum, n) => sum + subtree(n).size, 0);
-  render();
+  const untouched = !root.children.length && root.text === 'Thema' && !Object.keys(cleanAttrs(root.a)).length;
+  let count;
+  if (untouched && found.length === 1) {
+    restore(JSON.stringify([1, dyn ? 1 : 0, outlineTree(found[0]), layout, mapTitle]));
+    count = subtree(root).size;
+  } else {
+    const parent = selected;
+    delete parent.a.f;
+    const added = found.map(item => deser(outlineTree(item), parent, 0));
+    parent.children.push(...added);
+    count = added.reduce((sum, n) => sum + subtree(n).size, 0);
+    render();
+  }
+  if (!tourEl.hidden) showTour(-1);
   commit();
   fit();
   toast(`${count} Knoten eingefügt`);
@@ -2067,9 +2076,9 @@ async function init() {
     const slug = hash[0] === 'x' ? hash.slice(1) : null;
     const data = slug ? await fetchExample(slug) : await readLink(hash);
     if (slug && !data) toast('Link konnte nicht gelesen werden');
-    if (data && openShared(data, true)) {
+    if (data && openShared(data, true, !!slug)) {
       if (slug) markExample(slug);
-      return;
+      return true;
     }
   }
   if (!root || !hash) openMap(store.last);
@@ -2082,7 +2091,7 @@ applyMinimap();
 applySide(readFlag(SIDE_KEY));
 applyOutline(readOutline());
 requestAnimationFrame(loop);
-init().then(() => { if (!readFlag(TOUR_KEY)) showTour(0); });
+init().then(opened => { if (!opened && !readFlag(TOUR_KEY)) showTour(0); });
 </script>
 </body>
 </html>
