@@ -32,6 +32,9 @@ HEADER_LANG_LINK = re.compile(r'<a href="[^"]*" hreflang="[a-z]+" lang="[a-z]+" 
 GUIDE_NAV = re.compile(r'(<p class="more">.*?</p>\n)?<nav class="langs">.*?</nav>\n', re.S)
 ICON = re.compile(r'<link rel="icon" href="[^"]*">')
 BRAND_SVG = re.compile(r'<svg viewBox="0 0 47 32".*?</svg>', re.S)
+MAP_PALETTE = ['#e8590c', '#1c7ed6', '#2f9e44', '#ae3ec9', '#f08c00', '#0c8599', '#e03131', '#5c7cfa']
+MAP_SIZES = [(20, 24, 48), (15, 14, 34), (13, 11, 28)]
+MAP_HGAP, MAP_VGAP, MAP_PAD = 52, 10, 24
 CONTACT_URL = 'mailto:taetaetae_@naver.com'
 TOOL_SUFFIX = 'tools/text-to-mind-map/'
 SKILL_INSTALL = 'npx skills add taetaetae/mindmap-skill'
@@ -103,6 +106,9 @@ li{margin-bottom:4px}
 .others{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
 footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
 .langs{margin-top:12px;font-size:14px;color:var(--soft)}
+.mapview{display:block;width:100%;height:auto;max-height:560px;margin:8px 0 20px;border:1px solid var(--line);border-radius:16px;background:var(--bg)}
+.mapview text{font-family:inherit}
+.card .mapview{max-height:200px;margin:0 0 12px}
 .tool label{display:block;margin-bottom:6px;font-size:14px;font-weight:600}
 .tool textarea{display:block;width:100%;height:240px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);font:inherit;font-size:15px;line-height:1.6;resize:vertical}
 .tool .actions{margin:12px 0 10px}
@@ -260,6 +266,67 @@ def example_snapshot(item):
     return json.dumps([1, 1, item['tree'], 0, item['title']], ensure_ascii=False, separators=(',', ':'))
 
 
+def text_width(text, size):
+    return sum(size * (0.32 if ch == ' ' else 1.0 if ord(ch) > 0x2E7F else 0.58) for ch in text)
+
+
+def measure(tree, depth=0):
+    label, children = (tree, []) if isinstance(tree, str) else (tree[0], tree[1:])
+    size, pad, height = MAP_SIZES[min(depth, 2)]
+    node = {'label': label, 'depth': depth, 'size': size, 'w': text_width(label, size) + pad * 2, 'h': height,
+            'children': [measure(child, depth + 1) for child in children]}
+    node['span'] = max(height, sum(child['span'] for child in node['children']) + MAP_VGAP * max(len(node['children']) - 1, 0))
+    return node
+
+
+def place(children, edge_x, center_y, side, color=None):
+    y = center_y - (sum(child['span'] for child in children) + MAP_VGAP * (len(children) - 1)) / 2
+    for child in children:
+        child['color'] = color or MAP_PALETTE[child['index'] % len(MAP_PALETTE)]
+        child['x'] = edge_x + MAP_HGAP * side if side > 0 else edge_x - MAP_HGAP - child['w']
+        child['y'] = y + child['span'] / 2
+        child['side'] = side
+        place(child['children'], child['x'] + (child['w'] if side > 0 else 0), child['y'], side, child['color'])
+        y += child['span'] + MAP_VGAP
+
+
+def flatten(node):
+    return [node] + [found for child in node['children'] for found in flatten(child)]
+
+
+def map_svg(tree, title):
+    escape = html.escape
+    root = measure(tree)
+    root.update(x=-root['w'] / 2, y=0)
+    for index, child in enumerate(root['children']):
+        child['index'] = index
+    place(root['children'][0::2], root['w'] / 2, 0, 1)
+    place(root['children'][1::2], -root['w'] / 2, 0, -1)
+    nodes = flatten(root)
+    left, right = min(n['x'] for n in nodes) - MAP_PAD, max(n['x'] + n['w'] for n in nodes) + MAP_PAD
+    top, bottom = min(n['y'] - n['h'] / 2 for n in nodes) - MAP_PAD, max(n['y'] + n['h'] / 2 for n in nodes) + MAP_PAD
+    edges, boxes = [], []
+    for parent in nodes:
+        for child in parent['children']:
+            start = parent['x'] + (parent['w'] if child['side'] > 0 else 0)
+            end = child['x'] + (0 if child['side'] > 0 else child['w'])
+            middle = (start + end) / 2
+            edges.append(f'<path d="M{start:.1f} {parent["y"]:.1f}C{middle:.1f} {parent["y"]:.1f} {middle:.1f} {child["y"]:.1f} {end:.1f} {child["y"]:.1f}" stroke="{child["color"]}"/>')
+    for n in nodes:
+        if n['depth'] == 0:
+            box, ink, weight = 'fill="var(--strong)"', 'var(--strong-ink)', 700
+        elif n['depth'] == 1:
+            box, ink, weight = f'fill="var(--bg)" stroke="{n["color"]}" stroke-width="2"', 'var(--ink)', 600
+        else:
+            box, ink, weight = f'fill="{n["color"]}" fill-opacity=".13"', 'var(--ink)', 400
+        radius = n['h'] / 2 if n['depth'] == 0 else 10
+        boxes.append(f'<rect x="{n["x"]:.1f}" y="{n["y"] - n["h"] / 2:.1f}" width="{n["w"]:.1f}" height="{n["h"]}" rx="{radius}" {box}/>'
+                     f'<text x="{n["x"] + n["w"] / 2:.1f}" y="{n["y"]:.1f}" font-size="{n["size"]}" font-weight="{weight}" fill="{ink}">{escape(n["label"])}</text>')
+    return (f'<svg class="mapview" viewBox="{left:.0f} {top:.0f} {right - left:.0f} {bottom - top:.0f}" role="img" aria-label="{escape(title)}">'
+            f'<g fill="none" stroke-width="2" stroke-linecap="round">{"".join(edges)}</g>'
+            f'<g text-anchor="middle" dominant-baseline="central">{"".join(boxes)}</g></svg>')
+
+
 def tree_list(nodes, css=''):
     items = ''.join(
         f'<li>{html.escape(node if isinstance(node, str) else node[0])}{"" if isinstance(node, str) else tree_list(node[1:])}</li>'
@@ -313,6 +380,7 @@ def build_examples(codes):
             sys.exit(f'examples/{code}.json: 예시 목록이 ko.json 과 다릅니다')
         base = ROOT / LANGS[code]['path'] / 'examples'
         cards = ''.join(f'''<article class="card">
+  <a href="{item['slug']}/" tabindex="-1" aria-hidden="true">{map_svg(item['tree'], item['title'])}</a>
   <h2><a href="{item['slug']}/">{escape(item['title'])}</a></h2>
   <p>{escape(item['summary'])}</p>
   <ul class="chips">{''.join(f'<li>{escape(branch if isinstance(branch, str) else branch[0])}</li>' for branch in item['tree'][1:])}</ul>
@@ -330,6 +398,7 @@ def build_examples(codes):
             body = f'''<p class="crumb"><a href="../">{escape(strings['examples'])}</a></p>
 <h1>{escape(strings['detail_h1'].replace('{title}', item['title']))}</h1>
 <p class="lead">{escape(item['description'])}</p>
+<a href="../../#x{item['slug']}" title="{escape(strings['open'])}">{map_svg(item['tree'], item['title'])}</a>
 <p><a class="cta" href="../../#x{item['slug']}">{escape(strings['open'])}</a></p>
 <h2>{escape(strings['structure'])}</h2>
 <ul class="tree"><li>{escape(item['tree'][0])}{tree_list(item['tree'][1:])}</li></ul>
