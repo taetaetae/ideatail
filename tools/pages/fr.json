@@ -1,0 +1,45 @@
+{
+ "label": "Texte en carte mentale",
+ "title": "Texte en carte mentale — collez un plan, du Markdown ou une réponse IA, sans inscription",
+ "description": "Collez un plan, du Markdown ou une réponse de ChatGPT et obtenez aussitôt une carte mentale. Gratuit, sans inscription, et votre texte ne quitte pas votre navigateur.",
+ "h1": "Collez un texte, obtenez une carte mentale",
+ "lead": "Collez une liste déjà écrite, un document Markdown ou la réponse d’un chat IA. Les retraits et les titres deviennent des branches à modifier et partager tout de suite.",
+ "input_label": "Texte à transformer en carte mentale",
+ "sample": "Plan de révision\n  Histoire\n    Frise chronologique\n    Entraînement à la dissertation\n  Maths\n    Fiche de formules\n    Annales\n  Anglais\n    100 mots nouveaux\n    Écoute",
+ "button": "Créer la carte mentale",
+ "sample_button": "Insérer un exemple",
+ "note": "Votre texte n’est envoyé à aucun serveur. La conversion se fait dans votre navigateur.",
+ "how_title": "Comment ça marche",
+ "how": [
+  "Collez votre texte dans la zone ci-dessus. Chaque ligne devient un nœud.",
+  "Cliquez sur Créer la carte mentale. L’éditeur s’ouvre avec votre texte réparti en branches.",
+  "Modifiez les nœuds, changez les couleurs, puis partagez un lien ou exportez une image ou un PDF."
+ ],
+ "formats_title": "Formats reconnus",
+ "formats": [
+  "Plan indenté : une ligne décalée de deux espaces ou d’une tabulation devient l’enfant de la ligne du dessus.",
+  "Titres Markdown : #, ## et ### deviennent des niveaux.",
+  "Puces et numéros : les lignes commençant par -, * ou 1. sont lues comme des éléments.",
+  "Réponses IA : demandez à ChatGPT, Claude ou Gemini de « répondre sous forme de plan Markdown », puis collez la réponse telle quelle."
+ ],
+ "faq_title": "Questions",
+ "faq": [
+  [
+   "Faut-il un compte ?",
+   "Non. Il n’y a pas de compte et c’est gratuit. Vos cartes sont enregistrées dans le navigateur que vous utilisez."
+  ],
+  [
+   "Et s’il y a plusieurs lignes de premier niveau ?",
+   "Elles se placent côte à côte sous le sujet central. S’il n’y en a qu’une, elle devient le sujet central."
+  ],
+  [
+   "Puis-je retransformer la carte en texte ?",
+   "Oui. Choisissez Markdown dans Exporter ou utilisez Copier en texte pour IA."
+  ]
+ ],
+ "agent_title": "Créer des cartes depuis un agent IA",
+ "agent_lead": "Demandez à un agent comme Claude Code ou Codex de « dessiner une carte mentale de notre discussion » et recevez un lien qui s’ouvre aussitôt. Toute la carte est contenue dans le lien : aucun serveur n’intervient.",
+ "agent_install": "Installer la skill",
+ "agent_noinstall": "Pour l’utiliser sans rien installer, dites à votre agent :",
+ "agent_say": "Lis {url} et transforme notre discussion en lien de carte mentale"
+}

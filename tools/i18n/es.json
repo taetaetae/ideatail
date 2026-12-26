@@ -99,7 +99,6 @@
  "내보내지 못했어요": "Error al exportar",
  "파일에서 맵을 찾지 못했어요": "No se encontró ningún mapa en este archivo",
  "불러오기 목록과 파일 이름에 쓰입니다. 왼쪽 위에서 언제든 바꿀 수 있어요.": "Se usa en Mis mapas y en los nombres de archivo. Puedes cambiarlo cuando quieras arriba a la izquierda.",
- "`'${mapTitle || root.text}' 저장했어요`": "`Se guardó '${mapTitle || root.text}'`",
  "수정한 내용을 저장할까요?": "¿Guardar los cambios?",
  "비우고 저장하면 메모가 지워집니다.": "Guarda el campo vacío para quitar la nota.",
  "비우고 저장하면 링크가 지워집니다.": "Guarda el campo vacío para quitar el enlace.",
@@ -147,5 +146,13 @@
  "title=\"마인드맵\"": "title=\"Mapa Mental\"",
  "<h1>마인드맵</h1>": "<h1>Mapa Mental</h1>",
  "' · 마인드맵'": "' · Mapa Mental'",
- "예시의 사본을 열었어요. 마음껏 고쳐서 내 맵으로 쓰세요.": "Has abierto una copia de este ejemplo. Edítala con libertad y hazla tuya."
+ "예시의 사본을 열었어요. 마음껏 고쳐서 내 맵으로 쓰세요.": "Has abierto una copia de este ejemplo. Edítala con libertad y hazla tuya.",
+ "`'${mapTitle || root.text}' 이 브라우저에 저장했어요`": "`'${mapTitle || root.text}' guardado en este navegador`",
+ "텍스트 붙여넣기": "Pegar texto",
+ ">더보기<": ">Más<",
+ "목록이나 마크다운, AI 답변을 붙여 넣으세요. 들여쓰기나 #, - 기호로 단계를 나눕니다.": "Pega una lista, Markdown o una respuesta de IA. La sangría o los signos # y - marcan los niveles.",
+ "주제\\n  가지 1\\n    세부 내용\\n  가지 2": "Tema\\n  Rama 1\\n    Detalle\\n  Rama 2",
+ "맵으로 만들기": "Crear mapa",
+ "붙여 넣을 내용을 찾지 못했어요": "No se encontró nada que pegar",
+ "레이아웃 바꾸기": "Cambiar diseño"
 }

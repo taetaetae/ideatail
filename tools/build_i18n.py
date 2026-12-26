@@ -33,6 +33,9 @@ GUIDE_NAV = re.compile(r'(<p class="more">.*?</p>\n)?<nav class="langs">.*?</nav
 ICON = re.compile(r'<link rel="icon" href="[^"]*">')
 BRAND_SVG = re.compile(r'<svg viewBox="0 0 47 32".*?</svg>', re.S)
 CONTACT_URL = 'mailto:taetaetae_@naver.com'
+TOOL_SUFFIX = 'tools/text-to-mind-map/'
+SKILL_INSTALL = 'npx skills add taetaetae/mindmap-skill'
+SKILL_REPO = 'https://github.com/taetaetae/mindmap-skill'
 GUIDE_HEADER = re.compile(r'<header>.*?</header>\n\n?', re.S)
 GUIDE_FOOTER = re.compile(r'<footer>.*?</footer>\n', re.S)
 SITE_HEAD_BLOCK = re.compile(r'(<style id="site">.*?</style>\n(<script id="theme">.*?</script>\n)?)?</head>', re.S)
@@ -100,6 +103,13 @@ li{margin-bottom:4px}
 .others{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
 footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
 .langs{margin-top:12px;font-size:14px;color:var(--soft)}
+.tool label{display:block;margin-bottom:6px;font-size:14px;font-weight:600}
+.tool textarea{display:block;width:100%;height:240px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);font:inherit;font-size:15px;line-height:1.6;resize:vertical}
+.tool .actions{margin:12px 0 10px}
+.tool button{padding:10px 18px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}
+.tool button.cta{border-color:var(--strong);background:var(--strong);color:var(--strong-ink);font-weight:700}
+.tool .note{font-size:14px}
+pre{margin:0 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel);font-size:14px;line-height:1.6;white-space:pre-wrap;word-break:break-all}
 '''
 
 
@@ -125,12 +135,16 @@ def lang_links(urls):
     return ' · '.join(f'<a href="{url}" hreflang="{other}" lang="{other}">{LANGS[other]["name"]}</a>' for other, url in urls.items())
 
 
+def load_page(code):
+    return json.loads((ROOT / 'tools' / 'pages' / f'{code}.json').read_text())
+
+
 def site_footer(code, app, langs):
     escape = html.escape
     site, strings = load_site(code), load_examples(code)
     return f'''<footer>
   <p>{escape(strings['footer'])}</p>
-  <nav class="links"><a href="{app}examples/">{escape(strings['examples'])}</a><a href="{app}guide/">{escape(strings['guide'])}</a><a href="{app}privacy/">{escape(site['privacy'])}</a><a href="{CONTACT_URL}">{escape(site['contact'])}</a></nav>
+  <nav class="links"><a href="{app}{TOOL_SUFFIX}">{escape(load_page(code)['label'])}</a><a href="{app}examples/">{escape(strings['examples'])}</a><a href="{app}guide/">{escape(strings['guide'])}</a><a href="{app}privacy/">{escape(site['privacy'])}</a><a href="{CONTACT_URL}">{escape(site['contact'])}</a></nav>
   <nav class="langs">{langs}</nav>
 </footer>
 '''
@@ -359,6 +373,48 @@ def build_privacy(codes):
     return 'privacy/'
 
 
+def build_tool(codes):
+    escape = html.escape
+    guide = (ROOT / LANGS['ko']['path'] / 'guide' / 'index.html').read_text()
+    icon, brand_svg = ICON.search(guide).group(0), BRAND_SVG.search(guide).group(0)
+    reference = load_page('ko')
+    for code in codes:
+        page = load_page(code)
+        if set(page) != set(reference):
+            sys.exit(f'pages/{code}.json: 문구 목록이 ko.json 과 다릅니다 {sorted(set(page) ^ set(reference))[:5]}')
+        items = lambda values: ''.join(f'<li>{escape(value)}</li>' for value in values)
+        faq = ''.join(f'<h3>{escape(question)}</h3>\n<p>{escape(answer)}</p>\n' for question, answer in page['faq'])
+        body = f'''<h1>{escape(page['h1'])}</h1>
+<p class="lead">{escape(page['lead'])}</p>
+<div class="tool">
+<label for="source">{escape(page['input_label'])}</label>
+<textarea id="source" spellcheck="false" placeholder="{escape(page['sample'])}" data-sample="{escape(page['sample'])}"></textarea>
+<div class="actions"><button type="button" class="cta" id="create">{escape(page['button'])}</button><button type="button" id="sample">{escape(page['sample_button'])}</button></div>
+<p class="note">{escape(page['note'])}</p>
+</div>
+<script>(function(){{var field=document.getElementById('source');document.getElementById('sample').onclick=function(){{field.value=field.dataset.sample;field.focus()}};document.getElementById('create').onclick=function(){{try{{sessionStorage.setItem('mindmap.paste',field.value)}}catch(e){{}}location.href='../../#paste'}}}})()</script>
+<h2>{escape(page['how_title'])}</h2>
+<ol>{items(page['how'])}</ol>
+<h2>{escape(page['formats_title'])}</h2>
+<ul>{items(page['formats'])}</ul>
+<h2>{escape(page['agent_title'])}</h2>
+<p>{escape(page['agent_lead'])}</p>
+<p>{escape(page['agent_install'])} (<a href="{SKILL_REPO}">GitHub</a>)</p>
+<pre>{SKILL_INSTALL}</pre>
+<p>{escape(page['agent_noinstall'])}</p>
+<pre>{escape(page['agent_say'].replace('{url}', BASE + 'agent.txt'))}</pre>
+<h2>{escape(page['faq_title'])}</h2>
+{faq}'''
+        text = site_page(codes, code, load_examples(code), TOOL_SUFFIX, page['title'], page['description'], body, icon, brand_svg)
+        if code != 'ko':
+            check_no_korean(text, f'{code}/{TOOL_SUFFIX}')
+        target = ROOT / LANGS[code]['path'] / TOOL_SUFFIX / 'index.html'
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(text)
+    print(f'{TOOL_SUFFIX} {len(codes)}개 페이지')
+    return TOOL_SUFFIX
+
+
 def build_redirects(suffixes):
     for suffix in suffixes:
         url = f'{BASE}{LANGS[DEFAULT_LANG]["path"]}{suffix}'
@@ -393,5 +449,6 @@ codes = available()
 build_app(codes)
 guides, examples = build_guides(codes), build_examples(codes)
 privacy = build_privacy(codes)
+tool = build_tool(codes)
 build_redirects(['', 'guide/'] + examples)
-build_sitemap(codes, guides, examples + [privacy])
+build_sitemap(codes, guides, examples + [privacy, tool])

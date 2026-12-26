@@ -99,7 +99,6 @@
  "내보내지 못했어요": "Ekspor gagal",
  "파일에서 맵을 찾지 못했어요": "Tidak ada peta di file ini",
  "불러오기 목록과 파일 이름에 쓰입니다. 왼쪽 위에서 언제든 바꿀 수 있어요.": "Dipakai di Peta saya dan nama file. Anda bisa mengubahnya kapan saja di kiri atas.",
- "`'${mapTitle || root.text}' 저장했어요`": "`'${mapTitle || root.text}' disimpan`",
  "수정한 내용을 저장할까요?": "Simpan perubahan Anda?",
  "비우고 저장하면 메모가 지워집니다.": "Simpan dalam keadaan kosong untuk menghapus catatan.",
  "비우고 저장하면 링크가 지워집니다.": "Simpan dalam keadaan kosong untuk menghapus tautan.",
@@ -147,5 +146,13 @@
  "title=\"마인드맵\"": "title=\"Peta Pikiran\"",
  "<h1>마인드맵</h1>": "<h1>Peta Pikiran</h1>",
  "' · 마인드맵'": "' · Peta Pikiran'",
- "예시의 사본을 열었어요. 마음껏 고쳐서 내 맵으로 쓰세요.": "Anda membuka salinan contoh ini. Ubah sesuka Anda dan jadikan peta Anda sendiri."
+ "예시의 사본을 열었어요. 마음껏 고쳐서 내 맵으로 쓰세요.": "Anda membuka salinan contoh ini. Ubah sesuka Anda dan jadikan peta Anda sendiri.",
+ "`'${mapTitle || root.text}' 이 브라우저에 저장했어요`": "`'${mapTitle || root.text}' disimpan di browser ini`",
+ "텍스트 붙여넣기": "Tempel teks",
+ ">더보기<": ">Lainnya<",
+ "목록이나 마크다운, AI 답변을 붙여 넣으세요. 들여쓰기나 #, - 기호로 단계를 나눕니다.": "Tempel daftar, Markdown, atau jawaban AI. Indentasi atau tanda # dan - menentukan tingkatannya.",
+ "주제\\n  가지 1\\n    세부 내용\\n  가지 2": "Topik\\n  Cabang 1\\n    Detail\\n  Cabang 2",
+ "맵으로 만들기": "Buat peta",
+ "붙여 넣을 내용을 찾지 못했어요": "Tidak ada isi yang bisa ditempel",
+ "레이아웃 바꾸기": "Ubah tata letak"
 }

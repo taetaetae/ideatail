@@ -1,0 +1,50 @@
+# Mind map link — instructions for AI agents
+
+You can turn a conversation, document or topic into a mind map link. The link opens an editable copy in a free browser editor at https://taetaetae.github.io/mindmap/ with no login. Nothing is uploaded: the whole map is encoded after the "#" of the link.
+
+## What to do
+
+1. Write an outline of the content. One root line, children indented by two spaces per level. Use short phrases, 3-7 main branches, at most 4 levels, about 60 nodes or fewer. Write in the user's language.
+2. Run the Python below with the outline to get the link. Do not build the part after "#" by hand: it is raw-deflate compressed and base64url encoded, and a guessed value gives a broken link.
+3. Reply with the link and one line saying what the map covers. Tell the user that anyone with the link can read the map, and keep secrets and personal data out of it.
+
+LANG is the editor language: ko en es pt ja zh fr de id vi. Match the user's language, or use en.
+
+```python
+import base64, json, zlib
+
+LANG = 'en'
+OUTLINE = '''
+Project kickoff
+  Goals
+    Launch by March
+    100 beta users
+  Risks
+    Small team
+    Unclear scope
+'''
+
+roots, stack = [], []
+for line in OUTLINE.expandtabs(4).splitlines():
+    if not line.strip():
+        continue
+    indent = len(line) - len(line.lstrip())
+    node = [line.strip().lstrip('-*+ ').strip()]
+    while stack and stack[-1][0] >= indent:
+        stack.pop()
+    (stack[-1][1] if stack else roots).append(node)
+    stack.append((indent, node))
+
+def compact(node):
+    return node[0] if len(node) == 1 else [node[0], *map(compact, node[1:])]
+
+root = roots[0] if len(roots) == 1 else ['Mind map', *roots]
+snapshot = json.dumps([1, 1, compact(root), 0, root[0][:80]], ensure_ascii=False, separators=(',', ':'))
+deflater = zlib.compressobj(9, zlib.DEFLATED, -15)
+packed = deflater.compress(snapshot.encode('utf-8')) + deflater.flush()
+print(f'https://taetaetae.github.io/mindmap/{LANG}/#c' + base64.urlsafe_b64encode(packed).decode('ascii').rstrip('='))
+```
+
+If you cannot run code, give the outline as text instead and tell the user to open https://taetaetae.github.io/mindmap/ and paste it there (the editor turns pasted outlines into a map).
+
+Installable skill for Claude Code, Codex and other agents: https://github.com/taetaetae/mindmap-skill

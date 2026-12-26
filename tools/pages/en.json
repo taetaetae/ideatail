@@ -1,0 +1,45 @@
+{
+ "label": "Text to mind map",
+ "title": "Text to Mind Map — Paste an Outline, Markdown or AI Answer, No Sign-Up",
+ "description": "Paste an outline, Markdown or a ChatGPT answer and get a mind map at once. Free, no sign-up, and your text never leaves your browser.",
+ "h1": "Paste text, get a mind map",
+ "lead": "Paste a list you already wrote, a Markdown document or an answer from an AI chat. Indentation and heading marks become branches you can edit and share right away.",
+ "input_label": "Text to turn into a mind map",
+ "sample": "Exam study plan\n  History\n    Timeline of key events\n    Essay practice\n  Math\n    Formula sheet\n    Past papers\n  English\n    100 new words\n    Listening practice",
+ "button": "Create mind map",
+ "sample_button": "Insert a sample",
+ "note": "Your text is not sent to any server. The conversion happens inside your browser.",
+ "how_title": "How it works",
+ "how": [
+  "Paste your text in the box above. Each line becomes one node.",
+  "Press Create mind map. The editor opens with your text spread into branches.",
+  "Edit nodes, change colors, then share a link or export an image or PDF."
+ ],
+ "formats_title": "Formats it reads",
+ "formats": [
+  "Indented outline: a line indented by two spaces or a tab becomes a child of the line above.",
+  "Markdown headings: #, ## and ### become levels.",
+  "Bullets and numbers: lines starting with -, * or 1. are read as items.",
+  "AI answers: ask ChatGPT, Claude or Gemini to \"answer as a Markdown outline\", then paste the answer as is."
+ ],
+ "faq_title": "Questions",
+ "faq": [
+  [
+   "Do I need an account?",
+   "No. There is no account and it is free. Your maps are saved in the browser you are using."
+  ],
+  [
+   "What if there are several top-level lines?",
+   "They are attached side by side under the central topic. With a single top-level line, that line becomes the central topic."
+  ],
+  [
+   "Can I turn the map back into text?",
+   "Yes. Choose Markdown in Export, or use Copy as text for AI."
+  ]
+ ],
+ "agent_title": "Create maps from an AI agent",
+ "agent_lead": "Tell an agent such as Claude Code or Codex to \"draw a mind map of what we discussed\" and get a link that opens at once. The whole map lives inside the link, so no server is involved.",
+ "agent_install": "Install the skill",
+ "agent_noinstall": "To use it without installing, tell your agent:",
+ "agent_say": "Read {url} and turn what we discussed into a mind map link"
+}

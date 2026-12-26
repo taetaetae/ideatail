@@ -1,0 +1,45 @@
+{
+ "label": "Teks ke peta pikiran",
+ "title": "Teks ke Peta Pikiran — Tempel Kerangka, Markdown, atau Jawaban AI, Tanpa Daftar",
+ "description": "Tempel kerangka, Markdown, atau jawaban ChatGPT dan langsung dapatkan peta pikiran. Gratis, tanpa daftar, dan teks Anda tidak keluar dari browser.",
+ "h1": "Tempel teks, jadi peta pikiran",
+ "lead": "Tempel daftar yang sudah Anda tulis, dokumen Markdown, atau jawaban dari obrolan AI. Indentasi dan tanda judul menjadi cabang yang bisa langsung diubah dan dibagikan.",
+ "input_label": "Teks yang akan dijadikan peta pikiran",
+ "sample": "Rencana belajar ujian\n  Sejarah\n    Garis waktu peristiwa\n    Latihan esai\n  Matematika\n    Lembar rumus\n    Soal tahun lalu\n  Bahasa Inggris\n    100 kata baru\n    Latihan mendengarkan",
+ "button": "Buat peta pikiran",
+ "sample_button": "Isi contoh",
+ "note": "Teks Anda tidak dikirim ke server mana pun. Konversi terjadi di dalam browser Anda.",
+ "how_title": "Cara kerja",
+ "how": [
+  "Tempel teks di kotak di atas. Setiap baris menjadi satu simpul.",
+  "Tekan Buat peta pikiran. Editor terbuka dengan teks Anda tersebar menjadi cabang.",
+  "Ubah simpul, ganti warna, lalu bagikan tautan atau ekspor gambar atau PDF."
+ ],
+ "formats_title": "Format yang dibaca",
+ "formats": [
+  "Kerangka berindentasi: baris yang dimasukkan dua spasi atau satu tab menjadi anak dari baris di atasnya.",
+  "Judul Markdown: #, ##, dan ### menjadi tingkatan.",
+  "Poin dan nomor: baris yang diawali -, *, atau 1. dibaca sebagai butir.",
+  "Jawaban AI: minta ChatGPT, Claude, atau Gemini \"menjawab sebagai kerangka Markdown\", lalu tempel jawabannya apa adanya."
+ ],
+ "faq_title": "Pertanyaan",
+ "faq": [
+  [
+   "Apakah perlu akun?",
+   "Tidak. Tidak ada akun dan gratis. Peta Anda disimpan di browser yang sedang dipakai."
+  ],
+  [
+   "Bagaimana jika ada beberapa baris tingkat teratas?",
+   "Baris-baris itu dipasang berdampingan di bawah topik pusat. Jika hanya satu, baris itu menjadi topik pusat."
+  ],
+  [
+   "Bisakah peta diubah kembali menjadi teks?",
+   "Bisa. Pilih Markdown di Ekspor, atau gunakan Salin sebagai teks untuk AI."
+  ]
+ ],
+ "agent_title": "Membuat peta dari agen AI",
+ "agent_lead": "Minta agen seperti Claude Code atau Codex untuk \"menggambar peta pikiran dari pembahasan kita\" dan dapatkan tautan yang langsung terbuka. Seluruh peta ada di dalam tautan, jadi tidak ada server yang terlibat.",
+ "agent_install": "Pasang skill",
+ "agent_noinstall": "Untuk memakainya tanpa memasang apa pun, katakan kepada agen Anda:",
+ "agent_say": "Baca {url} lalu ubah pembahasan kita menjadi tautan peta pikiran"
+}

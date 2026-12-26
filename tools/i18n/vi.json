@@ -99,7 +99,6 @@
  "내보내지 못했어요": "Xuất không thành công",
  "파일에서 맵을 찾지 못했어요": "Không tìm thấy sơ đồ trong tệp này",
  "불러오기 목록과 파일 이름에 쓰입니다. 왼쪽 위에서 언제든 바꿀 수 있어요.": "Dùng trong Sơ đồ của tôi và tên tệp. Bạn có thể đổi bất cứ lúc nào ở góc trên bên trái.",
- "`'${mapTitle || root.text}' 저장했어요`": "`Đã lưu '${mapTitle || root.text}'`",
  "수정한 내용을 저장할까요?": "Lưu các thay đổi?",
  "비우고 저장하면 메모가 지워집니다.": "Để trống rồi lưu sẽ xóa ghi chú.",
  "비우고 저장하면 링크가 지워집니다.": "Để trống rồi lưu sẽ xóa liên kết.",
@@ -147,5 +146,13 @@
  "title=\"마인드맵\"": "title=\"Sơ đồ tư duy\"",
  "<h1>마인드맵</h1>": "<h1>Sơ đồ tư duy</h1>",
  "' · 마인드맵'": "' · Sơ đồ tư duy'",
- "예시의 사본을 열었어요. 마음껏 고쳐서 내 맵으로 쓰세요.": "Bạn đã mở một bản sao của ví dụ này. Hãy tự do chỉnh sửa và biến nó thành sơ đồ của bạn."
+ "예시의 사본을 열었어요. 마음껏 고쳐서 내 맵으로 쓰세요.": "Bạn đã mở một bản sao của ví dụ này. Hãy tự do chỉnh sửa và biến nó thành sơ đồ của bạn.",
+ "`'${mapTitle || root.text}' 이 브라우저에 저장했어요`": "`Đã lưu '${mapTitle || root.text}' trong trình duyệt này`",
+ "텍스트 붙여넣기": "Dán văn bản",
+ ">더보기<": ">Thêm<",
+ "목록이나 마크다운, AI 답변을 붙여 넣으세요. 들여쓰기나 #, - 기호로 단계를 나눕니다.": "Dán danh sách, Markdown hoặc câu trả lời của AI. Thụt lề hoặc ký hiệu # và - sẽ chia cấp.",
+ "주제\\n  가지 1\\n    세부 내용\\n  가지 2": "Chủ đề\\n  Nhánh 1\\n    Chi tiết\\n  Nhánh 2",
+ "맵으로 만들기": "Tạo sơ đồ",
+ "붙여 넣을 내용을 찾지 못했어요": "Không tìm thấy nội dung để dán",
+ "레이아웃 바꾸기": "Đổi bố cục"
 }

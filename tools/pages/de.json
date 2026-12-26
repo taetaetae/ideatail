@@ -1,0 +1,45 @@
+{
+ "label": "Text zu Mindmap",
+ "title": "Text zu Mindmap — Gliederung, Markdown oder KI-Antwort einfügen, ohne Anmeldung",
+ "description": "Füge eine Gliederung, Markdown oder eine ChatGPT-Antwort ein und erhalte sofort eine Mindmap. Kostenlos, ohne Anmeldung, und dein Text verlässt deinen Browser nicht.",
+ "h1": "Text einfügen, Mindmap erhalten",
+ "lead": "Füge eine vorhandene Liste, ein Markdown-Dokument oder die Antwort aus einem KI-Chat ein. Einrückungen und Überschriften werden zu Zweigen, die du sofort bearbeiten und teilen kannst.",
+ "input_label": "Text, der zur Mindmap werden soll",
+ "sample": "Lernplan für die Prüfung\n  Geschichte\n    Zeitleiste\n    Aufsatz üben\n  Mathe\n    Formelblatt\n    Alte Prüfungen\n  Englisch\n    100 neue Wörter\n    Hörübungen",
+ "button": "Mindmap erstellen",
+ "sample_button": "Beispiel einfügen",
+ "note": "Dein Text wird an keinen Server gesendet. Die Umwandlung passiert in deinem Browser.",
+ "how_title": "So funktioniert es",
+ "how": [
+  "Füge deinen Text in das Feld oben ein. Jede Zeile wird zu einem Knoten.",
+  "Klicke auf Mindmap erstellen. Der Editor öffnet sich und dein Text ist in Zweige aufgeteilt.",
+  "Bearbeite Knoten, ändere Farben und teile dann einen Link oder exportiere ein Bild oder PDF."
+ ],
+ "formats_title": "Lesbare Formate",
+ "formats": [
+  "Eingerückte Gliederung: Eine um zwei Leerzeichen oder einen Tab eingerückte Zeile wird zum Unterpunkt der Zeile darüber.",
+  "Markdown-Überschriften: #, ## und ### werden zu Ebenen.",
+  "Aufzählungen und Nummern: Zeilen, die mit -, * oder 1. beginnen, werden als Einträge gelesen.",
+  "KI-Antworten: Bitte ChatGPT, Claude oder Gemini, „als Markdown-Gliederung zu antworten“, und füge die Antwort unverändert ein."
+ ],
+ "faq_title": "Fragen",
+ "faq": [
+  [
+   "Brauche ich ein Konto?",
+   "Nein. Es gibt kein Konto und es ist kostenlos. Deine Maps werden im Browser gespeichert, den du gerade nutzt."
+  ],
+  [
+   "Was passiert bei mehreren Zeilen auf oberster Ebene?",
+   "Sie hängen nebeneinander unter dem zentralen Thema. Gibt es nur eine, wird sie zum zentralen Thema."
+  ],
+  [
+   "Kann ich die Map wieder in Text umwandeln?",
+   "Ja. Wähle Markdown im Export oder nutze Als Text für KI kopieren."
+  ]
+ ],
+ "agent_title": "Maps direkt aus einem KI-Agenten erstellen",
+ "agent_lead": "Sag einem Agenten wie Claude Code oder Codex: „Zeichne eine Mindmap von unserem Gespräch“, und du bekommst einen Link, der sich sofort öffnet. Die ganze Map steckt im Link, ein Server ist nicht beteiligt.",
+ "agent_install": "Skill installieren",
+ "agent_noinstall": "Ohne Installation sagst du deinem Agenten:",
+ "agent_say": "Lies {url} und mach aus unserem Gespräch einen Mindmap-Link"
+}

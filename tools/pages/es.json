@@ -1,0 +1,45 @@
+{
+ "label": "Texto a mapa mental",
+ "title": "Texto a mapa mental — pega un esquema, Markdown o una respuesta de IA, sin registro",
+ "description": "Pega un esquema, Markdown o una respuesta de ChatGPT y obtén un mapa mental al instante. Gratis, sin registro, y tu texto no sale de tu navegador.",
+ "h1": "Pega un texto y obtén un mapa mental",
+ "lead": "Pega una lista que ya tengas, un documento Markdown o la respuesta de un chat de IA. La sangría y los títulos se convierten en ramas que puedes editar y compartir enseguida.",
+ "input_label": "Texto para convertir en mapa mental",
+ "sample": "Plan de estudio\n  Historia\n    Línea del tiempo\n    Práctica de ensayos\n  Matemáticas\n    Hoja de fórmulas\n    Exámenes anteriores\n  Inglés\n    100 palabras nuevas\n    Práctica de escucha",
+ "button": "Crear mapa mental",
+ "sample_button": "Insertar un ejemplo",
+ "note": "Tu texto no se envía a ningún servidor. La conversión ocurre dentro de tu navegador.",
+ "how_title": "Cómo funciona",
+ "how": [
+  "Pega tu texto en el cuadro de arriba. Cada línea se convierte en un nodo.",
+  "Pulsa Crear mapa mental. El editor se abre con tu texto desplegado en ramas.",
+  "Edita los nodos, cambia los colores y comparte un enlace o exporta una imagen o un PDF."
+ ],
+ "formats_title": "Formatos que lee",
+ "formats": [
+  "Esquema con sangría: una línea con dos espacios o una tabulación pasa a ser hija de la línea anterior.",
+  "Títulos Markdown: #, ## y ### se convierten en niveles.",
+  "Viñetas y números: se leen las líneas que empiezan por -, * o 1.",
+  "Respuestas de IA: pide a ChatGPT, Claude o Gemini que \"responda como esquema Markdown\" y pega la respuesta tal cual."
+ ],
+ "faq_title": "Preguntas",
+ "faq": [
+  [
+   "¿Necesito una cuenta?",
+   "No. No hay cuentas y es gratis. Tus mapas se guardan en el navegador que estás usando."
+  ],
+  [
+   "¿Y si hay varias líneas de primer nivel?",
+   "Se colocan una junto a otra bajo el tema central. Si solo hay una, esa línea pasa a ser el tema central."
+  ],
+  [
+   "¿Puedo volver a convertir el mapa en texto?",
+   "Sí. Elige Markdown en Exportar o usa Copiar como texto para IA."
+  ]
+ ],
+ "agent_title": "Crear mapas desde un agente de IA",
+ "agent_lead": "Pide a un agente como Claude Code o Codex que \"dibuje un mapa mental de lo que hemos hablado\" y recibe un enlace que se abre al instante. Todo el mapa va dentro del enlace, así que no hace falta servidor.",
+ "agent_install": "Instalar la skill",
+ "agent_noinstall": "Para usarlo sin instalar nada, dile a tu agente:",
+ "agent_say": "Lee {url} y convierte lo que hemos hablado en un enlace de mapa mental"
+}
